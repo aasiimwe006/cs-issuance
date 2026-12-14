@@ -8,6 +8,8 @@
      vara   VARA public register page: the licence reference and the entity name
      sfc    SFC lists of virtual asset trading platforms: the entity name
      nydfs  NYDFS regulated entities page: the entity name
+     mas    MAS directory, major payment institutions with digital payment token service (print view): the entity name
+     fca / dfpi   not fetched: re-read by hand each month (see below)
      fsra / dfsa / cftc   the row's own firm page: the entity name
    Entity names are matched without a trailing bracket (a brand or former name CS adds); a bracket inside
    a legal name, as in Binance (AD) Limited, is kept.
@@ -113,18 +115,22 @@ async function main() {
   const brand = doc.exchanges.map(x => ({ id: x.id, re: new RegExp('\\b' + x.name.replace(/\s*\(.*\)/, '').replace(/[.*+?^${}()|[\]\\]/g, '\\$&') + '\\b', 'i') }));
   for (const x of doc.exchanges) for (const r of x.licences) {
     const key = x.id + '|' + r.register + '|' + r.entity, was = prev.rows[key] || {};
-    let found = null, how = '';
+    let found = null, how = '', row_hand = false;
     if (r.register === 'jfsa') { if (jfsa === undefined) { jfsa = null; try { const t = norm(xlsxText(await getBuf(JFSA_XLSX))); jfsa = t; out.registers['jfsa|' + JFSA_XLSX] = { register: 'jfsa', host: host(JFSA_XLSX), ok: true, fp: fingerprint(t), changed: ((prev.registers['jfsa|' + JFSA_XLSX] || {}).fp || null) ? prev.registers['jfsa|' + JFSA_XLSX].fp !== fingerprint(t) : null, read: now.toISOString() }; } catch (e) { out.registers['jfsa|' + JFSA_XLSX] = { register: 'jfsa', host: host(JFSA_XLSX), ok: false, error: e.message, read: now.toISOString() }; console.error('   jfsa', e.message); } }
       if (jfsa) { const num = ((r.reference || '').match(/No\.\s*(\d+)/) || [])[1];
         found = has(jfsa, r.entity) && (!num || jfsa.includes('第' + num + '号') || jfsa.includes(num)); how = 'registration number and name in the FSA list (Excel)';
         if (found && r.assets_handled && r.assets_handled.list.length) { const gone = r.assets_handled.list.filter(a => !new RegExp('(^|[^a-z0-9])' + a.toLowerCase() + '([^a-z0-9]|$)').test(jfsa)); if (gone.length) out.review.push({ key, note: 'assets listed by CS no longer found in the FSA list: ' + gone.join(', ') + '; re-read the list' }); } } }
     else if (r.register === 'esma') { if (esma) { const lei = (r.reference || '').replace(/^LEI\s*/, ''); found = esma.some(c => c.ae_lei === lei && norm(c.ae_lei_name) === norm(r.entity) && !c.ac_authorisationEndDate); how = 'LEI and name in the CASP file'; } }
-    else if (!['vara', 'sfc', 'nydfs'].includes(r.register) && r.source === doc.registers[r.register].url) { how = 'no firm page on record; read by hand'; }
-    else { const url = ['vara', 'sfc', 'nydfs'].includes(r.register) ? doc.registers[r.register].url : r.source;
+    /* r476 (founder 14 Dec 2026, "close it properly"): the FCA list is built in the browser by script and the DFPI site
+       puts a bot check in front of automated readers, so neither is fetched here: their rows are re-read by hand each
+       month (a page that did not render would otherwise look like every firm had gone). */
+    else if (r.register === 'fca' || r.register === 'dfpi') { how = r.register === 'fca' ? 'read by hand monthly: the FCA list is built by script in the browser' : 'read by hand monthly: the DFPI site sits behind a bot check'; row_hand = true; }
+    else if (!['vara', 'sfc', 'nydfs', 'mas'].includes(r.register) && r.source === doc.registers[r.register].url) { how = 'no firm page on record; read by hand'; }
+    else { const url = ['vara', 'sfc', 'nydfs', 'mas'].includes(r.register) ? doc.registers[r.register].url : r.source;
       const p = await page(r.register, url);
       if (p.ok) { const ref = r.register === 'vara' ? (r.reference || '').split(' · ')[0] : '';
         found = has(p.text, legalName(r.entity)) && (!ref || has(p.text, ref)); how = ref ? 'reference and name on the page' : 'name on the page'; } }
-    const row = { register: r.register, how };
+    const row = { register: r.register, how }; if (row_hand) row.by_hand = true;
     if (found === true) { row.date = today; }
     else { if (was.date) row.date = was.date; if (found === false) { row.missing_since = was.missing_since || today; out.review.push({ key, note: 'not found on ' + r.register + ' on ' + today + '; read the register before changing the row' }); } else row.unchecked = true; }
     out.rows[key] = row;
