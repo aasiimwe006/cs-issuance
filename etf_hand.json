@@ -37,6 +37,12 @@
      "qty": 165057.1945,
      "read": "2026-12-07",
      "by": "founder, Fidelity page (Total bitcoin in fund, as of Dec-03-2026)"
+    },
+    {
+     "date": "2026-12-11",
+     "qty": 177597.5898,
+     "read": "2026-12-14",
+     "by": "weekly hand-read check in the founder’s browser, Fidelity page (Total bitcoin in fund, as of Dec-11-2026); approved by the founder 14 Dec 2026"
     }
    ]
   },
@@ -69,6 +75,12 @@
      "qty": 575254.1262,
      "read": "2026-12-07",
      "by": "founder, Fidelity page (Total ether in fund, as of Dec-04-2026)"
+    },
+    {
+     "date": "2026-12-11",
+     "qty": 471983.483,
+     "read": "2026-12-14",
+     "by": "weekly hand-read check in the founder’s browser, Fidelity page (Total ether in fund, as of Dec-11-2026); approved by the founder 14 Dec 2026"
     }
    ]
   },
@@ -95,6 +107,12 @@
      "qty": 5283.88,
      "read": "2026-12-07",
      "by": "weekly hand-read check in the founder’s browser, Franklin Templeton page (Bitcoin in Fund, as of 12/04/2026); approved by the founder 7 Dec 2026"
+    },
+    {
+     "date": "2026-12-11",
+     "qty": 5399.34,
+     "read": "2026-12-14",
+     "by": "weekly hand-read check in the founder’s browser, Franklin Templeton page (Bitcoin in Fund, as of 12/11/2026); approved by the founder 14 Dec 2026"
     }
    ]
   },
@@ -121,6 +139,12 @@
      "qty": 19689.61,
      "read": "2026-12-07",
      "by": "weekly hand-read check in the founder’s browser, Franklin Templeton page (Ether in Fund, as of 12/04/2026); approved by the founder 7 Dec 2026"
+    },
+    {
+     "date": "2026-12-11",
+     "qty": 19689.61,
+     "read": "2026-12-14",
+     "by": "weekly hand-read check in the founder’s browser, Franklin Templeton page (Ether in Fund, as of 12/11/2026); approved by the founder 14 Dec 2026"
     }
    ]
   },
@@ -147,6 +171,12 @@
      "qty": 5662.47,
      "read": "2026-12-07",
      "by": "weekly hand-read check in the founder’s browser, CoinShares page (BRRR Holdings, BITCOIN Shares, as of 12/04/2026); approved by the founder 7 Dec 2026"
+    },
+    {
+     "date": "2026-12-11",
+     "qty": 5760.77,
+     "read": "2026-12-14",
+     "by": "weekly hand-read check in the founder’s browser, CoinShares page (BRRR Holdings, BITCOIN Shares, as of 12/11/2026); approved by the founder 14 Dec 2026"
     }
    ]
   },
@@ -173,6 +203,12 @@
      "qty": 10443.44,
      "read": "2026-12-07",
      "by": "weekly hand-read check in the founder’s browser, 21Shares page (Underlying Assets, ETHEREUM Coin Entitlement, as of Dec 4, 2026); approved by the founder 7 Dec 2026"
+    },
+    {
+     "date": "2026-12-11",
+     "qty": 7946.87,
+     "read": "2026-12-14",
+     "by": "weekly hand-read check in the founder’s browser, 21Shares page (Underlying Assets, ETHEREUM Coin Entitlement, as of Dec 11, 2026); approved by the founder 14 Dec 2026"
     }
    ]
   },
@@ -199,6 +235,12 @@
      "qty": 14075,
      "read": "2026-12-07",
      "by": "weekly hand-read check in the founder’s browser, VanEck page (Holdings, Bitcoin Quantity, as of 12/03/2026); approved by the founder 7 Dec 2026"
+    },
+    {
+     "date": "2026-12-10",
+     "qty": 14075,
+     "read": "2026-12-14",
+     "by": "weekly hand-read check in the founder’s browser, VanEck page (Holdings, Bitcoin Quantity, as of 12/10/2026); approved by the founder 14 Dec 2026"
     }
    ]
   },
@@ -225,6 +267,12 @@
      "qty": 43811,
      "read": "2026-12-07",
      "by": "weekly hand-read check in the founder’s browser, VanEck page (Holdings, Ether Quantity, as of 12/03/2026); approved by the founder 7 Dec 2026"
+    },
+    {
+     "date": "2026-12-10",
+     "qty": 43446,
+     "read": "2026-12-14",
+     "by": "weekly hand-read check in the founder’s browser, VanEck page (Holdings, Ether Quantity, as of 12/10/2026); approved by the founder 14 Dec 2026"
     }
    ]
   },
@@ -251,6 +299,12 @@
      "qty": 2011,
      "read": "2026-12-07",
      "by": "weekly hand-read check in the founder’s browser, WisdomTree page (Current portfolio, BITCOIN Shares, as of 12/4/2026); approved by the founder 7 Dec 2026"
+    },
+    {
+     "date": "2026-12-11",
+     "qty": 2027,
+     "read": "2026-12-14",
+     "by": "weekly hand-read check in the founder’s browser, WisdomTree page (Current portfolio, BITCOIN Shares, as of 12/11/2026); approved by the founder 14 Dec 2026"
     }
    ]
   }
