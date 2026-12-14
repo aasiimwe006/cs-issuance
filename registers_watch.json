@@ -25,6 +25,15 @@
   },
   "cftc": {
    "url": "https://www.cftc.gov/IndustryOversight/IndustryFilings/ClearingOrganizations"
+  },
+  "fca": {
+   "url": "https://register.fca.org.uk/s/search?predefined=CA"
+  },
+  "mas": {
+   "url": "https://eservices.mas.gov.sg/fid/institution/print?sector=Payments&category=Major+Payment+Institution&activity=Digital+Payment+Token+Service"
+  },
+  "dfpi": {
+   "url": "https://dfpi.ca.gov/regulated-industries/digital-financial-assets/digital-financial-assets-law-licensee-applications/"
   }
  },
  "exchanges": [
@@ -144,6 +153,13 @@
       "as_of": "2026-09-30",
       "note": "as listed by the regulator"
      }
+    },
+    {
+     "entity": "BAM Trading Services Inc. (Binance.US)",
+     "register": "dfpi",
+     "reference": "",
+     "source": "https://dfpi.ca.gov/regulated-industries/digital-financial-assets/digital-financial-assets-law-licensee-applications/",
+     "assets_handled": null
     }
    ]
   },
@@ -189,6 +205,34 @@
       "as_of": "2026-09-30",
       "note": "as listed by the regulator"
      }
+    },
+    {
+     "entity": "Coinbase, Inc.",
+     "register": "dfpi",
+     "reference": "",
+     "source": "https://dfpi.ca.gov/regulated-industries/digital-financial-assets/digital-financial-assets-law-licensee-applications/",
+     "assets_handled": null
+    },
+    {
+     "entity": "Coinbase Custody Trust Company, LLC",
+     "register": "dfpi",
+     "reference": "",
+     "source": "https://dfpi.ca.gov/regulated-industries/digital-financial-assets/digital-financial-assets-law-licensee-applications/",
+     "assets_handled": null
+    },
+    {
+     "entity": "CB Payments Ltd",
+     "register": "fca",
+     "reference": "FRN 900635",
+     "source": "https://register.fca.org.uk/s/search?predefined=CA",
+     "assets_handled": null
+    },
+    {
+     "entity": "COINBASE SINGAPORE PTE. LTD.",
+     "register": "mas",
+     "reference": "",
+     "source": "https://eservices.mas.gov.sg/fid/institution/print?sector=Payments&category=Major+Payment+Institution&activity=Digital+Payment+Token+Service",
+     "assets_handled": null
     }
    ]
   },
@@ -243,6 +287,20 @@
      "reference": null,
      "source": "https://sfc.hk/en/Welcome-to-the-Fintech-Contact-Point/Virtual-assets/Virtual-asset-trading-platforms-operators/Lists-of-virtual-asset-trading-platforms",
      "assets_handled": null
+    },
+    {
+     "entity": "OKX INC.",
+     "register": "dfpi",
+     "reference": "",
+     "source": "https://dfpi.ca.gov/regulated-industries/digital-financial-assets/digital-financial-assets-law-licensee-applications/",
+     "assets_handled": null
+    },
+    {
+     "entity": "OKX SG PTE. LTD.",
+     "register": "mas",
+     "reference": "",
+     "source": "https://eservices.mas.gov.sg/fid/institution/print?sector=Payments&category=Major+Payment+Institution&activity=Digital+Payment+Token+Service",
+     "assets_handled": null
     }
    ]
   },
@@ -277,6 +335,27 @@
      "reference": "FSP 190008",
      "source": "https://www.adgm.com/public-registers/fsra/fsf/payward-mena-holdings-limited",
      "assets_handled": null
+    },
+    {
+     "entity": "Payward Interactive, Inc. (Kraken)",
+     "register": "dfpi",
+     "reference": "",
+     "source": "https://dfpi.ca.gov/regulated-industries/digital-financial-assets/digital-financial-assets-law-licensee-applications/",
+     "assets_handled": null
+    },
+    {
+     "entity": "Payward Financial, Inc.",
+     "register": "dfpi",
+     "reference": "",
+     "source": "https://dfpi.ca.gov/regulated-industries/digital-financial-assets/digital-financial-assets-law-licensee-applications/",
+     "assets_handled": null
+    },
+    {
+     "entity": "PAYWARD LTD.",
+     "register": "fca",
+     "reference": "FRN 928768",
+     "source": "https://register.fca.org.uk/s/search?predefined=CA",
+     "assets_handled": null
     }
    ]
   },
@@ -303,6 +382,20 @@
      "register": "nydfs",
      "reference": null,
      "source": "https://www.dfs.ny.gov/virtual_currency_businesses",
+     "assets_handled": null
+    },
+    {
+     "entity": "Robinhood Crypto LLC robinhood.com",
+     "register": "dfpi",
+     "reference": "",
+     "source": "https://dfpi.ca.gov/regulated-industries/digital-financial-assets/digital-financial-assets-law-licensee-applications/",
+     "assets_handled": null
+    },
+    {
+     "entity": "Robinhood U.K. Ltd",
+     "register": "fca",
+     "reference": "FRN 823590",
+     "source": "https://register.fca.org.uk/s/search?predefined=CA",
      "assets_handled": null
     }
    ]
@@ -331,6 +424,34 @@
      "reference": null,
      "source": "https://sfc.hk/en/Welcome-to-the-Fintech-Contact-Point/Virtual-assets/Virtual-asset-trading-platforms-operators/Lists-of-virtual-asset-trading-platforms",
      "assets_handled": null
+    },
+    {
+     "entity": "Foris DAX, Inc. (Crypto.com)",
+     "register": "dfpi",
+     "reference": "",
+     "source": "https://dfpi.ca.gov/regulated-industries/digital-financial-assets/digital-financial-assets-law-licensee-applications/",
+     "assets_handled": null
+    },
+    {
+     "entity": "Foris DAX Trust Company, LLC (Crypto.com)",
+     "register": "dfpi",
+     "reference": "",
+     "source": "https://dfpi.ca.gov/regulated-industries/digital-financial-assets/digital-financial-assets-law-licensee-applications/",
+     "assets_handled": null
+    },
+    {
+     "entity": "FORIS DAX UK LIMITED",
+     "register": "fca",
+     "reference": "FRN 941745",
+     "source": "https://register.fca.org.uk/s/search?predefined=CA",
+     "assets_handled": null
+    },
+    {
+     "entity": "FORIS DAX ASIA PTE. LTD.",
+     "register": "mas",
+     "reference": "",
+     "source": "https://eservices.mas.gov.sg/fid/institution/print?sector=Payments&category=Major+Payment+Institution&activity=Digital+Payment+Token+Service",
+     "assets_handled": null
     }
    ]
   },
@@ -357,6 +478,13 @@
      "register": "nydfs",
      "reference": null,
      "source": "https://www.dfs.ny.gov/virtual_currency_businesses",
+     "assets_handled": null
+    },
+    {
+     "entity": "Bullish US Operations LLC",
+     "register": "dfpi",
+     "reference": "",
+     "source": "https://dfpi.ca.gov/regulated-industries/digital-financial-assets/digital-financial-assets-law-licensee-applications/",
      "assets_handled": null
     }
    ]
@@ -392,6 +520,13 @@
       "as_of": "2026-09-30",
       "note": "as listed by the regulator"
      }
+    },
+    {
+     "entity": "Hashkey Technology Services Pte. Ltd.",
+     "register": "mas",
+     "reference": "",
+     "source": "https://eservices.mas.gov.sg/fid/institution/print?sector=Payments&category=Major+Payment+Institution&activity=Digital+Payment+Token+Service",
+     "assets_handled": null
     }
    ]
   },
@@ -429,6 +564,13 @@
      "register": "sfc",
      "reference": null,
      "source": "https://sfc.hk/en/Welcome-to-the-Fintech-Contact-Point/Virtual-assets/Virtual-asset-trading-platforms-operators/Lists-of-virtual-asset-trading-platforms",
+     "assets_handled": null
+    },
+    {
+     "entity": "Gate US, Inc.",
+     "register": "dfpi",
+     "reference": "",
+     "source": "https://dfpi.ca.gov/regulated-industries/digital-financial-assets/digital-financial-assets-law-licensee-applications/",
      "assets_handled": null
     }
    ]
@@ -471,6 +613,20 @@
      "reference": "VL/25/04/006 · CMA-VASP-0010000-0035",
      "source": "https://www.vara.ae/en/licenses-and-register/public-register/",
      "assets_handled": null
+    },
+    {
+     "entity": "BITPANDA BROKER UK LTD",
+     "register": "fca",
+     "reference": "FRN 925234",
+     "source": "https://register.fca.org.uk/s/search?predefined=CA",
+     "assets_handled": null
+    },
+    {
+     "entity": "Bitpanda Custody Ltd",
+     "register": "fca",
+     "reference": "FRN 928556",
+     "source": "https://register.fca.org.uk/s/search?predefined=CA",
+     "assets_handled": null
     }
    ]
   },
@@ -504,6 +660,41 @@
      "reference": null,
      "source": "https://www.dfs.ny.gov/virtual_currency_businesses",
      "assets_handled": null
+    },
+    {
+     "entity": "Gemini Trust Company, LLC",
+     "register": "dfpi",
+     "reference": "",
+     "source": "https://dfpi.ca.gov/regulated-industries/digital-financial-assets/digital-financial-assets-law-licensee-applications/",
+     "assets_handled": null
+    },
+    {
+     "entity": "Gemini Moonbase, LLC",
+     "register": "dfpi",
+     "reference": "",
+     "source": "https://dfpi.ca.gov/regulated-industries/digital-financial-assets/digital-financial-assets-law-licensee-applications/",
+     "assets_handled": null
+    },
+    {
+     "entity": "GEMINI INTERGALACTIC UK, LTD",
+     "register": "fca",
+     "reference": "FRN 921817",
+     "source": "https://register.fca.org.uk/s/search?predefined=CA",
+     "assets_handled": null
+    },
+    {
+     "entity": "Gemini Payments UK, LTD",
+     "register": "fca",
+     "reference": "FRN 900988",
+     "source": "https://register.fca.org.uk/s/search?predefined=CA",
+     "assets_handled": null
+    },
+    {
+     "entity": "GEMINI DIGITAL PAYMENTS SINGAPORE, PTE. LTD.",
+     "register": "mas",
+     "reference": "",
+     "source": "https://eservices.mas.gov.sg/fid/institution/print?sector=Payments&category=Major+Payment+Institution&activity=Digital+Payment+Token+Service",
+     "assets_handled": null
     }
    ]
   },
@@ -523,6 +714,27 @@
      "register": "nydfs",
      "reference": null,
      "source": "https://www.dfs.ny.gov/virtual_currency_businesses",
+     "assets_handled": null
+    },
+    {
+     "entity": "Bitstamp USA, Inc.",
+     "register": "dfpi",
+     "reference": "",
+     "source": "https://dfpi.ca.gov/regulated-industries/digital-financial-assets/digital-financial-assets-law-licensee-applications/",
+     "assets_handled": null
+    },
+    {
+     "entity": "Bitstamp UK Limited",
+     "register": "fca",
+     "reference": "FRN 978690",
+     "source": "https://register.fca.org.uk/s/search?predefined=CA",
+     "assets_handled": null
+    },
+    {
+     "entity": "BITSTAMP ASIA PTE. LTD.",
+     "register": "mas",
+     "reference": "",
+     "source": "https://eservices.mas.gov.sg/fid/institution/print?sector=Payments&category=Major+Payment+Institution&activity=Digital+Payment+Token+Service",
      "assets_handled": null
     }
    ]
