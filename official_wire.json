@@ -1,8 +1,19 @@
 {
  "about": "Official wire archive: every official and issuer release the site’s /api/news showed, appended every three hours by tools/official_wire.mjs from https://cryptostatements.ai/api/news, never edited or removed. t is the publisher’s feed time (a feed time is never a clock); first_seen is when this archive first saw it. Official releases are kept only when the title names a digital-asset subject; issuer items are the companies’ own feeds and SEC filing feeds. A release is a primary source, not a record. runs lists the last 60 reads, with any feed that failed.",
- "updated": "2026-12-14T14:59:29.485Z",
- "count": 15,
+ "updated": "2026-12-15T12:05:41.389Z",
+ "count": 17,
  "runs": [
+  {
+   "at": "2026-12-15T12:05:41.389Z",
+   "ok": true,
+   "added": 2,
+   "asof": "2026-12-15T12:05:50.382Z",
+   "failed": [
+    "cbuae: HTTP 403",
+    "mstr-8k: timeout",
+    "blk-8k: timeout"
+   ]
+  },
   {
    "at": "2026-12-14T14:59:29.485Z",
    "ok": true,
@@ -51,6 +62,26 @@
   }
  ],
  "items": [
+  {
+   "t": "2026-12-15T08:56:19.000Z",
+   "src": "esma",
+   "name": "ESMA",
+   "kind": "official",
+   "title": "ESMA calls on investors to check the status of their crypto providers",
+   "link": "https://www.esma.europa.eu/press-news/esma-news/esma-calls-investors-check-status-their-crypto-providers",
+   "kw": "crypto",
+   "first_seen": "2026-12-15T12:05:41.389Z"
+  },
+  {
+   "t": "2026-12-15T00:00:00.000Z",
+   "src": "bis-cb",
+   "name": "Central bankers (BIS)",
+   "kind": "official",
+   "title": "Bank resilience in the age of AI and emerging risks to cryptography",
+   "link": "https://www.bis.org/speeches/20261215-bank-resilience-age-ai-and-emerging-risks-cryptography",
+   "kw": "cryptography",
+   "first_seen": "2026-12-15T12:05:41.389Z"
+  },
   {
    "t": "2026-12-14T13:00:18.000Z",
    "src": "mstr-8k",
