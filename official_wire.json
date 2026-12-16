@@ -1,8 +1,17 @@
 {
  "about": "Official wire archive: every official and issuer release the site’s /api/news showed, appended every three hours by tools/official_wire.mjs from https://cryptostatements.ai/api/news, never edited or removed. t is the publisher’s feed time (a feed time is never a clock); first_seen is when this archive first saw it. Official releases are kept only when the title names a digital-asset subject; issuer items are the companies’ own feeds and SEC filing feeds. A release is a primary source, not a record. runs lists the last 60 reads, with any feed that failed.",
- "updated": "2026-12-16T06:00:35.771Z",
- "count": 17,
+ "updated": "2026-12-16T17:25:22.193Z",
+ "count": 18,
  "runs": [
+  {
+   "at": "2026-12-16T17:25:22.193Z",
+   "ok": true,
+   "added": 1,
+   "asof": "2026-12-16T17:25:28.481Z",
+   "failed": [
+    "cbuae: HTTP 403"
+   ]
+  },
   {
    "at": "2026-12-16T06:00:35.771Z",
    "ok": true,
@@ -71,6 +80,16 @@
   }
  ],
  "items": [
+  {
+   "t": "2026-12-16T13:00:15.000Z",
+   "src": "mstr-8k",
+   "name": "Strategy",
+   "kind": "issuer",
+   "title": "8-K filed · Other Events",
+   "link": "https://www.sec.gov/Archives/edgar/data/1050446/000119312526498519/0001193125-26-498519-index.htm",
+   "filing": true,
+   "first_seen": "2026-12-16T17:25:22.193Z"
+  },
   {
    "t": "2026-12-15T08:56:19.000Z",
    "src": "esma",
