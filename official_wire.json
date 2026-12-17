@@ -1,8 +1,18 @@
 {
  "about": "Official wire archive: every official and issuer release the site’s /api/news showed, appended every three hours by tools/official_wire.mjs from https://cryptostatements.ai/api/news, never edited or removed. t is the publisher’s feed time (a feed time is never a clock); first_seen is when this archive first saw it. Official releases are kept only when the title names a digital-asset subject; issuer items are the companies’ own feeds and SEC filing feeds. A release is a primary source, not a record. runs lists the last 60 reads, with any feed that failed.",
- "updated": "2026-12-16T17:25:22.193Z",
+ "updated": "2026-12-17T00:21:30.089Z",
  "count": 18,
  "runs": [
+  {
+   "at": "2026-12-17T00:21:30.089Z",
+   "ok": true,
+   "added": 0,
+   "asof": "2026-12-17T00:21:39.380Z",
+   "failed": [
+    "cbuae: HTTP 403",
+    "mstr-8k: timeout"
+   ]
+  },
   {
    "at": "2026-12-16T17:25:22.193Z",
    "ok": true,
