@@ -11,7 +11,10 @@
               /futures/data/openInterestHist (period 1d, 30 days)
 
    OKX's daily bars open at 16:00 UTC (00:00 Hong Kong); each is stored under the UTC date of its own timestamp,
-   as the venue gives it. Binance's daily points are stored the same way.
+   as the venue gives it. Binance's daily point is open interest at 00:00 UTC, the end of the day before: it is
+   stored under that day (r489, founder 18 Dec 2026; tested on leverage.json, every Binance row priced within
+   0.07% of the close of the day before its timestamp). Rows held under the timestamp's own date are moved back
+   one day once, and the venue is marked dated:'end-of-day'.
    A venue's figures cover that venue only, and each is named on the site. A venue that refuses the runner
    (Binance has answered GitHub's runners with HTTP 451) is logged as not read: no other route is tried, no
    proxy, no disguise. Rows already held are kept and not overwritten; a day missing stays missing. No
@@ -35,15 +38,17 @@ async function okx(inst) {
 async function binance(sym) {
   const j = await get('https://fapi.binance.com/futures/data/openInterestHist?symbol=' + sym + '&period=1d&limit=30');
   if (!Array.isArray(j)) throw new Error('Binance ' + sym + ': unexpected reply');
-  return j.map(r => [iso(+r.timestamp), +r.sumOpenInterest, Math.round(+r.sumOpenInterestValue)]).filter(r => r[0] < today && isFinite(r[1]));
+  return j.map(r => [iso(+r.timestamp - 86400000), +r.sumOpenInterest, Math.round(+r.sumOpenInterestValue)]).filter(r => r[0] < today && isFinite(r[1]));
 }
 function merge(held, got) { const have = new Set((held || []).map(r => r[0])), out = (held || []).slice(); let n = 0;
   for (const r of got) if (!have.has(r[0])) { out.push(r); have.add(r[0]); n++; } out.sort((a, b) => a[0].localeCompare(b[0])); return [out.slice(-KEEP), n]; }
 async function main() {
   let prev = null; if (fs.existsSync(OUT)) { try { prev = JSON.parse(fs.readFileSync(OUT, 'utf8')); } catch (e) { console.error(OUT + ' does not parse; left untouched.'); return; } }
   const V = (prev && prev.venues) || {}, notRead = []; let ok = 0;
+  /* r489 · Binance rows held under the timestamp's date move back one day, once */
+  for (const [, i] of BIN) { const v = V['Binance:' + i]; if (v && v.dated !== 'end-of-day') { v.rows = v.rows.map(r => [iso(Date.parse(r[0]) - 86400000), ...r.slice(1)]); v.dated = 'end-of-day'; console.log('Binance:' + i, 'rows moved back one day:', v.rows.length); } }
   const run = async (venue, asset, inst, fn) => { const key = venue + ':' + inst; try { const [m, n] = merge(V[key] && V[key].rows, await fn(inst));
-      V[key] = { venue, asset, inst, unit: asset, rows: m }; ok++; console.log(key, m.length, 'rows,', n, 'new'); }
+      V[key] = Object.assign({ venue, asset, inst, unit: asset, rows: m }, venue === 'Binance' ? { dated: 'end-of-day' } : {}); ok++; console.log(key, m.length, 'rows,', n, 'new'); }
     catch (e) { console.error(key, 'not read:', e.message); notRead.push({ venue, inst, why: e.message }); } };
   for (const [a, i] of OKX) await run('OKX', a, i, okx);
   for (const [a, i] of BIN) await run('Binance', a, i, binance);
