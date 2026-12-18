@@ -17,7 +17,10 @@
               the venue's own mark price. No public history: one reading per run.
    A venue read once per run (Deribit, Hyperliquid) is stored under the UTC day whose close the reading is nearest
    (the run at about 05:40 UTC reads near the end of the day before), with the exact read time as a fourth field,
-   so the site can say how far the reading sits from that close.
+   so the site can say how far the reading sits from that close. From r490 the job also runs every four hours
+   (derivs.yml, founder 18 Dec 2026): a run between 00:00 and 08:00 UTC writes the day's row as before; every run
+   writes 'now', the latest reading of each venue that gives a current figure (OKX, Deribit, Hyperliquid), with
+   its read time, so the site can show a reading hours old instead of a day old. Rows are never rewritten.
 
    OKX's daily bars open at 16:00 UTC (00:00 Hong Kong); each is stored under the UTC date of its own timestamp,
    as the venue gives it. Binance's daily point is open interest at 00:00 UTC, the end of the day before: it is
@@ -30,11 +33,13 @@
    dependencies (Node 20). LEV_NOW: tests only. */
 import fs from 'node:fs';
 const OUT = 'leverage.json', KEEP = 1100, NOW = process.env.LEV_NOW ? Date.parse(process.env.LEV_NOW) : Date.now();
-const iso = t => new Date(t).toISOString().slice(0, 10), today = iso(NOW);
+const iso = t => new Date(t).toISOString().slice(0, 10), today = iso(NOW), nearClose = new Date(NOW).getUTCHours() < 8;
 const OKX = [['BTC', 'BTC-USDT-SWAP'], ['BTC', 'BTC-USD-SWAP'], ['ETH', 'ETH-USDT-SWAP'], ['ETH', 'ETH-USD-SWAP']];
 const BIN = [['BTC', 'BTCUSDT'], ['ETH', 'ETHUSDT']];
 async function get(url) { const r = await fetch(url, { signal: AbortSignal.timeout(30000), headers: { accept: 'application/json', 'user-agent': 'cryptostatements-issuance (GitHub Actions; daily public-data copy)' } });
   if (!r.ok) throw new Error(new URL(url).host + ' HTTP ' + r.status); return r.json(); }
+async function okxNow(inst) { const j = await get('https://www.okx.com/api/v5/public/open-interest?instType=SWAP&instId=' + inst);
+  const d = j && j.data && j.data[0]; if (!d) throw new Error('OKX ' + inst + ': no data'); return [today, +d.oiCcy, d.oiUsd != null ? Math.round(+d.oiUsd) : null, new Date(NOW).toISOString()]; }
 async function okx(inst) {
   try { const j = await get('https://www.okx.com/api/v5/rubik/stat/contracts/open-interest-history?instId=' + inst + '&period=1D&limit=100');
     if (j.code !== '0' || !Array.isArray(j.data) || !j.data.length) throw new Error('code ' + j.code + ' ' + (j.msg || 'no data'));
@@ -66,7 +71,11 @@ async function main() {
   const V = (prev && prev.venues) || {}, notRead = []; let ok = 0;
   /* r489 · Binance rows held under the timestamp's date move back one day, once */
   for (const [, i] of BIN) { const v = V['Binance:' + i]; if (v && v.dated !== 'end-of-day') { v.rows = v.rows.map(r => [iso(Date.parse(r[0]) - 86400000), ...r.slice(1)]); v.dated = 'end-of-day'; console.log('Binance:' + i, 'rows moved back one day:', v.rows.length); } }
-  const run = async (venue, asset, inst, fn) => { const key = venue + ':' + inst; try { const [m, n] = merge(V[key] && V[key].rows, await fn(inst));
+  const NOWR = (prev && prev.now) || {};
+  const run = async (venue, asset, inst, fn) => { const key = venue + ':' + inst; try { let got = await fn(inst);
+      if (venue === 'Deribit' || venue === 'Hyperliquid') { const g = got[0]; NOWR[key] = { read: g[3], coins: g[1], usd: g[2] }; if (!nearClose) got = []; }
+      else if (venue === 'OKX') { try { const g = await okxNow(inst); NOWR[key] = { read: g[3], coins: g[1], usd: g[2] }; } catch (e) { console.error(key, 'current reading failed:', e.message); } }
+      const [m, n] = merge(V[key] && V[key].rows, got);
       V[key] = Object.assign({ venue, asset, inst, unit: asset, rows: m }, venue === 'Binance' ? { dated: 'end-of-day' } : {}); ok++; console.log(key, m.length, 'rows,', n, 'new'); }
     catch (e) { console.error(key, 'not read:', e.message); notRead.push({ venue, inst, why: e.message }); } };
   for (const [a, i] of OKX) await run('OKX', a, i, okx);
@@ -75,7 +84,7 @@ async function main() {
   for (const [a, i] of [['BTC', 'BTC'], ['ETH', 'ETH']]) await run('Hyperliquid', a, i, hyperliquid);
   if (!ok) { console.error('no venue read; nothing written'); return; }
   fs.writeFileSync(OUT, JSON.stringify({ about: 'Perpetual-futures open interest by venue and instrument, in coins (and US dollars where the venue gives it), one row per UTC day from each venue\'s own public API. Each venue covers itself only. A venue that refuses the runner is listed under notRead; no other route is tried. Written by tools/leverage.mjs.',
-    method: 'lev-v1', updated: new Date(NOW).toISOString(), venues: V, notRead }) + '\n');
+    method: 'lev-v1', updated: new Date(NOW).toISOString(), venues: V, now: NOWR, notRead }) + '\n');
   console.log('leverage.json written:', Object.keys(V).length, 'instruments;', notRead.length, 'not read');
 }
 main().catch(e => { console.error(e); process.exitCode = 0; });

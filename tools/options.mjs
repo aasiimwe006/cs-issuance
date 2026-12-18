@@ -12,10 +12,12 @@
    dollars]. Expiry dates are read from the instrument names. Deribit and OKX are part of the options market only
    (in January 2026 Deribit held under 39% of bitcoin options open interest by CoinDesk's report; options on US-listed
    ETFs are not read). A venue that refuses the runner is logged as not read; no other route is tried. Rows
-   already held for a day are kept and not overwritten. No dependencies (Node 20). OPT_NOW: tests only. */
+   already held for a day are kept and not overwritten. From r490 the job also runs every four hours (derivs.yml):
+   a run between 00:00 and 08:00 UTC writes the day's row; every run writes 'now' per venue line, the latest
+   reading with its read time. No dependencies (Node 20). OPT_NOW: tests only. */
 import fs from 'node:fs';
 const OUT = 'options.json', KEEP = 400, NOW = process.env.OPT_NOW ? Date.parse(process.env.OPT_NOW) : Date.now();
-const iso = t => new Date(t).toISOString().slice(0, 10), day = iso(NOW - 43200000);
+const iso = t => new Date(t).toISOString().slice(0, 10), day = iso(NOW - 43200000), nearClose = new Date(NOW).getUTCHours() < 8;
 const MON = { JAN: '01', FEB: '02', MAR: '03', APR: '04', MAY: '05', JUN: '06', JUL: '07', AUG: '08', SEP: '09', OCT: '10', NOV: '11', DEC: '12' };
 async function get(url) { const r = await fetch(url, { signal: AbortSignal.timeout(30000), headers: { accept: 'application/json', 'user-agent': 'cryptostatements-issuance (GitHub Actions; daily public-data copy)' } });
   if (!r.ok) throw new Error(new URL(url).host + ' HTTP ' + r.status); return r.json(); }
@@ -35,6 +37,8 @@ async function main() {
   let prev = null; if (fs.existsSync(OUT)) { try { prev = JSON.parse(fs.readFileSync(OUT, 'utf8')); } catch (e) { console.error(OUT + ' does not parse; left untouched.'); return; } }
   const V = (prev && prev.venues) || {}, notRead = []; let ok = 0; const at = new Date(NOW).toISOString();
   const run = async (venue, asset, fn, arg) => { const key = venue + ':' + asset; try { const s = await fn(arg); const v = V[key] = V[key] || { venue, asset, unit: asset, rows: [] };
+      v.now = Object.assign({ read: at }, s);
+      if (!nearClose) { console.log(key, 'latest reading kept (not near the close: no daily row)'); ok++; return; }
       if (v.rows.some(r => r.date === day)) { console.log(key, 'already held for', day); ok++; return; }
       v.rows.push(Object.assign({ date: day, read: at }, s)); v.rows.sort((a, b) => a.date.localeCompare(b.date)); v.rows = v.rows.slice(-KEEP); ok++;
       console.log(key, day, 'calls', s.calls, 'puts', s.puts, 'usd', s.usd, s.expiries.length, 'expiries'); }
