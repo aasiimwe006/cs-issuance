@@ -79,6 +79,9 @@ jobs:
       - name: Perpetual open interest by venue, OKX and Binance (r301)
         if: always()
         run: node tools/leverage.mjs
+      - name: Options open interest by expiry, Deribit and OKX (r490)
+        if: always()
+        run: node tools/options.mjs
       - name: The bitcoin network, hash rate, difficulty and fees (r302)
         if: always()
         run: node tools/network.mjs
@@ -138,6 +141,7 @@ jobs:
           if [ -f liquidity.json ]; then git add liquidity.json; fi
           if [ -f chain.json ]; then git add chain.json; fi
           if [ -f leverage.json ]; then git add leverage.json; fi
+          if [ -f options.json ]; then git add options.json; fi
           if [ -f network.json ]; then git add network.json; fi
           if [ -f buidl.json ]; then git add buidl.json; fi
           if [ -f tkfunds.json ]; then git add tkfunds.json; fi
