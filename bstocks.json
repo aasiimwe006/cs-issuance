@@ -6970,6 +6970,42 @@
     "of": 21,
     "diffs": {}
    }
+  },
+  {
+   "date": "2026-12-18",
+   "block": 140010634,
+   "time": "2026-12-18T05:39:09Z",
+   "node": "bsc-mainnet.nodereal.io",
+   "values": {
+    "AMDB": 9508.48269798,
+    "CRCLB": 2643034.22515371,
+    "EWYB": 66607.74567147,
+    "INTCB": 572258.45826855,
+    "MSTRB": 1034506.86520275,
+    "MUB": 53730.32258348,
+    "NVDAB": 1319303.12420341,
+    "SNDKB": 73947.56393113,
+    "SPCXB": 808897.45032088,
+    "TSLAB": 44476.42416746,
+    "GOOGLB": 266687.91100709,
+    "QCOMB": 15091.19138613,
+    "COINB": 113206.73552665,
+    "SPYB": 36561.30562099,
+    "WDCB": 5905.9342095,
+    "GLWB": 12420.23938314,
+    "NBISB": 401480.64578136,
+    "SOXLB": 1200946.45786843,
+    "DRAMB": 190149.70860684,
+    "CBRSB": 30505.93701838,
+    "DJTB": 200481.02346018
+   },
+   "crosscheck": {
+    "node": "bsc-rpc.publicnode.com",
+    "block": 140010634,
+    "matched": 21,
+    "of": 21,
+    "diffs": {}
+   }
   }
  ],
  "snapshots": [
@@ -7999,7 +8035,7 @@
    "note": "Certificates disclosed by the issuer vs tokens on BNB Chain at the same second. The shares held at the custodian are not checked: no periodic independent attestation of them is published."
   }
  ],
- "updated": "2026-12-17T06:10:47.005Z",
+ "updated": "2026-12-18T05:39:09.349Z",
  "flows": [
   {
    "date": "2026-10-20",
@@ -16755,6 +16791,168 @@
      "mints": 10,
      "burns": 1,
      "net": 2067.8107999
+    }
+   },
+   "check": {
+    "method": "totalSupply at the last block minus totalSupply before the first block, against minted minus burned",
+    "matched": 21,
+    "of": 21,
+    "diffs": {}
+   }
+  },
+  {
+   "date": "2026-12-17",
+   "fromBlock": 139773498,
+   "toBlock": 139965428,
+   "node": "bsc-mainnet.nodereal.io",
+   "tokens": 21,
+   "rows": {
+    "AMDB": {
+     "minted": 32.63888426,
+     "burned": 313.63023192,
+     "mints": 28,
+     "burns": 1,
+     "net": -280.99134766
+    },
+    "CRCLB": {
+     "minted": 20368.70521407,
+     "burned": 41731.3854279,
+     "mints": 71,
+     "burns": 1,
+     "net": -21362.68021383
+    },
+    "EWYB": {
+     "minted": 1849.8821301,
+     "burned": 61.8290581,
+     "mints": 52,
+     "burns": 1,
+     "net": 1788.053072
+    },
+    "INTCB": {
+     "minted": 4596.48216943,
+     "burned": 5926.26474996,
+     "mints": 46,
+     "burns": 1,
+     "net": -1329.78258053
+    },
+    "MSTRB": {
+     "minted": 13795.09127475,
+     "burned": 19795.66167024,
+     "mints": 88,
+     "burns": 1,
+     "net": -6000.57039549
+    },
+    "MUB": {
+     "minted": 1071.31454583,
+     "burned": 1808.6857083,
+     "mints": 111,
+     "burns": 1,
+     "net": -737.37116247
+    },
+    "NVDAB": {
+     "minted": 63617.29649444,
+     "burned": 23723.75532978,
+     "mints": 268,
+     "burns": 1,
+     "net": 39893.54116466
+    },
+    "SNDKB": {
+     "minted": 1061.58849514,
+     "burned": 1235.24907552,
+     "mints": 95,
+     "burns": 1,
+     "net": -173.66058038
+    },
+    "SPCXB": {
+     "minted": 3423.74728089,
+     "burned": 15370.17325115,
+     "mints": 120,
+     "burns": 1,
+     "net": -11946.42597026
+    },
+    "TSLAB": {
+     "minted": 119.91888916,
+     "burned": 1665.10936659,
+     "mints": 67,
+     "burns": 1,
+     "net": -1545.19047743
+    },
+    "GOOGLB": {
+     "minted": 2112.25215509,
+     "burned": 2660.63679134,
+     "mints": 51,
+     "burns": 1,
+     "net": -548.38463625
+    },
+    "QCOMB": {
+     "minted": 103.32929934,
+     "burned": 255.91331195,
+     "mints": 19,
+     "burns": 1,
+     "net": -152.58401261
+    },
+    "COINB": {
+     "minted": 2307.7375597,
+     "burned": 1342.33956166,
+     "mints": 29,
+     "burns": 1,
+     "net": 965.39799804
+    },
+    "SPYB": {
+     "minted": 330.76350326,
+     "burned": 309.18536311,
+     "mints": 23,
+     "burns": 1,
+     "net": 21.57814015
+    },
+    "WDCB": {
+     "minted": 168.30912683,
+     "burned": 90.51954895,
+     "mints": 5,
+     "burns": 1,
+     "net": 77.78957788
+    },
+    "GLWB": {
+     "minted": 46.88010864,
+     "burned": 69.40543106,
+     "mints": 6,
+     "burns": 1,
+     "net": -22.52532242
+    },
+    "NBISB": {
+     "minted": 2062.88658216,
+     "burned": 23201.14418954,
+     "mints": 70,
+     "burns": 1,
+     "net": -21138.25760738
+    },
+    "SOXLB": {
+     "minted": 47231.53980743,
+     "burned": 118096.45364826,
+     "mints": 157,
+     "burns": 1,
+     "net": -70864.91384083
+    },
+    "DRAMB": {
+     "minted": 0,
+     "burned": 22473.06558914,
+     "mints": 0,
+     "burns": 1,
+     "net": -22473.06558914
+    },
+    "CBRSB": {
+     "minted": 1131.70070073,
+     "burned": 3079.7027865,
+     "mints": 14,
+     "burns": 1,
+     "net": -1948.00208577
+    },
+    "DJTB": {
+     "minted": 2636.79189228,
+     "burned": 2395.1887923,
+     "mints": 9,
+     "burns": 1,
+     "net": 241.60309998
     }
    },
    "check": {
