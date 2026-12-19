@@ -1,6 +1,7 @@
-name: One-off freshness test
-# r493 · Run by hand. Runs the two new jobs (issuer lists, report links) once and prints what they would write.
-# Writes nothing to the repository, commits nothing.
+name: One-off Grayscale spreadsheet test
+# r285 · Run by hand once (Actions → this workflow → Run workflow). Fetches each Grayscale "product performance"
+# spreadsheet linked from the fund pages and prints what it holds, to see whether it carries bitcoin or ether held
+# with a date. Writes nothing, commits nothing; read the result in the run log, then the workflow can be deleted.
 on:
   workflow_dispatch:
 permissions:
@@ -14,6 +15,5 @@ jobs:
       - uses: actions/setup-node@v4
         with:
           node-version: '20'
-      - run: sudo apt-get install -y -q poppler-utils >/dev/null
-      - run: REGS_DEBUG=1 node tools/stable_regs.mjs && cat stable_regs.json
-      - run: node tools/reports.mjs && cat reports.json
+      - name: Read Grayscale's spreadsheets once
+        run: node tools/gs_probe.mjs

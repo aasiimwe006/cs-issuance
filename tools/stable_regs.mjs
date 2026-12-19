@@ -49,13 +49,12 @@ function cbuae(b) {
   const SKIP = /^(No|Institution|Name|License|Licence|Type|Category|Page|CBUAE|Classification|National|Foreign|Company|Abu|Dhabi|Dubai|Sharjah|Head|office|\d+\.?)$/;
   const names = ids.map(() => []);
   for (let j = 0; j < L.length; j++) {
-    if (ids.some(x => x.k === j) && false) continue;
-    let p = L[j].replace(/^\s+/, '').slice(0, 34).replace(/\s{2,}.*$/, '').replace(/^\d+\.?\s+/, '').trim();
+    let p = L[j].slice(0, 40).replace(/^\s+/, '').replace(/^\d+\.?\s+/, '').replace(/\s{2,}.*$/, '').trim();
     if (!p || SKIP.test(p) || /\d{2}\.\d{2}\.\d{2}\./.test(p) || /Payment Token|Page \d|Classification/.test(p)) continue;
     let best = -1, bd = 1e9; ids.forEach((x, n) => { const d = Math.abs(x.k - j) - (x.k > j ? 0.5 : 0); if (d < bd) { bd = d; best = n; } });
     if (best >= 0 && bd <= 4 && !heads.some(h => (h.k > Math.min(j, ids[best].k) && h.k < Math.max(j, ids[best].k)))) names[best].push(p);
   }
-  ids.forEach((x, n) => { const h = heads.filter(y => y.k < x.k).pop(); E.push({ section: h ? h.head : null, licence: x.licence, name: names[n].join(' ').replace(/\s+/g, ' ').trim() || null }); });
+  ids.forEach((x, n) => { const h = heads.filter(y => y.k < x.k).pop(); E.push({ section: h ? h.head : null, licence: x.licence, name: names[n].join(' ').replace(/(^|\s)[.\-–]+(?=\s|$)/g, ' ').replace(/\s+/g, ' ').trim() || null }); });
   if (!E.length) throw new Error('no licence numbers found in the Payment Token Services section');
   return { entries: E, as_of: asOf, key: x => (x.section || '') + '|' + x.licence };
 }

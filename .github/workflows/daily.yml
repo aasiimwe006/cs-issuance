@@ -20,6 +20,7 @@ on:
         default: '1'
 permissions:
   contents: write
+  issues: write
 concurrency:
   group: issuance
   cancel-in-progress: false
@@ -82,6 +83,16 @@ jobs:
       - name: ESMA's interim MiCA register (r491)
         if: always()
         run: node tools/mica.mjs
+      - name: Stablecoin issuer lists, HKMA, CBUAE and NYDFS (r493)
+        if: always()
+        run: |
+          sudo apt-get install -y -q poppler-utils >/dev/null 2>&1 || echo "poppler-utils not installed; the CBUAE PDF is skipped"
+          node tools/stable_regs.mjs
+      - name: New issuer reports, detected by link, alerts as issues (r493)
+        if: always()
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: node tools/reports.mjs
       - name: Options open interest by expiry, Deribit and OKX (r490)
         if: always()
         run: node tools/options.mjs
@@ -146,6 +157,8 @@ jobs:
           if [ -f leverage.json ]; then git add leverage.json; fi
           if [ -f options.json ]; then git add options.json; fi
           if [ -f mica.json ]; then git add mica.json; fi
+          if [ -f stable_regs.json ]; then git add stable_regs.json; fi
+          if [ -f reports.json ]; then git add reports.json; fi
           if [ -f network.json ]; then git add network.json; fi
           if [ -f buidl.json ]; then git add buidl.json; fi
           if [ -f tkfunds.json ]; then git add tkfunds.json; fi
