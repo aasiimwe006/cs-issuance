@@ -5,7 +5,8 @@
    regulator's own page still shows it:
      esma   ESMA interim MiCA CASP file (CSV): the row's LEI and entity name, parsed exactly; also lists any
             new CASP whose name carries a tracked exchange's name, for review (never added automatically)
-     vara   VARA public register page: the licence reference and the entity name
+     vara   VARA public register page: the licence reference and the entity name; also lists any VARA licence naming a tracked
+            exchange whose reference the site does not carry, for review (r497)
      sfc    SFC lists of virtual asset trading platforms: the entity name
      nydfs  NYDFS regulated entities page: the entity name
      mas    MAS directory, major payment institutions with digital payment token service (print view): the entity name
@@ -137,6 +138,15 @@ async function main() {
   }
   if (esma) { const known = new Set(doc.exchanges.flatMap(x => x.licences.filter(r => r.register === 'esma').map(r => (r.reference || '').replace(/^LEI\s*/, ''))));
     for (const c of esma) { const b = brand.find(b => b.re.test(c.ae_lei_name) || b.re.test(c.ae_commercial_name)); if (b && !known.has(c.ae_lei)) out.review.push({ key: b.id + '|esma|' + c.ae_lei_name, note: 'new or untracked CASP naming a tracked exchange: ' + c.ae_lei_name + ' (' + c.ae_competentAuthority + ', ' + c.ac_authorisationNotificationDate + '); check it is the exchange’s own entity before adding' }); } }
+  /* r497 · VARA, as for ESMA (founder 19 Dec 2026, after Bitget's VARA licence of 16 Dec was found by hand): a licence on VARA's own register
+     whose row names a tracked exchange and whose reference the site does not carry is listed for review, never added automatically.
+     Each VL/… reference is read with the text since the reference before it, which holds that row's name. */
+  if (doc.registers.vara && doc.registers.vara.url) { const p = await page('vara', doc.registers.vara.url);
+    if (p.ok && p.raw) { const txt = p.raw.replace(/<script[\s\S]*?<\/script>|<style[\s\S]*?<\/style>/gi, ' ').replace(/<[^>]+>/g, ' ').replace(/&amp;/g, '&').replace(/&#039;|&#39;/g, "'").replace(/\s+/g, ' ');
+      const known = new Set(doc.exchanges.flatMap(x => x.licences.filter(r => r.register === 'vara').map(r => (r.reference || '').split(' · ')[0].trim())));
+      let last = 0; for (const m of txt.matchAll(/\b(VL|IPA)\/\d\d\/\d\d\/\d{3}\b/g)) { const seg = txt.slice(last, m.index).slice(-220); last = m.index + m[0].length;
+        const b = brand.find(b => b.re.test(seg)); if (b && !known.has(m[0])) { const name = (seg.match(/([A-Z][\w&.,'’ -]{2,80}?(?:\([^)]{2,40}\))?)\s+(?:VASP Licence|In-Principle Approval|Licence)?\s*$/) || [])[1] || seg.trim().slice(-80);
+          out.review.push({ key: b.id + '|vara|' + m[0], note: 'licence on VARA’s register naming a tracked exchange that the site does not carry: ' + name.trim() + ' (' + m[0] + '); read the register and add the row on the founder’s approval' }); } } } }
   fs.writeFileSync(OUT, JSON.stringify(out) + '\n');
   const R = Object.values(out.rows), ok = R.filter(r => r.date === today).length, miss = R.filter(r => r.missing_since).length, un = R.filter(r => r.unchecked).length;
   console.log(`registers: ${ok} of ${R.length} rows confirmed today; ${miss} not found; ${un} not re-read; ${out.review.length} for review; pages ${Object.values(out.registers).filter(p => p.ok).length}/${Object.keys(out.registers).length} read`);
