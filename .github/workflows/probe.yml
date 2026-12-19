@@ -1,7 +1,6 @@
-name: One-off Grayscale spreadsheet test
-# r285 · Run by hand once (Actions → this workflow → Run workflow). Fetches each Grayscale "product performance"
-# spreadsheet linked from the fund pages and prints what it holds, to see whether it carries bitcoin or ether held
-# with a date. Writes nothing, commits nothing; read the result in the run log, then the workflow can be deleted.
+name: One-off MiCA register test
+# r491 · Run by hand once on the mica branch: downloads ESMA's interim MiCA register files and prints their
+# headers, row counts and sizes, to see whether ESMA answers GitHub's runners. Writes nothing back.
 on:
   workflow_dispatch:
 permissions:
@@ -11,9 +10,14 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 10
     steps:
-      - uses: actions/checkout@v4
-      - uses: actions/setup-node@v4
-        with:
-          node-version: '20'
-      - name: Read Grayscale's spreadsheets once
-        run: node tools/gs_probe.mjs
+      - name: Read the files once
+        run: |
+          for f in CASPS EMTWP ARTZZ NCASP OTHER Description_of_the_fields_in_the_interim_MiCA_register; do
+            u="https://www.esma.europa.eu/sites/default/files/2024-12/$f.csv"
+            code=$(curl -sS -A "cryptostatements-issuance (GitHub Actions; weekly public-register copy)" -D h.txt -o f.csv -w '%{http_code}' "$u")
+            echo "== $f HTTP $code bytes $(wc -c < f.csv) lines $(wc -l < f.csv) $(grep -i '^last-modified' h.txt | tr -d '\r') $(grep -i '^content-type' h.txt | tr -d '\r')"
+            file f.csv
+            head -c 1500 f.csv | iconv -f utf-8 -t utf-8 -c; echo
+            if [ "$f" = "EMTWP" ] || [ "$f" = "ARTZZ" ]; then echo "-- all rows"; cat f.csv | iconv -f utf-8 -t utf-8 -c | cut -c1-400; fi
+            if [ "$f" = "Description_of_the_fields_in_the_interim_MiCA_register" ]; then cat f.csv | iconv -f utf-8 -t utf-8 -c; fi
+          done
