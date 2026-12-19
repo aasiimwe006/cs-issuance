@@ -1,6 +1,7 @@
-name: One-off World Bank remittance file test
-# r491 · Run by hand once on the mica branch: downloads the World Bank's Remittance Prices Worldwide file and prints
-# its latest period, terms of use, and the UAE corridors. Writes nothing back.
+name: One-off Grayscale spreadsheet test
+# r285 · Run by hand once (Actions → this workflow → Run workflow). Fetches each Grayscale "product performance"
+# spreadsheet linked from the fund pages and prints what it holds, to see whether it carries bitcoin or ether held
+# with a date. Writes nothing, commits nothing; read the result in the run log, then the workflow can be deleted.
 on:
   workflow_dispatch:
 permissions:
@@ -8,33 +9,11 @@ permissions:
 jobs:
   probe:
     runs-on: ubuntu-latest
-    timeout-minutes: 15
+    timeout-minutes: 10
     steps:
-      - name: Read once
-        run: |
-          curl -sS -A "cryptostatements-issuance (GitHub Actions; quarterly open-data copy)" -o rpw.xlsx https://datacatalogfiles.worldbank.org/ddh-published/0037898/DR0095523/rpw_dataset_2011_2025_q3.xlsx
-          pip install --quiet openpyxl
-          python3 - <<'PY'
-          import openpyxl, collections, statistics as st
-          wb=openpyxl.load_workbook('rpw.xlsx',read_only=True)
-          print('TERMS', [c for r in wb['Terms of Use'].iter_rows(values_only=True) for c in r if c][:12])
-          ws=wb['Dataset (from Q2 2016)']; it=ws.iter_rows(values_only=True); hdr=[str(x) for x in next(it)]
-          print('COLS', hdr[:45])
-          I={h:i for i,h in enumerate(hdr)}
-          per=collections.Counter(); C=collections.defaultdict(list)
-          for r in it:
-              if not r or not r[1]: continue
-              p=r[I['period']]; per[p]+=1
-              if r[I['source_code']]=='ARE': C[(p,r[I['destination_name']])].append(r)
-          ps=sorted(per); print('PERIODS', ps[-6:], 'rows latest', per[ps[-1]])
-          L=ps[-1]
-          for p in ps[-2:]:
-              print('== UAE corridors', p)
-              for (pp,d),rows in sorted(C.items()):
-                  if pp!=p: continue
-                  t=[x for x in rows if x[I['transparent']]=='yes' and isinstance(x[I['cc1 total cost %']],(int,float))]
-                  costs=[x[I['cc1 total cost %']] for x in t]
-                  sp=collections.Counter(x[I['speed actual']] for x in rows)
-                  fts=collections.Counter(x[I['firm_type']] for x in rows)
-                  print(d, len(rows),'services', len(t),'transparent', 'avg %.2f'%st.mean(costs) if costs else '-', 'min %.2f'%min(costs) if costs else '-', dict(sp), dict(fts), rows[0][I['date']])
-          PY
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '20'
+      - name: Read Grayscale's spreadsheets once
+        run: node tools/gs_probe.mjs
