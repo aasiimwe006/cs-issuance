@@ -62,6 +62,7 @@ async function main() {
     }
   }
   P.alerts = P.alerts.slice(0, 300);
+  changed = true; /* 'checked' is written every day, so the site can tell a late job from a quiet page */
   if (changed) { P.about = 'Issuer report links seen on the issuers\u2019 own pages; a new link is an alert, never a figure. See tools/reports.mjs.'; P.checked = today; fs.writeFileSync(OUT, JSON.stringify(P, null, 1)); console.log('written ' + OUT); }
 }
 main().catch(e => { console.error(e); process.exit(0); });

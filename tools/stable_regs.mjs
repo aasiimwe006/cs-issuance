@@ -12,8 +12,8 @@
             New York. NYDFS publishes no separate register of stablecoin issuers, and says so nowhere else.
    Each list keeps the date read, the SHA-256 of what was read, and its entries. When the entries change, the
    added and removed ones are logged in 'changes' with the day seen. A list that cannot be read keeps its last
-   copy and records the error; nothing is inferred. Runs in the daily workflow; writes only when something
-   changed. Node 20; pdftotext (poppler-utils) for the CBUAE PDF. */
+   copy and records the error; nothing is inferred. Runs in the daily workflow; a list's copy changes only when the list
+   changed, and 'checked' records each day's run. Node 20; pdftotext (poppler-utils) for the CBUAE PDF. */
 import fs from 'node:fs'; import crypto from 'node:crypto'; import { execFileSync } from 'node:child_process';
 const OUT = 'stable_regs.json', HAND = 'stable_regs_hand.json', today = new Date().toISOString().slice(0, 10);
 const UA = { 'user-agent': 'cryptostatements-issuance (GitHub Actions; daily public-register copy)', accept: '*/*' };
@@ -77,7 +77,7 @@ async function main() {
     if (!url) { console.log(k + ': no link'); continue; }
     try {
       const b = await get(url), h = sha(b);
-      if (old && old.sha256 === h && old.url === url && !old.error) { console.log(k + ': unchanged'); continue; }
+      if (old && old.sha256 === h && old.url === url && !old.error) { old.read = today; console.log(k + ': unchanged'); continue; }
       const r = fn(b), key = r.key, E = r.entries; delete r.key;
       const before = new Map((old && old.entries || []).map(x => [key(x), x])), now = new Map(E.map(x => [key(x), x]));
       const added = [...now.keys()].filter(x => !before.has(x)), removed = [...before.keys()].filter(x => !now.has(x));
@@ -91,7 +91,8 @@ async function main() {
     }
   }
   P.changes = P.changes.slice(0, 200);
-  if (changed) { P.about = 'Stablecoin issuer lists copied from the regulators\u2019 own pages (HKMA, CBUAE, NYDFS). See tools/stable_regs.mjs.'; P.checked = today; fs.writeFileSync(OUT, JSON.stringify(P, null, 1)); console.log('written ' + OUT); }
-  else console.log('nothing changed');
+  /* 'checked' is the day of the last run, written every day so the site can tell a late job from an unchanged list */
+  P.about = 'Stablecoin issuer lists copied from the regulators\u2019 own pages (HKMA, CBUAE, NYDFS). See tools/stable_regs.mjs.'; P.checked = today;
+  fs.writeFileSync(OUT, JSON.stringify(P, null, 1)); console.log((changed ? 'written ' : 'checked, no list changed; written ') + OUT);
 }
 main().catch(e => { console.error(e); process.exit(0); });
