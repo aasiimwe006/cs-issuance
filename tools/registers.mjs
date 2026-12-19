@@ -144,7 +144,7 @@ async function main() {
   if (doc.registers.vara && doc.registers.vara.url) { const p = await page('vara', doc.registers.vara.url);
     if (p.ok && p.raw) { const txt = p.raw.replace(/<script[\s\S]*?<\/script>|<style[\s\S]*?<\/style>/gi, ' ').replace(/<[^>]+>/g, ' ').replace(/&amp;/g, '&').replace(/&#039;|&#39;/g, "'").replace(/\s+/g, ' ');
       const known = new Set(doc.exchanges.flatMap(x => x.licences.filter(r => r.register === 'vara').map(r => (r.reference || '').split(' · ')[0].trim())));
-      let last = 0; for (const m of txt.matchAll(/\b(VL|IPA)\/\d\d\/\d\d\/\d{3}\b/g)) { const seg = txt.slice(last, m.index).slice(-220); last = m.index + m[0].length;
+      let last = 0; for (const m of txt.matchAll(/\b(VL|IPA)\/\d\d\/\d\d\/\d{3}\b/g)) { const seg = txt.slice(last, m.index).slice(-220).split(/CMA-VASP-[\d-]+|Registration Number|\bActive\b|\bSuspended\b|\bRevoked\b/).pop(); last = m.index + m[0].length;
         const b = brand.find(b => b.re.test(seg)); if (b && !known.has(m[0])) { const name = (seg.match(/([A-Z][\w&.,'’ -]{2,80}?(?:\([^)]{2,40}\))?)\s+(?:VASP Licence|In-Principle Approval|Licence)?\s*$/) || [])[1] || seg.trim().slice(-80);
           out.review.push({ key: b.id + '|vara|' + m[0], note: 'licence on VARA’s register naming a tracked exchange that the site does not carry: ' + name.trim() + ' (' + m[0] + '); read the register and add the row on the founder’s approval' }); } } } }
   fs.writeFileSync(OUT, JSON.stringify(out) + '\n');
