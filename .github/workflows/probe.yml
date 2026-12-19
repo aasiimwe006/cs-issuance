@@ -1,7 +1,6 @@
-name: One-off Grayscale spreadsheet test
-# r285 · Run by hand once (Actions → this workflow → Run workflow). Fetches each Grayscale "product performance"
-# spreadsheet linked from the fund pages and prints what it holds, to see whether it carries bitcoin or ether held
-# with a date. Writes nothing, commits nothing; read the result in the run log, then the workflow can be deleted.
+name: One-off freshness test
+# r493 · Run by hand once. Tests which firms' feeds, issuer report pages and regulator lists answer a server, and prints
+# the October 2026 PYUSD and RLUSD reports for the founder's review. Writes nothing, commits nothing.
 on:
   workflow_dispatch:
 permissions:
@@ -15,5 +14,5 @@ jobs:
       - uses: actions/setup-node@v4
         with:
           node-version: '20'
-      - name: Read Grayscale's spreadsheets once
-        run: node tools/gs_probe.mjs
+      - run: sudo apt-get install -y -q poppler-utils >/dev/null
+      - run: node tools/fresh_probe.mjs
