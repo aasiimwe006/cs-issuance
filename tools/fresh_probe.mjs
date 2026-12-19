@@ -45,7 +45,8 @@ async function get(url) {
     const b = Buffer.from(await r.arrayBuffer()); return { status: r.status, type: r.headers.get('content-type') || '', final: r.url, b }; }
   catch (e) { return { status: 0, type: '', final: url, b: Buffer.alloc(0), err: String(e.message || e) }; }
 }
-console.log('=== FEEDS ===');
+const ONLY = process.env.ONLY || '';
+if (!ONLY) { console.log('=== FEEDS ===');
 for (const [k, u] of Object.entries(FEEDS)) {
   const r = await get(u); const t = r.b.toString('utf8');
   const items = [...t.matchAll(/<(item|entry)[\s>][\s\S]*?<\/\1>/g)].slice(0, 6).map(m => {
@@ -53,6 +54,7 @@ for (const [k, u] of Object.entries(FEEDS)) {
     return '   · ' + d.trim().slice(0, 31) + ' | ' + ti.replace(/<!\[CDATA\[|\]\]>/g, '').trim().slice(0, 110); });
   console.log(`${k} ${r.status} ${r.type.slice(0, 30)} ${r.b.length}b items=${(t.match(/<(item|entry)[\s>]/g) || []).length} ${r.err || ''} ${r.final !== u ? '→ ' + r.final : ''}`);
   items.forEach(x => console.log(x));
+}
 }
 console.log('=== PAGES ===');
 for (const [k, u] of Object.entries(PAGES)) {
@@ -62,13 +64,13 @@ for (const [k, u] of Object.entries(PAGES)) {
   console.log(`${k} ${r.status} ${r.type.slice(0, 30)} ${r.b.length}b ${r.err || ''} pdf-links=${links.length}`);
   links.forEach(l => console.log('   ' + l));
   if (k === 'hkma' || k === 'nydfs') { const txt = t.replace(/<script[\s\S]*?<\/script>|<style[\s\S]*?<\/style>/g, '').replace(/<[^>]+>/g, ' ').replace(/&nbsp;|&#160;/g, ' ').replace(/&amp;/g, '&').replace(/\s+/g, ' ');
-    const i = k === 'hkma' ? txt.search(/Register of Licensees|licensee/i) : txt.search(/stablecoin|Regulated Entities/i); console.log('   TEXT: ' + txt.slice(Math.max(0, i), i + (k === 'hkma' ? 2500 : 1500))); }
-  if (k === 'cbuae' && r.status === 200) { const i = t.search(/payment token|stored value|stablecoin/i); console.log('   TEXT(' + t.length + '): ' + (i < 0 ? 'no payment-token section found' : t.slice(i, i + 3000))); }
+    const i = k === 'hkma' ? Math.max(0, txt.search(/Anchorpoint|Name of licensee|Licensee name/i) - 600) : txt.search(/stablecoin|Regulated Entities/i); console.log('   TEXT: ' + txt.slice(Math.max(0, i), i + (k === 'hkma' ? 2500 : 1500))); }
+  if (k === 'cbuae' && r.status === 200) { const hits = [...t.matchAll(/payment token|token issuer|stablecoin|AE Coin|Universal|RAKBank|Zand/gi)].map(m => m.index); console.log('   CBUAE hits ' + hits.length); let last = -5000; for (const h of hits) { if (h - last < 2500) continue; last = h; console.log('   >>> ' + t.slice(Math.max(0, h - 600), h + 1900)); } }
   if (k === 'jltxx') { const i = t.search(/Fund Assets/); console.log('   TEXT: ' + t.slice(i, i + 400).replace(/\s+/g, ' ')); }
 }
 console.log('=== PDFS ===');
 for (const [k, u] of Object.entries(PDFS)) {
   const r = await get(u); console.log(`${k} ${r.status} ${r.type} ${r.b.length}b ${r.err || ''}`);
   if (r.status !== 200) continue; fs.writeFileSync('/tmp/a.pdf', r.b);
-  try { console.log(execFileSync('pdftotext', ['-layout', '/tmp/a.pdf', '-'], { maxBuffer: 1e8 }).toString().replace(/\n{3,}/g, '\n\n').slice(0, 14000)); } catch (e) { console.log('pdftotext failed ' + e.message); }
+  try { console.log(execFileSync('pdftotext', ['-layout', '/tmp/a.pdf', '-'], { maxBuffer: 1e8 }).toString().replace(/\n{3,}/g, '\n\n').replace(/^[\s\S]*?(?=Summary|CRITERIA)/, '').slice(0, 16000)); } catch (e) { console.log('pdftotext failed ' + e.message); }
 }
