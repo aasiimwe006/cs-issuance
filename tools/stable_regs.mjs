@@ -1,0 +1,89 @@
+/* stable_regs.mjs — CRYPTO STATEMENTS · stablecoin issuer lists, copied whole (r493, founder 19 Dec 2026)
+
+   Freshness change 4. The MiCA form (mica.mjs) applied to three more regulators' own lists:
+     hkma   HKMA · Register of Licensees under the Stablecoins Ordinance (Cap. 656): name, licence number,
+            effective date, and the page's "Last revision date".
+     cbuae  CBUAE · CB Register, section "Payment Token Services": every licence number in the section, by
+            sub-heading, with the institution's name as far as the PDF's two-column layout lets it be read
+            (a name that cannot be read cleanly is left empty, never guessed). The CBUAE's web pages refuse
+            automated reads, so the link to the newest monthly register is supplied by hand in
+            stable_regs_hand.json; the PDF itself is read here.
+     nydfs  NYDFS · the Greenlist on its Virtual Currency page: the coins marked approved for issuance in
+            New York. NYDFS publishes no separate register of stablecoin issuers, and says so nowhere else.
+   Each list keeps the date read, the SHA-256 of what was read, and its entries. When the entries change, the
+   added and removed ones are logged in 'changes' with the day seen. A list that cannot be read keeps its last
+   copy and records the error; nothing is inferred. Runs in the daily workflow; writes only when something
+   changed. Node 20; pdftotext (poppler-utils) for the CBUAE PDF. */
+import fs from 'node:fs'; import crypto from 'node:crypto'; import { execFileSync } from 'node:child_process';
+const OUT = 'stable_regs.json', HAND = 'stable_regs_hand.json', today = new Date().toISOString().slice(0, 10);
+const UA = { 'user-agent': 'cryptostatements-issuance (GitHub Actions; daily public-register copy)', accept: '*/*' };
+const URLS = { hkma: 'https://www.hkma.gov.hk/eng/regulatory-resources/registers/register-of-licensed-stablecoin-issuers/',
+               nydfs: 'https://www.dfs.ny.gov/virtual_currency_businesses' };
+const sha = b => crypto.createHash('sha256').update(b).digest('hex');
+const txt = h => h.replace(/<script[\s\S]*?<\/script>|<style[\s\S]*?<\/style>/gi, ' ').replace(/<\/(td|th|li|p|tr|div|h\d)>/gi, ' | ').replace(/<[^>]+>/g, ' ')
+  .replace(/&nbsp;|&#160;/g, ' ').replace(/&amp;/g, '&').replace(/&#8217;|&rsquo;/g, '’').replace(/&#038;/g, '&').replace(/[ \t]+/g, ' ').replace(/(\s*\|\s*)+/g, ' | ');
+async function get(url) { const r = await fetch(url, { headers: UA, redirect: 'follow', signal: AbortSignal.timeout(30000) }); if (!r.ok) throw new Error('HTTP ' + r.status); return Buffer.from(await r.arrayBuffer()); }
+
+function hkma(b) {
+  const t = txt(b.toString('utf8')), E = [];
+  const s = t.slice(Math.max(0, t.search(/Licensed Stablecoin Issuers/i)));
+  for (const m of s.matchAll(/\|?\s*([A-Z][^|:]{3,160}?)\s+Address:\s*([^|]+?)\s*\|\s*(\S+@\S+)\s*\|\s*(FRS\d+)\s*\|\s*(\d\d)\/(\d\d)\/(\d{4})/g))
+    E.push({ name: m[1].trim(), licence: m[4], effective: `${m[7]}-${m[6]}-${m[5]}`, address: m[2].trim() });
+  const rev = (t.match(/Last revision date\s*:\s*([0-9]{1,2} [A-Z][a-z]+ \d{4})/) || [])[1] || null;
+  if (!E.length) throw new Error('no licensee rows found: the page layout may have changed');
+  return { entries: E, revised: rev, key: x => x.licence };
+}
+function cbuae(b) {
+  fs.writeFileSync('/tmp/cbuae.pdf', b); const t = execFileSync('pdftotext', ['-layout', '/tmp/cbuae.pdf', '-'], { maxBuffer: 1e8 }).toString();
+  const asOf = (t.match(/as of\s+([A-Z][a-z]+ \d{4})/i) || [])[1] || null, i = t.search(/Payment Token Services/);
+  if (i < 0) throw new Error('no Payment Token Services section found');
+  const L = t.slice(i).split('\n'), E = []; let head = null;
+  for (let k = 0; k < L.length; k++) {
+    const line = L[k], lat = line.replace(/[\u0600-\u06FF\uFB50-\uFDFF\uFE70-\uFEFF\u200E\u200F\u202A-\u202E]+/g, ' ');
+    const h = lat.match(/^\s*((?:Dirham|Foreign)?\s*Payment Token [A-Z][A-Za-z ,]+?)\s{2,}|^\s*((?:Dirham|Foreign) Payment Token [A-Za-z ]+|Payment Token (?:Conversion|Custody and Transfer)[A-Za-z ,]*)\s*$/);
+    if (h && !/Services\s*$/.test((h[1] || h[2]).trim()) && !/\d{2}\.\d{2}\.\d{2}\./.test(lat)) { head = (h[1] || h[2]).trim(); continue; }
+    const id = lat.match(/\b(\d{2}\.\d{2}\.\d{2}\.\d{3}\.\d{4}\.\d{2})\b/); if (!id) continue;
+    // the name sits in the left column, on the ID's line and the lines just above and below it, until a blank gap
+    const left = j => (L[j] || '').replace(/[\u0600-\u06FF\uFB50-\uFDFF\uFE70-\uFEFF\u200E\u200F\u202A-\u202E]+/g, ' ').slice(0, 40).replace(/^\s*\d+\.?\s+/, '').replace(/\s{2,}.*$/, '').trim();
+    const parts = []; for (let j = k - 3; j <= k + 3; j++) { const p = left(j); if (p && !/^(No|Institution|Name|License|Type|Category|Page|CBUAE|National|Company|Abu|Dhabi|Dubai)\b/.test(p) && !/\d{2}\.\d{2}\./.test(p)) parts.push(p); }
+    E.push({ section: head, licence: id[1], name: parts.join(' ').replace(/\s+/g, ' ').trim() || null });
+  }
+  if (!E.length) throw new Error('no licence numbers found in the Payment Token Services section');
+  return { entries: E, as_of: asOf, key: x => (x.section || '') + '|' + x.licence };
+}
+function nydfs(b) {
+  const t = txt(b.toString('utf8')), i = t.search(/Greenlist/i); if (i < 0) throw new Error('no Greenlist section found');
+  const s = t.slice(i, i + 20000), E = [];
+  if (process.env.REGS_DEBUG) console.log('NYDFS TEXT: ' + s.slice(0, 6000));
+  for (const m of s.matchAll(/\|\s*([^|]{2,80}?)\s*\(([A-Z0-9₮.]{2,10})\)\s*\|([^|]{0,200}?approved for issuance[^|]*)/gi)) E.push({ name: m[1].trim(), symbol: m[2], note: m[3].trim().slice(0, 200) });
+  if (!E.length) throw new Error('no coins marked "approved for issuance" found');
+  return { entries: E, key: x => x.symbol };
+}
+async function main() {
+  let P = { lists: {}, changes: [] }; if (fs.existsSync(OUT)) { try { P = JSON.parse(fs.readFileSync(OUT, 'utf8')); } catch (e) { console.error(OUT + ' does not parse; left untouched.'); return; } }
+  const hand = fs.existsSync(HAND) ? JSON.parse(fs.readFileSync(HAND, 'utf8')) : {};
+  const jobs = { hkma: [URLS.hkma, hkma], cbuae: [hand.cbuae_url, cbuae], nydfs: [URLS.nydfs, nydfs] };
+  let changed = false;
+  for (const [k, [url, fn]] of Object.entries(jobs)) {
+    const old = P.lists[k] || null;
+    if (!url) { console.log(k + ': no link'); continue; }
+    try {
+      const b = await get(url), h = sha(b);
+      if (old && old.sha256 === h && old.url === url && !old.error) { console.log(k + ': unchanged'); continue; }
+      const r = fn(b), key = r.key, E = r.entries; delete r.key;
+      const before = new Map((old && old.entries || []).map(x => [key(x), x])), now = new Map(E.map(x => [key(x), x]));
+      const added = [...now.keys()].filter(x => !before.has(x)), removed = [...before.keys()].filter(x => !now.has(x));
+      if (old && old.entries && (added.length || removed.length)) P.changes.unshift({ list: k, seen: today, added: added.map(x => now.get(x)), removed: removed.map(x => before.get(x)) });
+      P.lists[k] = { url, read: today, sha256: h, bytes: b.length, ...r };
+      console.log(`${k}: ${E.length} entries${old ? `, +${added.length} −${removed.length}` : ' (first copy)'}`); changed = true;
+    } catch (e) {
+      console.log(`${k}: not read (${e.message}); last copy kept`);
+      if (old) { if (old.error !== e.message) { old.error = e.message; old.error_seen = today; changed = true; } }
+      else { P.lists[k] = { url, error: e.message, error_seen: today }; changed = true; }
+    }
+  }
+  P.changes = P.changes.slice(0, 200);
+  if (changed) { P.about = 'Stablecoin issuer lists copied from the regulators\u2019 own pages (HKMA, CBUAE, NYDFS). See tools/stable_regs.mjs.'; P.checked = today; fs.writeFileSync(OUT, JSON.stringify(P, null, 1)); console.log('written ' + OUT); }
+  else console.log('nothing changed');
+}
+main().catch(e => { console.error(e); process.exit(0); });
