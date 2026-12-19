@@ -742,7 +742,15 @@
   {
    "id": "bitget",
    "name": "Bitget",
-   "licences": []
+   "licences": [
+    {
+     "entity": "BTGT MENA FZE (Bitget)",
+     "register": "vara",
+     "reference": "VL/26/12/003 · CMA-VASP-1000000-0083",
+     "source": "https://www.vara.ae/en/licenses-and-register/public-register/",
+     "assets_handled": null
+    }
+   ]
   },
   {
    "id": "kucoin",
