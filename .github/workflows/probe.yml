@@ -1,6 +1,7 @@
-name: One-off MiCA register test
-# r491 · Run by hand once on the mica branch: runs tools/mica.mjs in the checkout and prints what it would store.
-# Writes nothing back, commits nothing.
+name: One-off Grayscale spreadsheet test
+# r285 · Run by hand once (Actions → this workflow → Run workflow). Fetches each Grayscale "product performance"
+# spreadsheet linked from the fund pages and prints what it holds, to see whether it carries bitcoin or ether held
+# with a date. Writes nothing, commits nothing; read the result in the run log, then the workflow can be deleted.
 on:
   workflow_dispatch:
 permissions:
@@ -14,8 +15,5 @@ jobs:
       - uses: actions/setup-node@v4
         with:
           node-version: '20'
-      - name: Read once
-        run: |
-          node tools/mica.mjs
-          node -e "const m=require('./mica.json');for(const [k,v] of Object.entries(m.files))console.log(k,v.rows,v.last_modified,v.bytes);for(const [k,L] of Object.entries(m.lists)){const s={};L.forEach(x=>s[x.state]=(s[x.state]||0)+1);console.log(k,L.length,'entries',new Set(L.map(x=>x.lei||x.entity)).size,'distinct',JSON.stringify(s))};console.log(JSON.stringify(m.lists.EMTWP.slice(0,3)));console.log(JSON.stringify(m.lists.CASPS.filter(x=>/Coinbase|OKX|Bybit|Payward|Bitpanda|Crypto.com|Foris|Gemini|Binance|Kraken/i.test(x.entity)).map(x=>[x.entity,x.lei,x.authorised,x.withdrawn])))"
-          ls -la mica.json
+      - name: Read Grayscale's spreadsheets once
+        run: node tools/gs_probe.mjs
