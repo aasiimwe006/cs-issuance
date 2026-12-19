@@ -1,8 +1,18 @@
 {
  "about": "Official wire archive: every official and issuer release the site’s /api/news showed, appended every three hours by tools/official_wire.mjs from https://cryptostatements.ai/api/news, never edited or removed. t is the publisher’s feed time (a feed time is never a clock); first_seen is when this archive first saw it. Official releases are kept only when the title names a digital-asset subject; issuer items are the companies’ own feeds and SEC filing feeds. A release is a primary source, not a record. runs lists the last 60 reads, with any feed that failed.",
- "updated": "2026-12-19T05:28:50.409Z",
- "count": 19,
+ "updated": "2026-12-19T12:33:00.473Z",
+ "count": 21,
  "runs": [
+  {
+   "at": "2026-12-19T12:33:00.473Z",
+   "ok": true,
+   "added": 2,
+   "asof": "2026-12-19T12:28:39.877Z",
+   "failed": [
+    "fed: HTTP 404",
+    "cbuae: HTTP 403"
+   ]
+  },
   {
    "at": "2026-12-19T05:28:50.409Z",
    "ok": true,
@@ -166,6 +176,15 @@
  ],
  "items": [
   {
+   "t": "2026-12-18T22:21:58.000Z",
+   "src": "tether",
+   "name": "Tether",
+   "kind": "issuer",
+   "title": "Tether Announces Strategic Transition to Discontinue USD₮ Support on Tezos and Kava",
+   "link": "https://tether.io/news/tether-announces-strategic-transition-to-discontinue-usdt-support-on-tezos-and-kava/",
+   "first_seen": "2026-12-19T12:33:00.473Z"
+  },
+  {
    "t": "2026-12-17T00:00:00.000Z",
    "src": "kraken",
    "name": "Kraken",
@@ -253,6 +272,15 @@
    "link": "https://www.sec.gov/newsroom/press-releases/2026-126-sec-proposes-amendments-broker-dealer-financial-responsibility-requirements-crypto-assets",
    "kw": "crypto",
    "first_seen": "2026-12-11T16:06:00.755Z"
+  },
+  {
+   "t": "2026-12-08T13:00:00.000Z",
+   "src": "tether",
+   "name": "Tether",
+   "kind": "issuer",
+   "title": "Tether Announces Planned Strategic Investment in Ethena Labs to Expand Digital Asset Liquidity Across Decentralized Finance",
+   "link": "https://tether.io/news/tether-announces-planned-strategic-investment-in-ethena-labs-to-expand-digital-asset-liquidity-across-decentralized-finance/",
+   "first_seen": "2026-12-19T12:33:00.473Z"
   },
   {
    "t": "2026-12-07T13:00:16.000Z",
