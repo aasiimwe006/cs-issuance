@@ -22,12 +22,13 @@ const PAGES = [
   { id: 'rlusd', label: 'RLUSD (Ripple)', series: ['rlusd-circulation', 'rlusd-reserves'], url: 'https://ripple.com/products/stablecoin/transparency/', rx: /https:\/\/cdn\.sanity\.io\/files\/[a-z0-9]+\/production\/[a-f0-9]+\.pdf/g },
   { id: 'usdc', label: 'USDC (Circle)', series: ['usdc-circulation', 'usdc-reserves'], url: 'https://www.circle.com/transparency', rx: /https:\/\/[0-9a-z.-]*hubspotusercontent[^"'\s<>)]*?\.pdf/g },
   { id: 'tether', label: 'Tether (USD₮, XAU₮)', series: ['usdt-circulation', 'xaut-supply'], url: 'https://tether.io/feed/', feed: /attestation|assurance|reserves? report|independent auditor/i },
-  { id: 'jltxx', label: 'JLTXX (J.P. Morgan AM)', series: ['jltxx-aum'], url: 'https://am.jpmorgan.com/us/en/asset-management/adv/products/jpmorgan-onchain-liquidity-token-money-market-fund-token-class-46655r119.md', asof: /Fund Assets \(As of (\d\d\/\d\d\/\d{4})\)/ }
+  { id: 'jltxx', label: 'JLTXX (J.P. Morgan AM)', series: ['jltxx-aum'], url: 'https://am.jpmorgan.com/us/en/asset-management/adv/products/jpmorgan-onchain-liquidity-token-money-market-fund-token-class-46655r119.md', asof: /Fund Assets\W{0,4}\(?As of (\d\d\/\d\d\/\d{4})/gi }
 ];
 function linksOf(p, t) {
   if (p.feed) return [...t.matchAll(/<item\b[\s\S]*?<\/item>/gi)].map(m => { const ti = (m[0].match(/<title>([\s\S]*?)<\/title>/) || [])[1] || '', l = (m[0].match(/<link>([\s\S]*?)<\/link>/) || [])[1] || '';
     return p.feed.test(ti) ? { u: l.trim(), title: ti.replace(/<!\[CDATA\[|\]\]>/g, '').replace(/&#8217;/g, '’').replace(/&amp;/g, '&').trim().slice(0, 200) } : null; }).filter(x => x && /^https:\/\//.test(x.u));
-  if (p.asof) { const m = t.match(p.asof); return m ? [{ u: p.url + '#month-end-' + m[1].slice(6) + '-' + m[1].slice(0, 2) + '-' + m[1].slice(3, 5), title: 'Month-end Fund Assets as of ' + m[1] }] : []; }
+  if (p.asof) { const D = [...new Set([...t.matchAll(p.asof)].map(m => m[1]))].filter(d => { const [mm, dd, yy] = d.split('/').map(Number); return new Date(Date.UTC(yy, mm, 0)).getUTCDate() === dd; });
+    return D.map(d => ({ u: p.url + '#month-end-' + d.slice(6) + '-' + d.slice(0, 2) + '-' + d.slice(3, 5), title: 'Month-end Fund Assets as of ' + d })); }
   return [...new Set([...t.matchAll(p.rx)].map(m => m[0].replace(/^http:/, 'https:')))].map(u => ({ u }));
 }
 async function issue(title, body) {
@@ -42,7 +43,7 @@ async function main() {
     const old = P.pages[p.id];
     try {
       const r = await fetch(p.url, { headers: UA, redirect: 'follow', signal: AbortSignal.timeout(30000) }); if (!r.ok) throw new Error('HTTP ' + r.status);
-      const L = linksOf(p, await r.text()); if (!L.length) throw new Error('no report links found: the page layout may have changed');
+      const L = linksOf(p, await r.text()); if (!L.length && !p.feed) throw new Error('no report links found: the page layout may have changed');
       const known = new Map((old && old.links || []).map(x => [x.u, x])), fresh = L.filter(x => !known.has(x.u));
       if (!old || !old.links) { P.pages[p.id] = { label: p.label, series: p.series, url: p.url, read: today, baseline: today, links: L.map(x => ({ ...x, first_seen: null })) }; changed = true; console.log(`${p.id}: baseline, ${L.length} links`); continue; }
       for (const x of fresh) {

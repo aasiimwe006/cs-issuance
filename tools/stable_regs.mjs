@@ -25,9 +25,9 @@ const txt = h => h.replace(/<script[\s\S]*?<\/script>|<style[\s\S]*?<\/style>/gi
 async function get(url) { const r = await fetch(url, { headers: UA, redirect: 'follow', signal: AbortSignal.timeout(30000) }); if (!r.ok) throw new Error('HTTP ' + r.status); return Buffer.from(await r.arrayBuffer()); }
 
 function hkma(b) {
-  const t = txt(b.toString('utf8')), E = [];
-  const s = t.slice(Math.max(0, t.search(/Licensed Stablecoin Issuers/i)));
-  for (const m of s.matchAll(/\|?\s*([A-Z][^|:]{3,160}?)\s+Address:\s*([^|]+?)\s*\|\s*(\S+@\S+)\s*\|\s*(FRS\d+)\s*\|\s*(\d\d)\/(\d\d)\/(\d{4})/g))
+  const t = txt(b.toString('utf8')).replace(/\s*\|\s*/g, ' '), E = [];
+  const s = t.slice(Math.max(0, t.search(/Effective Date \(dd\/mm\/yyyy\)/i) + 27));
+  for (const m of s.matchAll(/([A-Z][A-Za-z&’'().,\- ]{3,160}?)\s+Address:\s*(.+?)\s+(\S+@\S+)\s+(FRS\d+)\s+(\d\d)\/(\d\d)\/(\d{4})/g))
     E.push({ name: m[1].trim(), licence: m[4], effective: `${m[7]}-${m[6]}-${m[5]}`, address: m[2].trim() });
   const rev = (t.match(/Last revision date\s*:\s*([0-9]{1,2} [A-Z][a-z]+ \d{4})/) || [])[1] || null;
   if (!E.length) throw new Error('no licensee rows found: the page layout may have changed');
@@ -37,27 +37,36 @@ function cbuae(b) {
   fs.writeFileSync('/tmp/cbuae.pdf', b); const t = execFileSync('pdftotext', ['-layout', '/tmp/cbuae.pdf', '-'], { maxBuffer: 1e8 }).toString();
   const asOf = (t.match(/as of\s+([A-Z][a-z]+ \d{4})/i) || [])[1] || null, i = t.search(/Payment Token Services/);
   if (i < 0) throw new Error('no Payment Token Services section found');
-  const L = t.slice(i).split('\n'), E = []; let head = null;
+  const AR = /[\u0600-\u06FF\uFB50-\uFDFF\uFE70-\uFEFF\u200E\u200F\u202A-\u202E]+/g, L = t.slice(i).split('\n').map(x => x.replace(AR, ' ')), E = [], ids = [], heads = [];
+  // pass 1: sub-headings and the lines holding a licence number
   for (let k = 0; k < L.length; k++) {
-    const line = L[k], lat = line.replace(/[\u0600-\u06FF\uFB50-\uFDFF\uFE70-\uFEFF\u200E\u200F\u202A-\u202E]+/g, ' ');
-    const h = lat.match(/^\s*((?:Dirham|Foreign)?\s*Payment Token [A-Z][A-Za-z ,]+?)\s{2,}|^\s*((?:Dirham|Foreign) Payment Token [A-Za-z ]+|Payment Token (?:Conversion|Custody and Transfer)[A-Za-z ,]*)\s*$/);
-    if (h && !/Services\s*$/.test((h[1] || h[2]).trim()) && !/\d{2}\.\d{2}\.\d{2}\./.test(lat)) { head = (h[1] || h[2]).trim(); continue; }
-    const id = lat.match(/\b(\d{2}\.\d{2}\.\d{2}\.\d{3}\.\d{4}\.\d{2})\b/); if (!id) continue;
-    // the name sits in the left column, on the ID's line and the lines just above and below it, until a blank gap
-    const left = j => (L[j] || '').replace(/[\u0600-\u06FF\uFB50-\uFDFF\uFE70-\uFEFF\u200E\u200F\u202A-\u202E]+/g, ' ').slice(0, 40).replace(/^\s*\d+\.?\s+/, '').replace(/\s{2,}.*$/, '').trim();
-    const parts = []; for (let j = k - 3; j <= k + 3; j++) { const p = left(j); if (p && !/^(No|Institution|Name|License|Type|Category|Page|CBUAE|National|Company|Abu|Dhabi|Dubai)\b/.test(p) && !/\d{2}\.\d{2}\./.test(p)) parts.push(p); }
-    E.push({ section: head, licence: id[1], name: parts.join(' ').replace(/\s+/g, ' ').trim() || null });
+    const id = L[k].match(/\b(\d{2}\.\d{2}\.\d{2}\.\d{3}\.\d{4}\.\d{2})\b/);
+    if (id) { ids.push({ k, licence: id[1] }); continue; }
+    const h = L[k].trim().match(/^((?:Dirham |Foreign )?Payment Token (?!Services)[A-Z][A-Za-z ,]*?)(?:\s{2,}.*)?$/);
+    if (h) heads.push({ k, head: h[1].trim() });
   }
+  // pass 2: each left-column text line goes to the nearest licence line (a tie goes to the one below, where a tall row starts)
+  const SKIP = /^(No|Institution|Name|License|Licence|Type|Category|Page|CBUAE|Classification|National|Foreign|Company|Abu|Dhabi|Dubai|Sharjah|Head|office|\d+\.?)$/;
+  const names = ids.map(() => []);
+  for (let j = 0; j < L.length; j++) {
+    if (ids.some(x => x.k === j) && false) continue;
+    let p = L[j].replace(/^\s+/, '').slice(0, 34).replace(/\s{2,}.*$/, '').replace(/^\d+\.?\s+/, '').trim();
+    if (!p || SKIP.test(p) || /\d{2}\.\d{2}\.\d{2}\./.test(p) || /Payment Token|Page \d|Classification/.test(p)) continue;
+    let best = -1, bd = 1e9; ids.forEach((x, n) => { const d = Math.abs(x.k - j) - (x.k > j ? 0.5 : 0); if (d < bd) { bd = d; best = n; } });
+    if (best >= 0 && bd <= 4 && !heads.some(h => (h.k > Math.min(j, ids[best].k) && h.k < Math.max(j, ids[best].k)))) names[best].push(p);
+  }
+  ids.forEach((x, n) => { const h = heads.filter(y => y.k < x.k).pop(); E.push({ section: h ? h.head : null, licence: x.licence, name: names[n].join(' ').replace(/\s+/g, ' ').trim() || null }); });
   if (!E.length) throw new Error('no licence numbers found in the Payment Token Services section');
   return { entries: E, as_of: asOf, key: x => (x.section || '') + '|' + x.licence };
 }
 function nydfs(b) {
-  const t = txt(b.toString('utf8')), i = t.search(/Greenlist/i); if (i < 0) throw new Error('no Greenlist section found');
-  const s = t.slice(i, i + 20000), E = [];
-  if (process.env.REGS_DEBUG) console.log('NYDFS TEXT: ' + s.slice(0, 6000));
-  for (const m of s.matchAll(/\|\s*([^|]{2,80}?)\s*\(([A-Z0-9₮.]{2,10})\)\s*\|([^|]{0,200}?approved for issuance[^|]*)/gi)) E.push({ name: m[1].trim(), symbol: m[2], note: m[3].trim().slice(0, 200) });
-  if (!E.length) throw new Error('no coins marked "approved for issuance" found');
-  return { entries: E, key: x => x.symbol };
+  const t = txt(b.toString('utf8')), i = t.search(/\|\s*Coin\s*\|\s*Symbol\s*\|/i); if (i < 0) throw new Error('no Greenlist table (Coin, Symbol) found');
+  const s = t.slice(i, i + 6000), end = s.search(/Back to Top/), body = end > 0 ? s.slice(0, end) : s, E = [];
+  if (process.env.REGS_DEBUG) console.log('NYDFS TEXT: ' + body.slice(0, 3000));
+  for (const m of body.matchAll(/\|\s*([^|*]{2,60}?)\s*(\*{0,3})\s*\|\s*\(?([A-Z0-9₮]{2,10})\)?\s*(\*{0,3})\s*(?=\|)/g)) if (!/^Coin$/i.test(m[1])) E.push({ name: m[1].trim(), symbol: m[3], marked: !!(m[2] || m[4]) });
+  const note = (body.match(/\|\s*(\*[^|]{10,400})/) || [])[1] || null;
+  if (!E.length) throw new Error('no coins found in the Greenlist table');
+  return { entries: E, note: note && note.trim(), key: x => x.symbol + (x.marked ? '*' : '') };
 }
 async function main() {
   let P = { lists: {}, changes: [] }; if (fs.existsSync(OUT)) { try { P = JSON.parse(fs.readFileSync(OUT, 'utf8')); } catch (e) { console.error(OUT + ' does not parse; left untouched.'); return; } }
