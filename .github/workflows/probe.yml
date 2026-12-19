@@ -1,7 +1,6 @@
-name: One-off Grayscale spreadsheet test
-# r285 · Run by hand once (Actions → this workflow → Run workflow). Fetches each Grayscale "product performance"
-# spreadsheet linked from the fund pages and prints what it holds, to see whether it carries bitcoin or ether held
-# with a date. Writes nothing, commits nothing; read the result in the run log, then the workflow can be deleted.
+name: One-off World Bank remittance file test
+# r491 · Run by hand once on the mica branch: downloads the World Bank's Remittance Prices Worldwide file (CC BY 4.0)
+# and prints its sheets, columns, latest period and the UAE corridors. Writes nothing back.
 on:
   workflow_dispatch:
 permissions:
@@ -9,11 +8,38 @@ permissions:
 jobs:
   probe:
     runs-on: ubuntu-latest
-    timeout-minutes: 10
+    timeout-minutes: 15
     steps:
-      - uses: actions/checkout@v4
-      - uses: actions/setup-node@v4
-        with:
-          node-version: '20'
-      - name: Read Grayscale's spreadsheets once
-        run: node tools/gs_probe.mjs
+      - name: Read once
+        run: |
+          curl -sS -A "cryptostatements-issuance (GitHub Actions; quarterly open-data copy)" -D h.txt -o rpw.xlsx -w 'HTTP %{http_code} %{size_download}\n' https://datacatalogfiles.worldbank.org/ddh-published/0037898/DR0095523/rpw_dataset_2011_2025_q3.xlsx
+          grep -i '^last-modified\|^content-type' h.txt
+          pip install --quiet openpyxl
+          python3 - <<'PY'
+          import openpyxl, collections
+          wb=openpyxl.load_workbook('rpw.xlsx',read_only=True)
+          print('sheets',wb.sheetnames)
+          for ws in wb.worksheets:
+              it=ws.iter_rows(values_only=True); rows=[]
+              for i,r in enumerate(it):
+                  rows.append(r)
+                  if i>3: break
+              print('==',ws.title,ws.max_row,ws.max_column)
+              for r in rows: print(r)
+          ws=wb.worksheets[0]; it=ws.iter_rows(values_only=True)
+          hdr=None
+          for r in it:
+              if r and any(isinstance(x,str) and 'source' in x.lower() for x in r if x): hdr=[str(x) for x in r]; break
+          print('HDR',hdr)
+          if hdr:
+              H={h:i for i,h in enumerate(hdr)}
+              per=collections.Counter(); ae=collections.Counter(); last=None
+              for r in it:
+                  if not r: continue
+                  rec=dict(zip(hdr,r))
+                  p=rec.get('period') or rec.get('Period'); per[p]+=1
+                  if str(rec.get('source_code') or rec.get('source_name') or '').upper() in ('ARE','AE','UNITED ARAB EMIRATES'): ae[(rec.get('destination_name') or rec.get('destination_code'),p)]+=1
+              print('periods',sorted(per.items())[-8:])
+              latest=max(p for p in per if p)
+              print('UAE corridors latest',sorted({k[0] for k in ae if k[1]==latest}), latest)
+          PY
