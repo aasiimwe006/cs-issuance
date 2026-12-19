@@ -79,6 +79,9 @@ jobs:
       - name: Perpetual open interest by venue, OKX and Binance (r301)
         if: always()
         run: node tools/leverage.mjs
+      - name: ESMA's interim MiCA register (r491)
+        if: always()
+        run: node tools/mica.mjs
       - name: Options open interest by expiry, Deribit and OKX (r490)
         if: always()
         run: node tools/options.mjs
@@ -142,6 +145,7 @@ jobs:
           if [ -f chain.json ]; then git add chain.json; fi
           if [ -f leverage.json ]; then git add leverage.json; fi
           if [ -f options.json ]; then git add options.json; fi
+          if [ -f mica.json ]; then git add mica.json; fi
           if [ -f network.json ]; then git add network.json; fi
           if [ -f buidl.json ]; then git add buidl.json; fi
           if [ -f tkfunds.json ]; then git add tkfunds.json; fi
