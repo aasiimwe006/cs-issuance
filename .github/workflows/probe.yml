@@ -15,5 +15,5 @@ jobs:
       - uses: actions/setup-node@v4
         with:
           node-version: '20'
-      - name: Read Grayscale's spreadsheets once
-        run: node tools/gs_probe.mjs
+      - name: Read the MAS register page once
+        run: node tools/mas_probe.mjs
