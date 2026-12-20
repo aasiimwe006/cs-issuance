@@ -1,0 +1,101 @@
+{
+ "lists": {
+  "hkma": {
+   "url": "https://www.hkma.gov.hk/eng/regulatory-resources/registers/register-of-licensed-stablecoin-issuers/",
+   "read": "2026-12-20",
+   "sha256": "92cac173a920171e4068d6e4422fc2f26a472f27ef80f8e2029e5a84fd9c7179",
+   "bytes": 82927,
+   "entries": [
+    {
+     "name": "Anchorpoint Financial Limited",
+     "licence": "FRS01",
+     "effective": "2026-04-10",
+     "address": "6/F, Standard Chartered Building, 4–4A Des Voeux Road Central, Hong Kong"
+    },
+    {
+     "name": "The Hongkong and Shanghai Banking Corporation Limited",
+     "licence": "FRS02",
+     "effective": "2026-04-10",
+     "address": "1 Queen’s Road Central, Hong Kong"
+    }
+   ],
+   "revised": "23 April 2026"
+  },
+  "cbuae": {
+   "url": "https://centralbank.ae/media/ffco0wgo/cb-register-oct-2026.pdf",
+   "read": "2026-12-20",
+   "sha256": "877cd8f4ffa449b882b2aeb60ee02c888a9de23967d6b15a7b2416713deb856a",
+   "bytes": 623765,
+   "entries": [
+    {
+     "section": "Dirham Payment Token Issuance",
+     "licence": "09.01.01.001.2024.01",
+     "name": "AED StableCoin L.L.C S.P.C"
+    },
+    {
+     "section": "Dirham Payment Token Issuance",
+     "licence": "09.01.01.002.2025.02",
+     "name": "Zand Trust L.L.C S.O.C"
+    },
+    {
+     "section": "Dirham Payment Token Issuance",
+     "licence": "09.01.01.003.2026.01",
+     "name": "AEDC Stable Coin-L.L.C"
+    },
+    {
+     "section": "Payment Token Conversion",
+     "licence": "09.01.01.004.2026.01",
+     "name": "AEDC Stable Coin N Network And C Distribution L.L.C"
+    },
+    {
+     "section": "Payment Token Custody and Transfer",
+     "licence": "09.01.01.004.2026.01",
+     "name": "T AEDC Stable Coin Na Network And Co Distribution L.L.C"
+    }
+   ],
+   "as_of": "October 2026"
+  },
+  "nydfs": {
+   "url": "https://www.dfs.ny.gov/virtual_currency_businesses",
+   "read": "2026-12-20",
+   "sha256": "1267b709b548ec3d7efb8fb5873fb5053b308e5e8cef7c47ed0a301563e12fce",
+   "bytes": 89231,
+   "entries": [
+    {
+     "name": "Bitcoin",
+     "symbol": "BTC",
+     "marked": false
+    },
+    {
+     "name": "Ethereum",
+     "symbol": "ETH",
+     "marked": false
+    },
+    {
+     "name": "Gemini Dollar",
+     "symbol": "GUSD",
+     "marked": true
+    },
+    {
+     "name": "Ripple USD",
+     "symbol": "RLUSD",
+     "marked": true
+    },
+    {
+     "name": "WisdomTree Dollar",
+     "symbol": "USDW",
+     "marked": true
+    },
+    {
+     "name": "WisdomTree Gold",
+     "symbol": "GOLD",
+     "marked": true
+    }
+   ],
+   "note": "*denotes stablecoins approved for issuance in New York by VC Entities"
+  }
+ },
+ "changes": [],
+ "about": "Stablecoin issuer lists copied from the regulators’ own pages (HKMA, CBUAE, NYDFS). See tools/stable_regs.mjs.",
+ "checked": "2026-12-20"
+}

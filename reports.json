@@ -1,0 +1,1257 @@
+{
+ "pages": {
+  "pyusd": {
+   "label": "PYUSD (Paxos)",
+   "series": [
+    "pyusd-circulation",
+    "pyusd-reserves"
+   ],
+   "url": "https://paxos.com/pyusd-transparency",
+   "read": "2026-12-20",
+   "baseline": "2026-12-20",
+   "links": [
+    {
+     "u": "https://framerusercontent.com/assets/4nhrwes0E2nzCc9LijHM1X3Ci74.pdf",
+     "first_seen": null
+    },
+    {
+     "u": "https://framerusercontent.com/assets/VNH7NQnSIKNeeATbKJREg43ls.pdf",
+     "first_seen": null
+    },
+    {
+     "u": "https://framerusercontent.com/assets/n9KKDg0lzwI1PqcWbgqJ7Sw5IU.pdf",
+     "first_seen": null
+    },
+    {
+     "u": "https://framerusercontent.com/assets/hRnBz9WtHaqXedZLntIFO1LPsrQ.pdf",
+     "first_seen": null
+    },
+    {
+     "u": "https://framerusercontent.com/assets/99N5QwJCmGdSIzUsGoGdLXxYI0.pdf",
+     "first_seen": null
+    },
+    {
+     "u": "https://framerusercontent.com/assets/nnDmTwtYmO3HUZnwxNhQAyeFfjs.pdf",
+     "first_seen": null
+    },
+    {
+     "u": "https://framerusercontent.com/assets/AzDCU1EG16dVKso3JV6W7I5Bk.pdf",
+     "first_seen": null
+    },
+    {
+     "u": "https://framerusercontent.com/assets/VdMoM8qevL5j7tgTTmLhkemRdY.pdf",
+     "first_seen": null
+    },
+    {
+     "u": "https://framerusercontent.com/assets/UZ8Eke3FvB5npXyceLEmiLRV6k.pdf",
+     "first_seen": null
+    },
+    {
+     "u": "https://framerusercontent.com/assets/VfwLRk3Dn3DTGvutNQ1mgD2e3ms.pdf",
+     "first_seen": null
+    },
+    {
+     "u": "https://framerusercontent.com/assets/ZQrEgJboR534wj60NdIVkcpbC9g.pdf",
+     "first_seen": null
+    },
+    {
+     "u": "https://framerusercontent.com/assets/04vEMuzf1FVRAFj1sa3WLpjNNnA.pdf",
+     "first_seen": null
+    },
+    {
+     "u": "https://framerusercontent.com/assets/MhNVZ7lFOeATRJs2axm75hgBeA.pdf",
+     "first_seen": null
+    },
+    {
+     "u": "https://framerusercontent.com/assets/4U3PyuLH8ioC5p7SFCRiO0.pdf",
+     "first_seen": null
+    },
+    {
+     "u": "https://framerusercontent.com/assets/Jw4hb36TWXwsGEeifh2tcKi0CA.pdf",
+     "first_seen": null
+    },
+    {
+     "u": "https://framerusercontent.com/assets/FGkcW4N0EP3iImzQXCSWLHO8C98.pdf",
+     "first_seen": null
+    },
+    {
+     "u": "https://framerusercontent.com/assets/5iK8oHqKn8G9RX5G95RAX1wz3c.pdf",
+     "first_seen": null
+    },
+    {
+     "u": "https://framerusercontent.com/assets/D6nctaOkGivKwUnIPfVhnun7fE.pdf",
+     "first_seen": null
+    },
+    {
+     "u": "https://framerusercontent.com/assets/TgiDUvuvxZx3vFaELgdclgTb4.pdf",
+     "first_seen": null
+    },
+    {
+     "u": "https://framerusercontent.com/assets/BUBPj8pWMp6tBaY4oVwfO8KRo.pdf",
+     "first_seen": null
+    },
+    {
+     "u": "https://framerusercontent.com/assets/FIRoNy0wNu5FRSkscDtTTQtYFlo.pdf",
+     "first_seen": null
+    },
+    {
+     "u": "https://framerusercontent.com/assets/aASxgF63HLZomzBVRSjMIf967t8.pdf",
+     "first_seen": null
+    },
+    {
+     "u": "https://framerusercontent.com/assets/oXkOs7s6NtMOSAq2vF1sdK8mZPE.pdf",
+     "first_seen": null
+    },
+    {
+     "u": "https://framerusercontent.com/assets/FSYKESkinxKwfF0LEBa5KlnfEo.pdf",
+     "first_seen": null
+    },
+    {
+     "u": "https://framerusercontent.com/assets/GGXn4WO6fHGZibsKFreUDzGIjds.pdf",
+     "first_seen": null
+    },
+    {
+     "u": "https://framerusercontent.com/assets/y45297lPRnrTMfRFsYahpsi1a8.pdf",
+     "first_seen": null
+    },
+    {
+     "u": "https://framerusercontent.com/assets/7bI50z2evQqJNodOPdVhrGcllhk.pdf",
+     "first_seen": null
+    },
+    {
+     "u": "https://framerusercontent.com/assets/isI1bZQNcE4KhhFzxqYQHJs5MY.pdf",
+     "first_seen": null
+    },
+    {
+     "u": "https://framerusercontent.com/assets/8a4AlQOyNCsdHMqDdwTr4wBzw.pdf",
+     "first_seen": null
+    },
+    {
+     "u": "https://framerusercontent.com/assets/FrPgT16j1PGP3NwGnE4dPqrk5Q.pdf",
+     "first_seen": null
+    },
+    {
+     "u": "https://framerusercontent.com/assets/sQ7KkuRzcfPa3MEi5MX3zXCV5Xw.pdf",
+     "first_seen": null
+    },
+    {
+     "u": "https://framerusercontent.com/assets/63WmMnsNOOFhMVVKYYsZq1bQ9o.pdf",
+     "first_seen": null
+    },
+    {
+     "u": "https://framerusercontent.com/assets/guW7SlDqxieakD9UTN9a6jneyw.pdf",
+     "first_seen": null
+    },
+    {
+     "u": "https://framerusercontent.com/assets/heudMy6mI9GdxPzbecIjRRWGbyM.pdf",
+     "first_seen": null
+    },
+    {
+     "u": "https://framerusercontent.com/assets/YplnsKT0e4aweQqoFIcFdOryNkI.pdf",
+     "first_seen": null
+    },
+    {
+     "u": "https://framerusercontent.com/assets/CNSpIsc9IiLfmgIlhQjhSJHgnXY.pdf",
+     "first_seen": null
+    },
+    {
+     "u": "https://framerusercontent.com/assets/ciwlZ3iRDYZQbA9cjaPJlbZDw4U.pdf",
+     "first_seen": null
+    },
+    {
+     "u": "https://framerusercontent.com/assets/Yxiwo6GGblJcbBoKpbmvMN59sIM.pdf",
+     "first_seen": null
+    },
+    {
+     "u": "https://framerusercontent.com/assets/paohDdtxlutsObY9rt2EQM4QHA.pdf",
+     "first_seen": null
+    },
+    {
+     "u": "https://framerusercontent.com/assets/ckmdoP53rVMH50Ktrp4jPQevzzc.pdf",
+     "first_seen": null
+    }
+   ]
+  },
+  "paxg": {
+   "label": "PAXG (Paxos)",
+   "series": [
+    "paxg-supply"
+   ],
+   "url": "https://paxos.com/paxg-transparency",
+   "read": "2026-12-20",
+   "baseline": "2026-12-20",
+   "links": [
+    {
+     "u": "https://framerusercontent.com/assets/wHnVKTK5Sx6zwNrAxcjSa38Vg.pdf",
+     "first_seen": null
+    },
+    {
+     "u": "https://framerusercontent.com/assets/b4ZQPmVvygOGcv1pUfB1PJRM0OE.pdf",
+     "first_seen": null
+    },
+    {
+     "u": "https://framerusercontent.com/assets/dfR5rOgbMObHSEdgRuACteipbR4.pdf",
+     "first_seen": null
+    },
+    {
+     "u": "https://framerusercontent.com/assets/deVeZH1WUr2pKQeQTlFc1lRMss.pdf",
+     "first_seen": null
+    },
+    {
+     "u": "https://framerusercontent.com/assets/V9r8HlI6Q7XkJUWPk6VjXu844.pdf",
+     "first_seen": null
+    },
+    {
+     "u": "https://framerusercontent.com/assets/0YxpMVO4j9epePAUD6OKVqePIQ.pdf",
+     "first_seen": null
+    },
+    {
+     "u": "https://framerusercontent.com/assets/mZxm7J7vQTwbTmOGENYENSpEU.pdf",
+     "first_seen": null
+    },
+    {
+     "u": "https://framerusercontent.com/assets/9bk8TbTXouqOrpoxLSn5XIf7Ufo.pdf",
+     "first_seen": null
+    },
+    {
+     "u": "https://framerusercontent.com/assets/uwWybrLRlgkC4vexP3yLyrQVeV0.pdf",
+     "first_seen": null
+    },
+    {
+     "u": "https://framerusercontent.com/assets/MYK9AZ20FCoqgvSxOMgztIRvaM.pdf",
+     "first_seen": null
+    },
+    {
+     "u": "https://framerusercontent.com/assets/m9BcG1wmgUtOcNjX41cd5d0q4Q.pdf",
+     "first_seen": null
+    },
+    {
+     "u": "https://framerusercontent.com/assets/PHQi2pIYFNI0RSvcdWWNx7Ok.pdf",
+     "first_seen": null
+    },
+    {
+     "u": "https://framerusercontent.com/assets/FKupfrAvQficOXpf4KaV8bq2Lg.pdf",
+     "first_seen": null
+    },
+    {
+     "u": "https://framerusercontent.com/assets/yraiYkBhYASuy65vU9FJPs29sso.pdf",
+     "first_seen": null
+    },
+    {
+     "u": "https://framerusercontent.com/assets/A4lxOUOb4DSoxtbmVvMt2W7Hj0.pdf",
+     "first_seen": null
+    },
+    {
+     "u": "https://framerusercontent.com/assets/zlpPQZUPjyoSP7K4u6P48CRKfVg.pdf",
+     "first_seen": null
+    },
+    {
+     "u": "https://framerusercontent.com/assets/iIDuaLT1Tny415jfT7PJ6HCMJPg.pdf",
+     "first_seen": null
+    },
+    {
+     "u": "https://framerusercontent.com/assets/noxtAeb3Z8V1tC8jPUWyVHnndMo.pdf",
+     "first_seen": null
+    },
+    {
+     "u": "https://framerusercontent.com/assets/QvmiSwDmE5r06EmixklLNg3TtU.pdf",
+     "first_seen": null
+    },
+    {
+     "u": "https://framerusercontent.com/assets/4ayKWRd4CJQDjaigyC4AANnKmjk.pdf",
+     "first_seen": null
+    },
+    {
+     "u": "https://framerusercontent.com/assets/h8hjk0GkD8HwqnhuMP2rgyJgQ.pdf",
+     "first_seen": null
+    },
+    {
+     "u": "https://framerusercontent.com/assets/htDMhm8fnmMbuVgH66EF1jyYJo.pdf",
+     "first_seen": null
+    },
+    {
+     "u": "https://framerusercontent.com/assets/JCtF1YarDvceNMBQq7oKXY13dkg.pdf",
+     "first_seen": null
+    },
+    {
+     "u": "https://framerusercontent.com/assets/DG8aYSY6r9uX6uhGyessjiKk1QI.pdf",
+     "first_seen": null
+    },
+    {
+     "u": "https://framerusercontent.com/assets/f1Q2gNsiRJgACQtfCfiKiUv4zs.pdf",
+     "first_seen": null
+    },
+    {
+     "u": "https://framerusercontent.com/assets/c1MSB6NQhVw3TvKYdFUbQGlNBg.pdf",
+     "first_seen": null
+    },
+    {
+     "u": "https://framerusercontent.com/assets/tUv28uBR33TVNCanRdjNA3Y8Q.pdf",
+     "first_seen": null
+    },
+    {
+     "u": "https://framerusercontent.com/assets/99Ttmqyz7VFj2jae3HMLORPSP8.pdf",
+     "first_seen": null
+    },
+    {
+     "u": "https://framerusercontent.com/assets/Sl0DKxAlEWqCG7aHbYz0PQNBc.pdf",
+     "first_seen": null
+    },
+    {
+     "u": "https://framerusercontent.com/assets/OAcyHimeZaM8zl7kxJoD2P6XNx8.pdf",
+     "first_seen": null
+    },
+    {
+     "u": "https://framerusercontent.com/assets/liYF7YvERrM9OZ7kpNnkrR3Ds.pdf",
+     "first_seen": null
+    },
+    {
+     "u": "https://framerusercontent.com/assets/dWVO0wSV4ycdkzvGsp0p8k0.pdf",
+     "first_seen": null
+    },
+    {
+     "u": "https://framerusercontent.com/assets/PuzvVaiOPocMRVkk7ogLP6PoWU.pdf",
+     "first_seen": null
+    },
+    {
+     "u": "https://framerusercontent.com/assets/U8gpqzz5jlzL4qi7tdKp3LDU4j4.pdf",
+     "first_seen": null
+    },
+    {
+     "u": "https://framerusercontent.com/assets/IeupLkJAdh3zISlh9q4cucuGbuk.pdf",
+     "first_seen": null
+    },
+    {
+     "u": "https://framerusercontent.com/assets/adVgAjul3IGTGCgR7Mf5M17BdY.pdf",
+     "first_seen": null
+    },
+    {
+     "u": "https://framerusercontent.com/assets/VlpA1ximipNIknbdOVnBa0dz3A0.pdf",
+     "first_seen": null
+    },
+    {
+     "u": "https://framerusercontent.com/assets/uQbWch5RlNrDMUtPfroY8NwmAW0.pdf",
+     "first_seen": null
+    },
+    {
+     "u": "https://framerusercontent.com/assets/Y4FKRTB8eRSh2GSCVSTBGVk6KA.pdf",
+     "first_seen": null
+    },
+    {
+     "u": "https://framerusercontent.com/assets/xKyRhNFOQQORmyrA8g2YgbulkCI.pdf",
+     "first_seen": null
+    },
+    {
+     "u": "https://framerusercontent.com/assets/nx5bVgNmttvg4VhpMsOfhUqLw.pdf",
+     "first_seen": null
+    },
+    {
+     "u": "https://framerusercontent.com/assets/PHfUUe4jmPNbw9IMep6wfXwN0A.pdf",
+     "first_seen": null
+    },
+    {
+     "u": "https://framerusercontent.com/assets/0KaLE9Dnz7r9XvJmxuiJ4fY0vs.pdf",
+     "first_seen": null
+    },
+    {
+     "u": "https://framerusercontent.com/assets/VYLdvweeEnbRv9QPMEBo1kY7c.pdf",
+     "first_seen": null
+    },
+    {
+     "u": "https://framerusercontent.com/assets/oHjQ5Ya0lybZ9I7Vs4pi33IQGo.pdf",
+     "first_seen": null
+    },
+    {
+     "u": "https://framerusercontent.com/assets/NqAftDIsoVj1pFEqn1LpvA9MQqU.pdf",
+     "first_seen": null
+    },
+    {
+     "u": "https://framerusercontent.com/assets/3lq6dV6u28hESjG3R36sw1LN7c.pdf",
+     "first_seen": null
+    },
+    {
+     "u": "https://framerusercontent.com/assets/UEQnNGuMN4I7FT36LvvgWin12Rg.pdf",
+     "first_seen": null
+    },
+    {
+     "u": "https://framerusercontent.com/assets/MXsx1lR1HwZeoTra0TxjmcmKfAo.pdf",
+     "first_seen": null
+    },
+    {
+     "u": "https://framerusercontent.com/assets/97OTCCVStNemPJDfpgP3l17sy8.pdf",
+     "first_seen": null
+    },
+    {
+     "u": "https://framerusercontent.com/assets/PdDsIoTjRc2BvedfzvzjdyJD0I.pdf",
+     "first_seen": null
+    },
+    {
+     "u": "https://framerusercontent.com/assets/ldERJVCNdphD2rFjMQtwLq2hEsc.pdf",
+     "first_seen": null
+    },
+    {
+     "u": "https://framerusercontent.com/assets/rQa67VlOqP02FPsKHjj7aj5SfZo.pdf",
+     "first_seen": null
+    },
+    {
+     "u": "https://framerusercontent.com/assets/ttw1Q4Hw9v454YvlP5CxnEJRQag.pdf",
+     "first_seen": null
+    },
+    {
+     "u": "https://framerusercontent.com/assets/fWGzUijEU3W2fza9mTd7j4tvyA.pdf",
+     "first_seen": null
+    },
+    {
+     "u": "https://framerusercontent.com/assets/bRLBEKgwzwo0ITD1ueAqatJb8q4.pdf",
+     "first_seen": null
+    },
+    {
+     "u": "https://framerusercontent.com/assets/AxCdPgDBnFCqInTrOeaSE1XOCA.pdf",
+     "first_seen": null
+    },
+    {
+     "u": "https://framerusercontent.com/assets/vnQ0QmO2ILE5nPz2NF26l1ZqBFc.pdf",
+     "first_seen": null
+    },
+    {
+     "u": "https://framerusercontent.com/assets/AdSjVOSJft6Yb795U2Se4Unwk.pdf",
+     "first_seen": null
+    },
+    {
+     "u": "https://framerusercontent.com/assets/wKyhIekITaWTPgB3TSIALf6A714.pdf",
+     "first_seen": null
+    },
+    {
+     "u": "https://framerusercontent.com/assets/ApHJ6Lw10JYvecJ0XuYORKDk.pdf",
+     "first_seen": null
+    },
+    {
+     "u": "https://framerusercontent.com/assets/IzLfVeqiBbu9AZTmQjfhSVDJP8.pdf",
+     "first_seen": null
+    },
+    {
+     "u": "https://framerusercontent.com/assets/Uzj7bE87v7GTlw4XgsWTgRiWdeU.pdf",
+     "first_seen": null
+    },
+    {
+     "u": "https://framerusercontent.com/assets/YP6DPJF9YEnZobmvtrZiA4iOg.pdf",
+     "first_seen": null
+    },
+    {
+     "u": "https://framerusercontent.com/assets/qDFmwpEJj8XuE1fvCpye648UdUM.pdf",
+     "first_seen": null
+    },
+    {
+     "u": "https://framerusercontent.com/assets/AbuGmfPQCKRss198YwNrudUvclg.pdf",
+     "first_seen": null
+    },
+    {
+     "u": "https://framerusercontent.com/assets/mAt5bAbDyH3uU8qh6qAKpnafKYA.pdf",
+     "first_seen": null
+    },
+    {
+     "u": "https://framerusercontent.com/assets/i3qCgpNCbA6zgc7sNBG7lLLSKM.pdf",
+     "first_seen": null
+    },
+    {
+     "u": "https://framerusercontent.com/assets/TBcOfMCeiGq9O8gP89rOOYpE.pdf",
+     "first_seen": null
+    },
+    {
+     "u": "https://framerusercontent.com/assets/8ct8nQQ8ZeUWHZsSn6b4AeDnrV0.pdf",
+     "first_seen": null
+    },
+    {
+     "u": "https://framerusercontent.com/assets/v89DQuKBjVYCcpnGdJIdbXTwn8.pdf",
+     "first_seen": null
+    },
+    {
+     "u": "https://framerusercontent.com/assets/o0qGVEe65e0AENt4RhnPwXr9M.pdf",
+     "first_seen": null
+    },
+    {
+     "u": "https://framerusercontent.com/assets/LRG6YU9AnGbmiXYj8e7NdGGHw4I.pdf",
+     "first_seen": null
+    },
+    {
+     "u": "https://framerusercontent.com/assets/hqovvEGfM7Zqp3echM7a8HwLEAw.pdf",
+     "first_seen": null
+    },
+    {
+     "u": "https://framerusercontent.com/assets/jpa9A7QAmWrafqUg4ztoUrPJI.pdf",
+     "first_seen": null
+    },
+    {
+     "u": "https://framerusercontent.com/assets/ElUEG8m2PQzOwpetn0L7cKWHl4.pdf",
+     "first_seen": null
+    },
+    {
+     "u": "https://framerusercontent.com/assets/qbgvnUtJKEbbOP7byVvbuVd6ls.pdf",
+     "first_seen": null
+    },
+    {
+     "u": "https://framerusercontent.com/assets/CfMmIcA354iNO1IhjrYn1umYWr4.pdf",
+     "first_seen": null
+    },
+    {
+     "u": "https://framerusercontent.com/assets/pVHONH9EYEktv79A0yVmbJXkC7k.pdf",
+     "first_seen": null
+    },
+    {
+     "u": "https://framerusercontent.com/assets/t3Bv8lTRcw5OEVP9VFqpbEbM8p0.pdf",
+     "first_seen": null
+    },
+    {
+     "u": "https://framerusercontent.com/assets/uxbTQC7Gbd1yR3FlQr1R706vHs.pdf",
+     "first_seen": null
+    },
+    {
+     "u": "https://framerusercontent.com/assets/2MzS0aoTeCfCha3nNnZrJFUWWk.pdf",
+     "first_seen": null
+    },
+    {
+     "u": "https://framerusercontent.com/assets/pbwuhx3j30LBiuGddlsi76ImkNA.pdf",
+     "first_seen": null
+    },
+    {
+     "u": "https://framerusercontent.com/assets/fixYrIYNzIWOq18B6lKoanbcS6A.pdf",
+     "first_seen": null
+    },
+    {
+     "u": "https://framerusercontent.com/assets/7uDB3Jn0gl75pPsF0w8hIFmfq0.pdf",
+     "first_seen": null
+    },
+    {
+     "u": "https://framerusercontent.com/assets/Y6PDe42SZac9kxjd5THzXfUfI.pdf",
+     "first_seen": null
+    }
+   ]
+  },
+  "rlusd": {
+   "label": "RLUSD (Ripple)",
+   "series": [
+    "rlusd-circulation",
+    "rlusd-reserves"
+   ],
+   "url": "https://ripple.com/products/stablecoin/transparency/",
+   "read": "2026-12-20",
+   "baseline": "2026-12-20",
+   "links": [
+    {
+     "u": "https://cdn.sanity.io/files/ior4a5y3/production/d152131c3d5ad6ff6f3555f11d6fa9699044be95.pdf",
+     "first_seen": null
+    },
+    {
+     "u": "https://cdn.sanity.io/files/ior4a5y3/production/f4bda99b02a9004227e1af95015940352b66dee7.pdf",
+     "first_seen": null
+    },
+    {
+     "u": "https://cdn.sanity.io/files/ior4a5y3/production/8ce7a3b23af7d5bb4663c050f742d984e3c48d15.pdf",
+     "first_seen": null
+    },
+    {
+     "u": "https://cdn.sanity.io/files/ior4a5y3/production/6540ba1ada47ab1dc724549716b8cb153f5fa472.pdf",
+     "first_seen": null
+    },
+    {
+     "u": "https://cdn.sanity.io/files/ior4a5y3/production/6ddcbdc1bfe7e22862861e9ed0917e6129477db7.pdf",
+     "first_seen": null
+    },
+    {
+     "u": "https://cdn.sanity.io/files/ior4a5y3/production/e5689456575be999b570160ec235451f3a77b221.pdf",
+     "first_seen": null
+    },
+    {
+     "u": "https://cdn.sanity.io/files/ior4a5y3/production/33ba3e71f1bd6c0dbb6601216fc05736eddf8879.pdf",
+     "first_seen": null
+    },
+    {
+     "u": "https://cdn.sanity.io/files/ior4a5y3/production/e8c677d6deb42e2a5ddf3b29cf2e28688c5f7f7d.pdf",
+     "first_seen": null
+    },
+    {
+     "u": "https://cdn.sanity.io/files/ior4a5y3/production/1aa06b66a8cfc77beace0a58f8bea1ab8d8d5eed.pdf",
+     "first_seen": null
+    },
+    {
+     "u": "https://cdn.sanity.io/files/ior4a5y3/production/ef1ecf93c88d93a25c3177c55b15497cec891bf2.pdf",
+     "first_seen": null
+    },
+    {
+     "u": "https://cdn.sanity.io/files/ior4a5y3/production/dfb0d9ece8d5aae5dc46166b70f545ba75077a62.pdf",
+     "first_seen": null
+    },
+    {
+     "u": "https://cdn.sanity.io/files/ior4a5y3/production/46af4e8ec2539bdddfdad2d44b6b071ce876db75.pdf",
+     "first_seen": null
+    },
+    {
+     "u": "https://cdn.sanity.io/files/ior4a5y3/production/0b1816ad7f5ea17799bf6fe6e9ddbfd66634296d.pdf",
+     "first_seen": null
+    },
+    {
+     "u": "https://cdn.sanity.io/files/ior4a5y3/production/ec52283a0d9ed86b40381199bcead6cd1a1a53fe.pdf",
+     "first_seen": null
+    },
+    {
+     "u": "https://cdn.sanity.io/files/ior4a5y3/production/775b1aee336cea2bc165585d47e7c0a6361e979b.pdf",
+     "first_seen": null
+    },
+    {
+     "u": "https://cdn.sanity.io/files/ior4a5y3/production/1588c17c80c7146de9c9e9b644172f3cc1a16509.pdf",
+     "first_seen": null
+    },
+    {
+     "u": "https://cdn.sanity.io/files/ior4a5y3/production/dc5419e7e221a19b495e700f2b4cf6ceef4a366a.pdf",
+     "first_seen": null
+    },
+    {
+     "u": "https://cdn.sanity.io/files/ior4a5y3/production/00bb3899f244c392ab77e55e65dee33cf271dfce.pdf",
+     "first_seen": null
+    },
+    {
+     "u": "https://cdn.sanity.io/files/ior4a5y3/production/5a9121caa4206788930869cac0f868e5841d7fae.pdf",
+     "first_seen": null
+    },
+    {
+     "u": "https://cdn.sanity.io/files/ior4a5y3/production/42b2ca149329bbf0e34d5d687d30cbb750eea6b8.pdf",
+     "first_seen": null
+    },
+    {
+     "u": "https://cdn.sanity.io/files/ior4a5y3/production/4981331c98a2bb203c0c9ab2584e8b2a0da80938.pdf",
+     "first_seen": null
+    },
+    {
+     "u": "https://cdn.sanity.io/files/ior4a5y3/production/850ed07e8f0556b3b1c1d43eb2a0fc4ef6538ce1.pdf",
+     "first_seen": null
+    },
+    {
+     "u": "https://cdn.sanity.io/files/ior4a5y3/production/cde668014d46ea16250f8eda81d4785b87f31105.pdf",
+     "first_seen": null
+    }
+   ]
+  },
+  "usdc": {
+   "label": "USDC (Circle)",
+   "series": [
+    "usdc-circulation",
+    "usdc-reserves"
+   ],
+   "url": "https://www.circle.com/transparency",
+   "read": "2026-12-20",
+   "baseline": "2026-12-20",
+   "links": [
+    {
+     "u": "https://6778953.fs1.hubspotusercontent-na1.net/hubfs/6778953/USDCAttestationReports/2026/2026%20USDC_Examination%20Report%20January%2026.pdf",
+     "first_seen": null
+    },
+    {
+     "u": "https://6778953.fs1.hubspotusercontent-na1.net/hubfs/6778953/USDCAttestationReports/2026/2026%20USDC_Examination%20Report%20February%2026.pdf",
+     "first_seen": null
+    },
+    {
+     "u": "https://6778953.fs1.hubspotusercontent-na1.net/hubfs/6778953/USDCAttestationReports/2026/2026%20USDC_Examination%20Report%20March%2026.pdf",
+     "first_seen": null
+    },
+    {
+     "u": "https://6778953.fs1.hubspotusercontent-na1.net/hubfs/6778953/USDCAttestationReports/2026/2026%20USDC_Examination%20Report%20April%2026.pdf",
+     "first_seen": null
+    },
+    {
+     "u": "https://6778953.fs1.hubspotusercontent-na1.net/hubfs/6778953/USDCAttestationReports/2026/2026%20USDC_Examination%20Report%20May%2026.pdf",
+     "first_seen": null
+    },
+    {
+     "u": "https://6778953.fs1.hubspotusercontent-na1.net/hubfs/6778953/USDCAttestationReports/2026/2026%20USDC_Examination%20Report%20June%2026.pdf",
+     "first_seen": null
+    },
+    {
+     "u": "https://6778953.fs1.hubspotusercontent-na1.net/hubfs/6778953/USDCAttestationReports/2026/2026%20USDC_Examination%20Report%20August%2026.pdf",
+     "first_seen": null
+    },
+    {
+     "u": "https://6778953.fs1.hubspotusercontent-na1.net/hubfs/6778953/USDCAttestationReports/2026/2026%20USDC_Examination%20Report%20September%2026.pdf",
+     "first_seen": null
+    },
+    {
+     "u": "https://6778953.fs1.hubspotusercontent-na1.net/hubfs/6778953/USDCAttestationReports/2026/2026%20USDC_Examination%20Report%20October%2026.pdf",
+     "first_seen": null
+    },
+    {
+     "u": "https://6778953.fs1.hubspotusercontent-na1.net/hubfs/6778953/USDCAttestationReports/2025/2025-USDC_Examination-Report-January-25.pdf",
+     "first_seen": null
+    },
+    {
+     "u": "https://6778953.fs1.hubspotusercontent-na1.net/hubfs/6778953/USDCAttestationReports/2025/2025%20USDC_Examination%20Report%20February%2025.pdf",
+     "first_seen": null
+    },
+    {
+     "u": "https://6778953.fs1.hubspotusercontent-na1.net/hubfs/6778953/USDCAttestationReports/2025/2025%20USDC_Examination%20Report%20March%2025.pdf",
+     "first_seen": null
+    },
+    {
+     "u": "https://6778953.fs1.hubspotusercontent-na1.net/hubfs/6778953/USDCAttestationReports/2025/2025-USDC_Examination-Report-April-25.pdf",
+     "first_seen": null
+    },
+    {
+     "u": "https://6778953.fs1.hubspotusercontent-na1.net/hubfs/6778953/USDCAttestationReports/2025/2025%20USDC_Examination%20Report%20May%2025.pdf",
+     "first_seen": null
+    },
+    {
+     "u": "https://6778953.fs1.hubspotusercontent-na1.net/hubfs/6778953/USDCAttestationReports/2025/2025%20USDC_Examination%20Report%20June%2025.pdf",
+     "first_seen": null
+    },
+    {
+     "u": "https://6778953.fs1.hubspotusercontent-na1.net/hubfs/6778953/USDCAttestationReports/2025/2025%20USDC_Examination%20Report%20July%2025.pdf",
+     "first_seen": null
+    },
+    {
+     "u": "https://6778953.fs1.hubspotusercontent-na1.net/hubfs/6778953/USDCAttestationReports/2025/2025%20USDC_Examination%20Report%20August%2025.pdf",
+     "first_seen": null
+    },
+    {
+     "u": "https://6778953.fs1.hubspotusercontent-na1.net/hubfs/6778953/USDCAttestationReports/2025/2025%20USDC_Examination%20Report%20September%2025.pdf",
+     "first_seen": null
+    },
+    {
+     "u": "https://6778953.fs1.hubspotusercontent-na1.net/hubfs/6778953/USDCAttestationReports/2025/2025%20USDC_Examination%20Report%20October%2025.pdf",
+     "first_seen": null
+    },
+    {
+     "u": "https://6778953.fs1.hubspotusercontent-na1.net/hubfs/6778953/USDCAttestationReports/2025/2025%20USDC_Examination%20Report%20November%2025.pdf",
+     "first_seen": null
+    },
+    {
+     "u": "https://6778953.fs1.hubspotusercontent-na1.net/hubfs/6778953/USDCAttestationReports/2025/2025%20USDC_Examination%20Report%20December%2025.pdf",
+     "first_seen": null
+    },
+    {
+     "u": "https://6778953.fs1.hubspotusercontent-na1.net/hubfs/6778953/USDCAttestationReports/2024/2024%20USDC_Examination%20Report%20January%202024.pdf",
+     "first_seen": null
+    },
+    {
+     "u": "https://6778953.fs1.hubspotusercontent-na1.net/hubfs/6778953/USDCAttestationReports/2024/2024%20USDC_Examination%20Report%20February%202024.pdf",
+     "first_seen": null
+    },
+    {
+     "u": "https://6778953.fs1.hubspotusercontent-na1.net/hubfs/6778953/USDCAttestationReports/2024/2024%20USDC_Examination%20Report%20March%202024.pdf",
+     "first_seen": null
+    },
+    {
+     "u": "https://6778953.fs1.hubspotusercontent-na1.net/hubfs/6778953/USDCAttestationReports/2024/2024%20USDC_Examination%20Report%20April%202024.pdf",
+     "first_seen": null
+    },
+    {
+     "u": "https://6778953.fs1.hubspotusercontent-na1.net/hubfs/6778953/USDCAttestationReports/2024/2024%20USDC_Examination%20Report%20May%202024.pdf",
+     "first_seen": null
+    },
+    {
+     "u": "https://6778953.fs1.hubspotusercontent-na1.net/hubfs/6778953/USDCAttestationReports/2024/2024%20USDC_Examination%20Report%20June%202024.pdf",
+     "first_seen": null
+    },
+    {
+     "u": "https://6778953.fs1.hubspotusercontent-na1.net/hubfs/6778953/USDCAttestationReports/2024/2024%20USDC_Examination%20Report%20July%202024.pdf",
+     "first_seen": null
+    },
+    {
+     "u": "https://6778953.fs1.hubspotusercontent-na1.net/hubfs/6778953/USDCAttestationReports/2024/2024%20USDC_Examination%20Report%20August%202024.pdf",
+     "first_seen": null
+    },
+    {
+     "u": "https://6778953.fs1.hubspotusercontent-na1.net/hubfs/6778953/USDCAttestationReports/2024/2024%20USDC_Examination%20Report%20September%202024.pdf",
+     "first_seen": null
+    },
+    {
+     "u": "https://6778953.fs1.hubspotusercontent-na1.net/hubfs/6778953/USDCAttestationReports/2024/2024%20USDC_Examination%20Report%20November%202024.pdf",
+     "first_seen": null
+    },
+    {
+     "u": "https://6778953.fs1.hubspotusercontent-na1.net/hubfs/6778953/USDCAttestationReports/2024/2024%20USDC_Examination%20Report%20December%2024.pdf",
+     "first_seen": null
+    },
+    {
+     "u": "https://6778953.fs1.hubspotusercontent-na1.net/hubfs/6778953/USDCAttestationReports/2023%20USDC_Circle%20Examination%20Report%20January%202023.pdf",
+     "first_seen": null
+    },
+    {
+     "u": "https://6778953.fs1.hubspotusercontent-na1.net/hubfs/6778953/USDCAttestationReports/2023%20USDC_Circle%20Examination%20Report%20February%202023.pdf",
+     "first_seen": null
+    },
+    {
+     "u": "https://6778953.fs1.hubspotusercontent-na1.net/hubfs/6778953/USDCAttestationReports/2023/2023%20USDC_Circle%20Examination%20Report%20March%202023.pdf",
+     "first_seen": null
+    },
+    {
+     "u": "https://6778953.fs1.hubspotusercontent-na1.net/hubfs/6778953/USDCAttestationReports/2023/2023%20USDC_Circle%20Examination%20Report%20April%202023.pdf",
+     "first_seen": null
+    },
+    {
+     "u": "https://6778953.fs1.hubspotusercontent-na1.net/hubfs/6778953/USDCAttestationReports/2023/2023%20USDC_Circle%20Examination%20Report%20May%202023.pdf",
+     "first_seen": null
+    },
+    {
+     "u": "https://6778953.fs1.hubspotusercontent-na1.net/hubfs/6778953/USDCAttestationReports/2023/2023%20USDC_Circle%20Examination%20Report%20June%202023.pdf",
+     "first_seen": null
+    },
+    {
+     "u": "https://6778953.fs1.hubspotusercontent-na1.net/hubfs/6778953/USDCAttestationReports/2023/2023%20USDC_Circle%20Examination%20Report%20July%202023.pdf",
+     "first_seen": null
+    },
+    {
+     "u": "https://6778953.fs1.hubspotusercontent-na1.net/hubfs/6778953/USDCAttestationReports/2023/2023%20USDC_Circle%20Examination%20Report%20August%202023.pdf",
+     "first_seen": null
+    },
+    {
+     "u": "https://6778953.fs1.hubspotusercontent-na1.net/hubfs/6778953/USDCAttestationReports/2023/2023%20USDC_Circle%20Examination%20Report%20September%202023.pdf",
+     "first_seen": null
+    },
+    {
+     "u": "https://6778953.fs1.hubspotusercontent-na1.net/hubfs/6778953/USDCAttestationReports/2023/2023%20USDC_Circle%20Examination%20Report%20October%202023.pdf",
+     "first_seen": null
+    },
+    {
+     "u": "https://6778953.fs1.hubspotusercontent-na1.net/hubfs/6778953/USDCAttestationReports/2023/2023%20USDC_Circle%20Examination%20Report%20November%202023.pdf",
+     "first_seen": null
+    },
+    {
+     "u": "https://6778953.fs1.hubspotusercontent-na1.net/hubfs/6778953/USDCAttestationReports/2023/2023%20USDC_Examination%20Report%20December%202023.pdf",
+     "first_seen": null
+    },
+    {
+     "u": "https://6778953.fs1.hubspotusercontent-na1.net/hubfs/6778953/USDCAttestationReports/2022/2022%20USDC%20Circle%20Grant%20Thornton%20Report%20January.pdf",
+     "first_seen": null
+    },
+    {
+     "u": "https://6778953.fs1.hubspotusercontent-na1.net/hubfs/6778953/USDCAttestationReports/2022/2022%20USDC%20Circle%20Grant%20Thornton%20Report%20February.pdf",
+     "first_seen": null
+    },
+    {
+     "u": "https://6778953.fs1.hubspotusercontent-na1.net/hubfs/6778953/USDCAttestationReports/2022/2022%20USDC%20Circle%20Grant%20Thornton%20Report%20March.pdf",
+     "first_seen": null
+    },
+    {
+     "u": "https://6778953.fs1.hubspotusercontent-na1.net/hubfs/6778953/USDCAttestationReports/2022/2022%20USDC%20Circle%20Grant%20Thornton%20Report%20April.pdf",
+     "first_seen": null
+    },
+    {
+     "u": "https://6778953.fs1.hubspotusercontent-na1.net/hubfs/6778953/USDCAttestationReports/2022/2022%20USDC%20Circle%20Grant%20Thornton%20Report%20May.pdf",
+     "first_seen": null
+    },
+    {
+     "u": "https://6778953.fs1.hubspotusercontent-na1.net/hubfs/6778953/USDCAttestationReports/2022/2022%20USDC%20Circle%20Grant%20Thornton%20Report%20June.pdf",
+     "first_seen": null
+    },
+    {
+     "u": "https://6778953.fs1.hubspotusercontent-na1.net/hubfs/6778953/USDCAttestationReports/2022/2022%20USDC%20Circle%20Grant%20Thornton%20Report%20July.pdf",
+     "first_seen": null
+    },
+    {
+     "u": "https://6778953.fs1.hubspotusercontent-na1.net/hubfs/6778953/USDCAttestationReports/2022/2022%20USDC%20Circle%20Grant%20Thornton%20Report%20August.pdf",
+     "first_seen": null
+    },
+    {
+     "u": "https://6778953.fs1.hubspotusercontent-na1.net/hubfs/6778953/USDCAttestationReports/2022/2022%20USDC%20Circle%20Grant%20Thornton%20Report%20September.pdf",
+     "first_seen": null
+    },
+    {
+     "u": "https://6778953.fs1.hubspotusercontent-na1.net/hubfs/6778953/USDCAttestationReports/2022/2022%20USDC%20Circle%20Grant%20Thornton%20Report%20October.pdf",
+     "first_seen": null
+    },
+    {
+     "u": "https://6778953.fs1.hubspotusercontent-na1.net/hubfs/6778953/USDCAttestationReports/2022/2022%20USDC%20Circle%20Grant%20Thornton%20Report%20November.pdf",
+     "first_seen": null
+    },
+    {
+     "u": "https://6778953.fs1.hubspotusercontent-na1.net/hubfs/6778953/USDCAttestationReports/2022/2022%20USDC%20Circle%20Grant%20Thornton%20Report%20December.pdf",
+     "first_seen": null
+    },
+    {
+     "u": "https://6778953.fs1.hubspotusercontent-na1.net/hubfs/6778953/USDCAttestationReports/2021/2021%20USDC%20Circle%20Grant%20Thornton%20Report%20January.pdf",
+     "first_seen": null
+    },
+    {
+     "u": "https://6778953.fs1.hubspotusercontent-na1.net/hubfs/6778953/USDCAttestationReports/2021/2021%20USDC%20Circle%20Grant%20Thornton%20Report%20February.pdf",
+     "first_seen": null
+    },
+    {
+     "u": "https://6778953.fs1.hubspotusercontent-na1.net/hubfs/6778953/USDCAttestationReports/2021/2021%20USDC%20Circle%20Grant%20Thornton%20Report%20March.pdf",
+     "first_seen": null
+    },
+    {
+     "u": "https://6778953.fs1.hubspotusercontent-na1.net/hubfs/6778953/USDCAttestationReports/2021/2021%20USDC%20Circle%20Grant%20Thornton%20Report%20April.pdf",
+     "first_seen": null
+    },
+    {
+     "u": "https://6778953.fs1.hubspotusercontent-na1.net/hubfs/6778953/USDCAttestationReports/2021/2021%20USDC%20Circle%20Grant%20Thornton%20Report%20May.pdf",
+     "first_seen": null
+    },
+    {
+     "u": "https://6778953.fs1.hubspotusercontent-na1.net/hubfs/6778953/USDCAttestationReports/2021/2021%20USDC%20Circle%20Grant%20Thornton%20Report%20June.pdf",
+     "first_seen": null
+    },
+    {
+     "u": "https://6778953.fs1.hubspotusercontent-na1.net/hubfs/6778953/USDCAttestationReports/2021/2021%20USDC%20Circle%20Grant%20Thornton%20Report%20July.pdf",
+     "first_seen": null
+    },
+    {
+     "u": "https://6778953.fs1.hubspotusercontent-na1.net/hubfs/6778953/USDCAttestationReports/2021/2021%20USDC%20Circle%20Grant%20Thornton%20Report%20August.pdf",
+     "first_seen": null
+    },
+    {
+     "u": "https://6778953.fs1.hubspotusercontent-na1.net/hubfs/6778953/USDCAttestationReports/2021/2021%20USDC%20Circle%20Grant%20Thornton%20Report%20September.pdf",
+     "first_seen": null
+    },
+    {
+     "u": "https://6778953.fs1.hubspotusercontent-na1.net/hubfs/6778953/USDCAttestationReports/2021/2021%20USDC%20Circle%20Grant%20Thornton%20Report%20October.pdf",
+     "first_seen": null
+    },
+    {
+     "u": "https://6778953.fs1.hubspotusercontent-na1.net/hubfs/6778953/USDCAttestationReports/2021/2021%20USDC%20Circle%20Grant%20Thornton%20Report%20November.pdf",
+     "first_seen": null
+    },
+    {
+     "u": "https://6778953.fs1.hubspotusercontent-na1.net/hubfs/6778953/USDCAttestationReports/2021/2021%20USDC%20Circle%20Grant%20Thornton%20Report%20December.pdf",
+     "first_seen": null
+    },
+    {
+     "u": "https://6778953.fs1.hubspotusercontent-na1.net/hubfs/6778953/USDCAttestationReports/2020/2020%20USDC%20Circle%20Grant%20Thornton%20Report%20January.pdf",
+     "first_seen": null
+    },
+    {
+     "u": "https://6778953.fs1.hubspotusercontent-na1.net/hubfs/6778953/USDCAttestationReports/2020/2020%20USDC%20Circle%20Grant%20Thornton%20Report%20February.pdf",
+     "first_seen": null
+    },
+    {
+     "u": "https://6778953.fs1.hubspotusercontent-na1.net/hubfs/6778953/USDCAttestationReports/2020/2020%20USDC%20Circle%20Grant%20Thornton%20Report%20March.pdf",
+     "first_seen": null
+    },
+    {
+     "u": "https://6778953.fs1.hubspotusercontent-na1.net/hubfs/6778953/USDCAttestationReports/2020/2020%20USDC%20Circle%20Grant%20Thornton%20Report%20April.pdf",
+     "first_seen": null
+    },
+    {
+     "u": "https://6778953.fs1.hubspotusercontent-na1.net/hubfs/6778953/USDCAttestationReports/2020/2020%20USDC%20Circle%20Grant%20Thornton%20Report%20May.pdf",
+     "first_seen": null
+    },
+    {
+     "u": "https://6778953.fs1.hubspotusercontent-na1.net/hubfs/6778953/USDCAttestationReports/2020/2020%20USDC%20Circle%20Grant%20Thornton%20Report%20June.pdf",
+     "first_seen": null
+    },
+    {
+     "u": "https://6778953.fs1.hubspotusercontent-na1.net/hubfs/6778953/USDCAttestationReports/2020/2020%20USDC%20Circle%20Grant%20Thornton%20Report%20July.pdf",
+     "first_seen": null
+    },
+    {
+     "u": "https://6778953.fs1.hubspotusercontent-na1.net/hubfs/6778953/USDCAttestationReports/2020/2020%20USDC%20Circle%20Grant%20Thornton%20Report%20August.pdf",
+     "first_seen": null
+    },
+    {
+     "u": "https://6778953.fs1.hubspotusercontent-na1.net/hubfs/6778953/USDCAttestationReports/2020/2020%20USDC%20Circle%20Grant%20Thornton%20Report%20September.pdf",
+     "first_seen": null
+    },
+    {
+     "u": "https://6778953.fs1.hubspotusercontent-na1.net/hubfs/6778953/USDCAttestationReports/2020/2020%20USDC%20Circle%20Grant%20Thornton%20Report%20October.pdf",
+     "first_seen": null
+    },
+    {
+     "u": "https://6778953.fs1.hubspotusercontent-na1.net/hubfs/6778953/USDCAttestationReports/2020/2020%20USDC%20Circle%20Grant%20Thornton%20Report%20November.pdf",
+     "first_seen": null
+    },
+    {
+     "u": "https://6778953.fs1.hubspotusercontent-na1.net/hubfs/6778953/USDCAttestationReports/2020/2020%20USDC%20Circle%20Grant%20Thornton%20Report%20December.pdf",
+     "first_seen": null
+    },
+    {
+     "u": "https://6778953.fs1.hubspotusercontent-na1.net/hubfs/6778953/USDCAttestationReports/2019/2019%20USDC%20Circle%20Grant%20Thornton%20Report%20January.pdf",
+     "first_seen": null
+    },
+    {
+     "u": "https://6778953.fs1.hubspotusercontent-na1.net/hubfs/6778953/USDCAttestationReports/2019/2019%20USDC%20Circle%20Grant%20Thornton%20Report%20February.pdf",
+     "first_seen": null
+    },
+    {
+     "u": "https://6778953.fs1.hubspotusercontent-na1.net/hubfs/6778953/USDCAttestationReports/2019/2019%20USDC%20Circle%20Grant%20Thornton%20Report%20March.pdf",
+     "first_seen": null
+    },
+    {
+     "u": "https://6778953.fs1.hubspotusercontent-na1.net/hubfs/6778953/USDCAttestationReports/2019/2019%20USDC%20Circle%20Grant%20Thornton%20Report%20April.pdf",
+     "first_seen": null
+    },
+    {
+     "u": "https://6778953.fs1.hubspotusercontent-na1.net/hubfs/6778953/USDCAttestationReports/2019/2019%20USDC%20Circle%20Grant%20Thornton%20Report%20May.pdf",
+     "first_seen": null
+    },
+    {
+     "u": "https://6778953.fs1.hubspotusercontent-na1.net/hubfs/6778953/USDCAttestationReports/2019/2019%20USDC%20Circle%20Grant%20Thornton%20Report%20June.pdf",
+     "first_seen": null
+    },
+    {
+     "u": "https://6778953.fs1.hubspotusercontent-na1.net/hubfs/6778953/USDCAttestationReports/2019/2019%20USDC%20Circle%20Grant%20Thornton%20Report%20July.pdf",
+     "first_seen": null
+    },
+    {
+     "u": "https://6778953.fs1.hubspotusercontent-na1.net/hubfs/6778953/USDCAttestationReports/2019/2019%20USDC%20Circle%20Grant%20Thornton%20Report%20August.pdf",
+     "first_seen": null
+    },
+    {
+     "u": "https://6778953.fs1.hubspotusercontent-na1.net/hubfs/6778953/USDCAttestationReports/2019/2019%20USDC%20Circle%20Grant%20Thornton%20Report%20September.pdf",
+     "first_seen": null
+    },
+    {
+     "u": "https://6778953.fs1.hubspotusercontent-na1.net/hubfs/6778953/USDCAttestationReports/2019/2019%20USDC%20Circle%20Grant%20Thornton%20Report%20October.pdf",
+     "first_seen": null
+    },
+    {
+     "u": "https://6778953.fs1.hubspotusercontent-na1.net/hubfs/6778953/USDCAttestationReports/2019/2019%20USDC%20Circle%20Grant%20Thornton%20Report%20November.pdf",
+     "first_seen": null
+    },
+    {
+     "u": "https://6778953.fs1.hubspotusercontent-na1.net/hubfs/6778953/USDCAttestationReports/2019/2019%20USDC%20Circle%20Grant%20Thornton%20Report%20December.pdf",
+     "first_seen": null
+    },
+    {
+     "u": "https://6778953.fs1.hubspotusercontent-na1.net/hubfs/6778953/USDCAttestationReports/2018/2018%20USDC%20Circle%20Grant%20Thornton%20Report%20October.pdf",
+     "first_seen": null
+    },
+    {
+     "u": "https://6778953.fs1.hubspotusercontent-na1.net/hubfs/6778953/USDCAttestationReports/2018/2018%20USDC%20Circle%20Grant%20Thornton%20Report%20November.pdf",
+     "first_seen": null
+    },
+    {
+     "u": "https://6778953.fs1.hubspotusercontent-na1.net/hubfs/6778953/USDCAttestationReports/2018/2018%20USDC%20Circle%20Grant%20Thornton%20Report%20December.pdf",
+     "first_seen": null
+    },
+    {
+     "u": "https://6778953.fs1.hubspotusercontent-na1.net/hubfs/6778953/EURC%20Attestations/2026%20EURC_Examination%20Report%20January%2026.pdf",
+     "first_seen": null
+    },
+    {
+     "u": "https://6778953.fs1.hubspotusercontent-na1.net/hubfs/6778953/EURC%20Attestations/2026%20EURC_Examination%20Report%20February%2026.pdf",
+     "first_seen": null
+    },
+    {
+     "u": "https://6778953.fs1.hubspotusercontent-na1.net/hubfs/6778953/EURC%20Attestations/2026%20EURC_Examination%20Report%20March%2026.pdf",
+     "first_seen": null
+    },
+    {
+     "u": "https://6778953.fs1.hubspotusercontent-na1.net/hubfs/6778953/EURC%20Attestations/2026%20EURC_Examination%20Report%20April%2026.pdf",
+     "first_seen": null
+    },
+    {
+     "u": "https://6778953.fs1.hubspotusercontent-na1.net/hubfs/6778953/EURC%20Attestations/2026%20EURC_Examination%20Report%20May%2026.pdf",
+     "first_seen": null
+    },
+    {
+     "u": "https://6778953.fs1.hubspotusercontent-na1.net/hubfs/6778953/EURC%20Attestations/2026%20EURC_Examination%20Report%20June%2026.pdf",
+     "first_seen": null
+    },
+    {
+     "u": "https://6778953.fs1.hubspotusercontent-na1.net/hubfs/6778953/EURC%20Attestations/2026%20EURC_Examination%20Report%20August%2026.pdf",
+     "first_seen": null
+    },
+    {
+     "u": "https://6778953.fs1.hubspotusercontent-na1.net/hubfs/6778953/EURC%20Attestations/2026%20EURC_Examination%20Report%20September%2026.pdf",
+     "first_seen": null
+    },
+    {
+     "u": "https://6778953.fs1.hubspotusercontent-na1.net/hubfs/6778953/EURC%20Attestations/2025-EURC_Examination-Report-January-25.pdf",
+     "first_seen": null
+    },
+    {
+     "u": "https://6778953.fs1.hubspotusercontent-na1.net/hubfs/6778953/EURC%20Attestations/2025%20EURC_Examination%20Report%20February%2025.pdf",
+     "first_seen": null
+    },
+    {
+     "u": "https://6778953.fs1.hubspotusercontent-na1.net/hubfs/6778953/EURC%20Attestations/2025%20EURC_Examination%20Report%20March%2025.pdf",
+     "first_seen": null
+    },
+    {
+     "u": "https://6778953.fs1.hubspotusercontent-na1.net/hubfs/6778953/EURC%20Attestations/2025-EURC_Examination-Report-April-25.pdf",
+     "first_seen": null
+    },
+    {
+     "u": "https://6778953.fs1.hubspotusercontent-na1.net/hubfs/6778953/EURC%20Attestations/2025%20EURC_Examination%20Report%20May%2025.pdf",
+     "first_seen": null
+    },
+    {
+     "u": "https://6778953.fs1.hubspotusercontent-na1.net/hubfs/6778953/EURC%20Attestations/2025%20EURC_Examination%20Report%20June%2025.pdf",
+     "first_seen": null
+    },
+    {
+     "u": "https://6778953.fs1.hubspotusercontent-na1.net/hubfs/6778953/EURC%20Attestations/2025%20EURC_Examination%20Report%20July%2025.pdf",
+     "first_seen": null
+    },
+    {
+     "u": "https://6778953.fs1.hubspotusercontent-na1.net/hubfs/6778953/EURC%20Attestations/2025%20EURC_Examination%20Report%20August%2025.pdf",
+     "first_seen": null
+    },
+    {
+     "u": "https://6778953.fs1.hubspotusercontent-na1.net/hubfs/6778953/EURC%20Attestations/2025%20EURC_Examination%20Report%20September%2025.pdf",
+     "first_seen": null
+    },
+    {
+     "u": "https://6778953.fs1.hubspotusercontent-na1.net/hubfs/6778953/EURC%20Attestations/2025%20EURC_Examination%20Report%20October%2025.pdf",
+     "first_seen": null
+    },
+    {
+     "u": "https://6778953.fs1.hubspotusercontent-na1.net/hubfs/6778953/EURC%20Attestations/2025%20EURC_Examination%20Report%20November%2025.pdf",
+     "first_seen": null
+    },
+    {
+     "u": "https://6778953.fs1.hubspotusercontent-na1.net/hubfs/6778953/EURC%20Attestations/2025%20EURC_Examination%20Report%20December%2025.pdf",
+     "first_seen": null
+    },
+    {
+     "u": "https://6778953.fs1.hubspotusercontent-na1.net/hubfs/6778953/EURC%20Attestations/2024%20EURC_Examination%20Report%20January%202024.pdf",
+     "first_seen": null
+    },
+    {
+     "u": "https://6778953.fs1.hubspotusercontent-na1.net/hubfs/6778953/EURC%20Attestations/2024%20EURC_Examination%20Report%20February%202024.pdf",
+     "first_seen": null
+    },
+    {
+     "u": "https://6778953.fs1.hubspotusercontent-na1.net/hubfs/6778953/EURC%20Attestations/2024%20EURC_Examination%20Report%20March%202024.pdf",
+     "first_seen": null
+    },
+    {
+     "u": "https://6778953.fs1.hubspotusercontent-na1.net/hubfs/6778953/EURC%20Attestations/2024%20EURC_Examination%20Report%20April%202024.pdf",
+     "first_seen": null
+    },
+    {
+     "u": "https://6778953.fs1.hubspotusercontent-na1.net/hubfs/6778953/EURC%20Attestations/2024%20EURC_Examination%20Report%20May%202024.pdf",
+     "first_seen": null
+    },
+    {
+     "u": "https://6778953.fs1.hubspotusercontent-na1.net/hubfs/6778953/EURC%20Attestations/2024%20EURC_Examination%20Report%20June%202024.pdf",
+     "first_seen": null
+    },
+    {
+     "u": "https://6778953.fs1.hubspotusercontent-na1.net/hubfs/6778953/EURC%20Attestations/2024%20EURC_Examination%20Report%20July%202024.pdf",
+     "first_seen": null
+    },
+    {
+     "u": "https://6778953.fs1.hubspotusercontent-na1.net/hubfs/6778953/EURC%20Attestations/2024%20EURC_Examination%20Report%20August%202024.pdf",
+     "first_seen": null
+    },
+    {
+     "u": "https://6778953.fs1.hubspotusercontent-na1.net/hubfs/6778953/EURC%20Attestations/2024%20EURC_Examination%20Report%20September%202024%20.pdf",
+     "first_seen": null
+    },
+    {
+     "u": "https://6778953.fs1.hubspotusercontent-na1.net/hubfs/6778953/EURC%20Attestations/2024%20EURC_Examination%20Report%20November%202024.pdf",
+     "first_seen": null
+    },
+    {
+     "u": "https://6778953.fs1.hubspotusercontent-na1.net/hubfs/6778953/EURC%20Attestations/2024%20EURC_Examination%20Report%20December%2024.pdf",
+     "first_seen": null
+    },
+    {
+     "u": "https://6778953.fs1.hubspotusercontent-na1.net/hubfs/6778953/Euro%20Coin%20Attestations/2023%20EUROC_Circle%20Examination%20Report%20January%202023.pdf",
+     "first_seen": null
+    },
+    {
+     "u": "https://6778953.fs1.hubspotusercontent-na1.net/hubfs/6778953/Euro%20Coin%20Attestations/2023%20EUROC_Circle%20Examination%20Report%20February%202023.pdf",
+     "first_seen": null
+    },
+    {
+     "u": "https://6778953.fs1.hubspotusercontent-na1.net/hubfs/6778953/Euro%20Coin%20Attestations/2023%20EUROC_Circle%20Examination%20Report%20March%202023.pdf",
+     "first_seen": null
+    },
+    {
+     "u": "https://6778953.fs1.hubspotusercontent-na1.net/hubfs/6778953/Euro%20Coin%20Attestations/2023%20EUROC_Circle%20Examination%20Report%20April%202023.pdf",
+     "first_seen": null
+    },
+    {
+     "u": "https://6778953.fs1.hubspotusercontent-na1.net/hubfs/6778953/Euro%20Coin%20Attestations/2023%20EUROC_Circle%20Examination%20Report%20May%202023.pdf",
+     "first_seen": null
+    },
+    {
+     "u": "https://6778953.fs1.hubspotusercontent-na1.net/hubfs/6778953/Euro%20Coin%20Attestations/2023%20EUROC_Circle%20Examination%20Report%20June%202023.pdf",
+     "first_seen": null
+    },
+    {
+     "u": "https://6778953.fs1.hubspotusercontent-na1.net/hubfs/6778953/Euro%20Coin%20Attestations/2023%20EUROC_Circle%20Examination%20Report%20July%202023.pdf",
+     "first_seen": null
+    },
+    {
+     "u": "https://6778953.fs1.hubspotusercontent-na1.net/hubfs/6778953/Euro%20Coin%20Attestations/2023%20EUROC_Circle%20Examination%20Report%20August%202023.pdf",
+     "first_seen": null
+    },
+    {
+     "u": "https://6778953.fs1.hubspotusercontent-na1.net/hubfs/6778953/Euro%20Coin%20Attestations/2023%20EURC_Circle%20Examination%20Report%20September%202023.pdf",
+     "first_seen": null
+    },
+    {
+     "u": "https://6778953.fs1.hubspotusercontent-na1.net/hubfs/6778953/Euro%20Coin%20Attestations/2023%20EURC_Circle%20Examination%20Report%20October%202023.pdf",
+     "first_seen": null
+    },
+    {
+     "u": "https://6778953.fs1.hubspotusercontent-na1.net/hubfs/6778953/Euro%20Coin%20Attestations/2023%20EURC_Circle%20Examination%20Report%20November%202023.pdf",
+     "first_seen": null
+    },
+    {
+     "u": "https://6778953.fs1.hubspotusercontent-na1.net/hubfs/6778953/Euro%20Coin%20Attestations/2023%20EURC_Examination%20Report%20December%202023.pdf",
+     "first_seen": null
+    },
+    {
+     "u": "https://6778953.fs1.hubspotusercontent-na1.net/hubfs/6778953/Euro%20Coin%20Attestations/EUROC%202022_Circle%20Examination%20Report%20June%202022.pdf",
+     "first_seen": null
+    },
+    {
+     "u": "https://6778953.fs1.hubspotusercontent-na1.net/hubfs/6778953/EUROC%202022_Circle%20Examination%20Report%20July%202022.pdf",
+     "first_seen": null
+    },
+    {
+     "u": "https://6778953.fs1.hubspotusercontent-na1.net/hubfs/6778953/Euro%20Coin%20Attestations/EUROC%202022_Circle%20Examination%20Report%20August%202022.pdf",
+     "first_seen": null
+    },
+    {
+     "u": "https://6778953.fs1.hubspotusercontent-na1.net/hubfs/6778953/EUROC%202022_Circle%20Examination%20Report%20Sept%202022.pdf",
+     "first_seen": null
+    },
+    {
+     "u": "https://6778953.fs1.hubspotusercontent-na1.net/hubfs/6778953/Euro%20Coin%20Attestations/EUROC%202022_Circle%20Examination%20Report%20October%202022.pdf",
+     "first_seen": null
+    },
+    {
+     "u": "https://6778953.fs1.hubspotusercontent-na1.net/hubfs/6778953/Euro%20Coin%20Attestations/EUROC%202022_Circle%20Examination%20Report%20November%202022.pdf",
+     "first_seen": null
+    },
+    {
+     "u": "https://6778953.fs1.hubspotusercontent-na1.net/hubfs/6778953/USDCAttestationReports/2022%20EUROC_Circle%20Examination%20Report%20December%202022.pdf",
+     "first_seen": null
+    }
+   ]
+  },
+  "tether": {
+   "label": "Tether (USD₮, XAU₮)",
+   "series": [
+    "usdt-circulation",
+    "xaut-supply"
+   ],
+   "url": "https://tether.io/feed/",
+   "read": "2026-12-20",
+   "baseline": "2026-12-20",
+   "links": []
+  },
+  "jltxx": {
+   "label": "JLTXX (J.P. Morgan AM)",
+   "series": [
+    "jltxx-aum"
+   ],
+   "url": "https://am.jpmorgan.com/us/en/asset-management/adv/products/jpmorgan-onchain-liquidity-token-money-market-fund-token-class-46655r119.md",
+   "read": "2026-12-20",
+   "baseline": "2026-12-20",
+   "links": [
+    {
+     "u": "https://am.jpmorgan.com/us/en/asset-management/adv/products/jpmorgan-onchain-liquidity-token-money-market-fund-token-class-46655r119.md#month-end-2026-11-30",
+     "title": "Month-end Fund Assets as of 11/30/2026",
+     "first_seen": null
+    }
+   ]
+  }
+ },
+ "alerts": [],
+ "about": "Issuer report links seen on the issuers’ own pages; a new link is an alert, never a figure. See tools/reports.mjs.",
+ "checked": "2026-12-20"
+}
