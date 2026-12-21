@@ -54,7 +54,7 @@ function cbuae(b) {
     let best = -1, bd = 1e9; ids.forEach((x, n) => { const d = Math.abs(x.k - j) - (x.k > j ? 0.5 : 0); if (d < bd) { bd = d; best = n; } });
     if (best >= 0 && bd <= 4 && !heads.some(h => (h.k > Math.min(j, ids[best].k) && h.k < Math.max(j, ids[best].k)))) names[best].push(p);
   }
-  ids.forEach((x, n) => { const h = heads.filter(y => y.k < x.k).pop(); E.push({ section: h ? h.head : null, licence: x.licence, name: names[n].join(' ').replace(/(^|\s)[.\-–]+(?=\s|$)/g, ' ').replace(/\s+/g, ' ').trim() || null }); });
+  ids.forEach((x, n) => { const h = heads.filter(y => y.k < x.k).pop(); E.push({ section: h ? h.head : null, licence: x.licence, name: names[n].join(' ').replace(/(^|\s)[.\-–]+(?=\s|$)/g, ' ').replace(/(^|\s)[A-Z][a-z]?(?=\s|$)/g, ' ').replace(/\s+/g, ' ').trim() || null }); /* 21 Dec 2026: a lone one- or two-letter word ("N", "Co") is spill from the PDF's next column, as in "T AEDC Stable Coin Na Network And Co Distribution"; dotted forms (L.L.C, S.P.C) are kept */ });
   if (!E.length) throw new Error('no licence numbers found in the Payment Token Services section');
   return { entries: E, as_of: asOf, key: x => (x.section || '') + '|' + x.licence };
 }
