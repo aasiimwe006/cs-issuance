@@ -33,6 +33,7 @@ function hkma(b) {
   if (!E.length) throw new Error('no licensee rows found: the page layout may have changed');
   return { entries: E, revised: rev, key: x => x.licence };
 }
+const PARSER = '2026-12-21'; /* raise when a list's reader changes */
 function cbuae(b) {
   fs.writeFileSync('/tmp/cbuae.pdf', b); const t = execFileSync('pdftotext', ['-layout', '/tmp/cbuae.pdf', '-'], { maxBuffer: 1e8 }).toString();
   const asOf = (t.match(/as of\s+([A-Z][a-z]+ \d{4})/i) || [])[1] || null, i = t.search(/Payment Token Services/);
@@ -77,12 +78,13 @@ async function main() {
     if (!url) { console.log(k + ': no link'); continue; }
     try {
       const b = await get(url), h = sha(b);
-      if (old && old.sha256 === h && old.url === url && !old.error) { old.read = today; console.log(k + ': unchanged'); continue; }
+      /* 21 Dec 2026: a list is parsed again when the reader changes (PARSER), not only when the file changes; otherwise a fix such as the CBUAE name clean-up waits for next month's register */
+      if (old && old.sha256 === h && old.url === url && !old.error && old.parser === PARSER) { old.read = today; console.log(k + ': unchanged'); continue; }
       const r = fn(b), key = r.key, E = r.entries; delete r.key;
       const before = new Map((old && old.entries || []).map(x => [key(x), x])), now = new Map(E.map(x => [key(x), x]));
       const added = [...now.keys()].filter(x => !before.has(x)), removed = [...before.keys()].filter(x => !now.has(x));
       if (old && old.entries && (added.length || removed.length)) P.changes.unshift({ list: k, seen: today, added: added.map(x => now.get(x)), removed: removed.map(x => before.get(x)) });
-      P.lists[k] = { url, read: today, sha256: h, bytes: b.length, ...r };
+      P.lists[k] = { url, read: today, sha256: h, bytes: b.length, parser: PARSER, ...r };
       console.log(`${k}: ${E.length} entries${old ? `, +${added.length} −${removed.length}` : ' (first copy)'}`); changed = true;
     } catch (e) {
       console.log(`${k}: not read (${e.message}); last copy kept`);
