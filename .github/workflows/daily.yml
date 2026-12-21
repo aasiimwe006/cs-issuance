@@ -167,5 +167,11 @@ jobs:
           if [ -f structure.json ]; then git add structure.json; fi
           if git diff --cached --quiet; then echo "Index unchanged"; exit 0; fi
           git commit -m "Index: $(node -e "const i=require('./index.json');console.log(i.days[i.days.length-1].date+' · '+i.days.length+' days')")"
-          git pull --rebase
-          git push
+          # 21 Dec 2026: the daily job and the four-hourly derivatives job both write leverage.json and options.json;
+          # on 21 Dec the daily job's rebase stopped on that conflict and nothing it read that day was saved.
+          # On a conflict this job's own newer reading wins (-X theirs while rebasing), and a lost push race is retried.
+          for i in 1 2 3; do
+            if git pull --rebase -X theirs && git push; then exit 0; fi
+            git rebase --abort 2>/dev/null || true; sleep $((i*20))
+          done
+          exit 1
