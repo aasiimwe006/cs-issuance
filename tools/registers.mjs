@@ -10,7 +10,7 @@
      sfc    SFC lists of virtual asset trading platforms: the entity name
      nydfs  NYDFS regulated entities page: the entity name
      mas    MAS directory, major payment institutions with digital payment token service (print view): the entity name
-     fca / dfpi   not fetched: re-read by hand each month (see below)
+     fca / dfpi / mas   not fetched: re-read by hand each month (see below; MAS from r498)
      fsra / dfsa / cftc   the row's own firm page: the entity name
    Entity names are matched without a trailing bracket (a brand or former name CS adds); a bracket inside
    a legal name, as in Binance (AD) Limited, is kept.
@@ -125,7 +125,9 @@ async function main() {
     /* r476 (founder 14 Dec 2026, "close it properly"): the FCA list is built in the browser by script and the DFPI site
        puts a bot check in front of automated readers, so neither is fetched here: their rows are re-read by hand each
        month (a page that did not render would otherwise look like every firm had gone). */
-    else if (r.register === 'fca' || r.register === 'dfpi') { how = r.register === 'fca' ? 'read by hand monthly: the FCA list is built by script in the browser' : 'read by hand monthly: the DFPI site sits behind a bot check'; row_hand = true; }
+    /* r498 · the MAS print page answers a server with a 2.8 KB shell ("Financial Institutions Directory") and builds its list by script,
+       found on the runner 20 Dec 2026: every MAS row had shown as not found since the rows were added on 14 Dec. Read by hand monthly. */
+    else if (r.register === 'fca' || r.register === 'dfpi' || r.register === 'mas') { how = r.register === 'fca' ? 'read by hand monthly: the FCA list is built by script in the browser' : r.register === 'mas' ? 'read by hand monthly: the MAS directory is built by script in the browser' : 'read by hand monthly: the DFPI site sits behind a bot check'; row_hand = true; }
     else if (!['vara', 'sfc', 'nydfs', 'mas'].includes(r.register) && r.source === doc.registers[r.register].url) { how = 'no firm page on record; read by hand'; }
     else { const url = ['vara', 'sfc', 'nydfs', 'mas'].includes(r.register) ? doc.registers[r.register].url : r.source;
       const p = await page(r.register, url);
