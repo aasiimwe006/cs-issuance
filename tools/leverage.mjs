@@ -58,7 +58,7 @@ async function hyperliquid(coin) {
   if (!r.ok) throw new Error('api.hyperliquid.xyz HTTP ' + r.status); const j = await r.json();
   const i = j && j[0] && Array.isArray(j[0].universe) ? j[0].universe.findIndex(u => u.name === coin) : -1, c = i >= 0 && j[1] && j[1][i];
   if (!c || !(+c.openInterest > 0) || !(+c.markPx > 0)) throw new Error('Hyperliquid ' + coin + ': no data');
-  const at = new Date(NOW).toISOString(); return [[iso(NOW - 43200000), +(+c.openInterest).toFixed(4), Math.round(+c.openInterest * +c.markPx), at]]; }
+  const at = new Date(NOW).toISOString(); return [[iso(NOW - 43200000), +(+c.openInterest).toFixed(4), Math.round(+c.openInterest * +c.markPx), at, c.funding != null ? +c.funding : null]]; }
 async function binance(sym) {
   const j = await get('https://fapi.binance.com/futures/data/openInterestHist?symbol=' + sym + '&period=1d&limit=30');
   if (!Array.isArray(j)) throw new Error('Binance ' + sym + ': unexpected reply');
@@ -73,16 +73,18 @@ async function main() {
   for (const [, i] of BIN) { const v = V['Binance:' + i]; if (v && v.dated !== 'end-of-day') { v.rows = v.rows.map(r => [iso(Date.parse(r[0]) - 86400000), ...r.slice(1)]); v.dated = 'end-of-day'; console.log('Binance:' + i, 'rows moved back one day:', v.rows.length); } }
   const NOWR = (prev && prev.now) || {};
   const run = async (venue, asset, inst, fn) => { const key = venue + ':' + inst; try { let got = await fn(inst);
-      if (venue === 'Deribit' || venue === 'Hyperliquid') { const g = got[0]; NOWR[key] = { read: g[3], coins: g[1], usd: g[2] }; if (!nearClose) got = []; }
+      if (venue === 'Deribit' || venue === 'Hyperliquid') { const g = got[0]; NOWR[key] = Object.assign({ read: g[3], coins: g[1], usd: g[2] }, g[4] != null ? { funding: g[4] } : {}); got = nearClose ? [g.slice(0, 4)] : []; }
       else if (venue === 'OKX') { try { const g = await okxNow(inst); NOWR[key] = { read: g[3], coins: g[1], usd: g[2] }; } catch (e) { console.error(key, 'current reading failed:', e.message); } }
       const [m, n] = merge(V[key] && V[key].rows, got);
       V[key] = Object.assign({ venue, asset, inst, unit: asset, rows: m }, venue === 'Binance' ? { dated: 'end-of-day' } : {}); ok++; console.log(key, m.length, 'rows,', n, 'new'); }
     catch (e) { console.error(key, 'not read:', e.message); notRead.push({ venue, inst, why: e.message }); } };
-  for (const [a, i] of OKX) await run('OKX', a, i, okx);
   for (const [a, i] of BIN) await run('Binance', a, i, binance);
-  for (const [a, i] of [['BTC', 'BTC-PERPETUAL'], ['ETH', 'ETH-PERPETUAL']]) await run('Deribit', a, i, deribit);
   for (const [a, i] of [['BTC', 'BTC'], ['ETH', 'ETH']]) await run('Hyperliquid', a, i, hyperliquid);
-  if (!ok) { console.error('no venue read; nothing written'); return; }
+  /* 21 Dec 2026 (founder, option a): OKX's API Agreement (9.4) and Deribit's terms (2.10) bar publishing their market data.
+     Neither is read any more, and what this public file held from them is removed. */
+  for (const k of Object.keys(V)) if (/^(OKX|Deribit):/.test(k)) delete V[k];
+  for (const k of Object.keys(NOWR)) if (/^(OKX|Deribit):/.test(k)) delete NOWR[k];
+  if (!ok) console.error('no venue read; held rows kept, withdrawn venues removed');
   fs.writeFileSync(OUT, JSON.stringify({ about: 'Perpetual-futures open interest by venue and instrument, in coins (and US dollars where the venue gives it), one row per UTC day from each venue\'s own public API. Each venue covers itself only. A venue that refuses the runner is listed under notRead; no other route is tried. Written by tools/leverage.mjs.',
     method: 'lev-v1', updated: new Date(NOW).toISOString(), venues: V, now: NOWR, notRead }) + '\n');
   console.log('leverage.json written:', Object.keys(V).length, 'instruments;', notRead.length, 'not read');
