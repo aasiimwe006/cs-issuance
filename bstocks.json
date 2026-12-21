@@ -8108,6 +8108,42 @@
     "of": 21,
     "diffs": {}
    }
+  },
+  {
+   "date": "2026-12-21",
+   "block": 140637307,
+   "time": "2026-12-21T12:01:20Z",
+   "node": "bsc-mainnet.nodereal.io",
+   "values": {
+    "AMDB": 9545.55524465,
+    "CRCLB": 2602077.1363857,
+    "EWYB": 66376.45889283,
+    "INTCB": 570621.23864631,
+    "MSTRB": 1026785.58685306,
+    "MUB": 52624.74158604,
+    "NVDAB": 1332629.47577317,
+    "SNDKB": 75854.18671817,
+    "SPCXB": 805904.22457128,
+    "TSLAB": 43159.89047265,
+    "GOOGLB": 272882.90642572,
+    "QCOMB": 14889.38374154,
+    "COINB": 114287.73631585,
+    "SPYB": 36249.24046034,
+    "WDCB": 5830.19031501,
+    "GLWB": 12584.39298366,
+    "NBISB": 377886.68801933,
+    "SOXLB": 1164564.8174211,
+    "DRAMB": 187909.57405425,
+    "CBRSB": 29920.13022136,
+    "DJTB": 230896.47744993
+   },
+   "crosscheck": {
+    "node": "bsc-rpc.publicnode.com",
+    "block": 140637307,
+    "matched": 21,
+    "of": 21,
+    "diffs": {}
+   }
   }
  ],
  "snapshots": [
@@ -9164,9 +9200,235 @@
     }
    },
    "note": "Certificates disclosed by the issuer vs tokens on BNB Chain at the same second. The shares held at the custodian are not checked: no periodic independent attestation of them is published."
+  },
+  {
+   "asOf": "2026-12-11T23:59:59Z",
+   "block": 138814494,
+   "disclosure": "https://www.adgm.com/globalassets/market-disclosure/content/disclosure/disclosure-on-outstanding-certificates-as-of-11-dec-2026_12_14_2026_13-11-49.pdf",
+   "rows": {
+    "AMDB": {
+     "disclosed": 9703,
+     "onchain": 9749.72173974,
+     "difference": 46.72173974
+    },
+    "CRCLB": {
+     "disclosed": 2534765,
+     "onchain": 2539202.79806316,
+     "difference": 4437.79806316
+    },
+    "EWYB": {
+     "disclosed": 81177,
+     "onchain": 81387.58615227,
+     "difference": 210.58615227
+    },
+    "INTCB": {
+     "disclosed": 529930,
+     "onchain": 581218.33587153,
+     "difference": 51288.33587153
+    },
+    "MSTRB": {
+     "disclosed": 892395,
+     "onchain": 899203.27521113,
+     "difference": 6808.27521113
+    },
+    "MUB": {
+     "disclosed": 58333,
+     "onchain": 58729.49905329,
+     "difference": 396.49905329
+    },
+    "NVDAB": {
+     "disclosed": 1508297,
+     "onchain": 1506292.61410235,
+     "difference": -2004.38589765
+    },
+    "SNDKB": {
+     "disclosed": 433906,
+     "onchain": 58459.27726032,
+     "difference": -375446.72273968
+    },
+    "SPCXB": {
+     "disclosed": 857005,
+     "onchain": 867394.38964566,
+     "difference": 10389.38964566
+    },
+    "TSLAB": {
+     "disclosed": 50669,
+     "onchain": 50753.77680543,
+     "difference": 84.77680543
+    },
+    "GOOGLB": {
+     "disclosed": 284647,
+     "onchain": 287465.19295414,
+     "difference": 2818.19295414
+    },
+    "QCOMB": {
+     "disclosed": 15274,
+     "onchain": 15142.14225817,
+     "difference": -131.85774183
+    },
+    "COINB": {
+     "disclosed": 108518,
+     "onchain": 108788.18148116,
+     "difference": 270.18148116
+    },
+    "SPYB": {
+     "disclosed": 35676,
+     "onchain": 35620.33483028,
+     "difference": -55.66516972
+    },
+    "WDCB": {
+     "disclosed": 6223,
+     "onchain": 6245.62073199,
+     "difference": 22.62073199
+    },
+    "GLWB": {
+     "disclosed": 13303,
+     "onchain": 13261.96917067,
+     "difference": -41.03082933
+    },
+    "NBISB": {
+     "disclosed": 435922,
+     "onchain": 436097.86730293,
+     "difference": 175.86730293
+    },
+    "SOXLB": {
+     "disclosed": 1417839,
+     "onchain": 2155477.11535161,
+     "difference": 737638.11535161
+    },
+    "DRAMB": {
+     "disclosed": 247839,
+     "onchain": 247949.44433774,
+     "difference": 110.44433774
+    },
+    "CBRSB": {
+     "disclosed": 35239,
+     "onchain": 35491.90336728,
+     "difference": 252.90336728
+    },
+    "DJTB": {
+     "disclosed": 194945,
+     "onchain": 194944.99822285,
+     "difference": -0.00177715
+    }
+   },
+   "note": "Certificates disclosed by the issuer vs tokens on BNB Chain at the same second. The shares held at the custodian are not checked: no periodic independent attestation of them is published."
+  },
+  {
+   "asOf": "2026-12-18T23:59:59Z",
+   "block": 140157329,
+   "disclosure": "https://www.adgm.com/globalassets/market-disclosure/content/disclosure/disclosure-on-outstanding-certificates-as-of-18-dec-2026_12_21_2026_08-40-28.pdf",
+   "rows": {
+    "AMDB": {
+     "disclosed": 9501,
+     "onchain": 9536.29254524,
+     "difference": 35.29254524
+    },
+    "CRCLB": {
+     "disclosed": 2597489,
+     "onchain": 2602084.19062593,
+     "difference": 4595.19062593
+    },
+    "EWYB": {
+     "disclosed": 73407,
+     "onchain": 66330.95329222,
+     "difference": -7076.04670778
+    },
+    "INTCB": {
+     "disclosed": 518154,
+     "onchain": 569358.6577124,
+     "difference": 51204.6577124
+    },
+    "MSTRB": {
+     "disclosed": 1014981,
+     "onchain": 1022321.20666318,
+     "difference": 7340.20666318
+    },
+    "MUB": {
+     "disclosed": 52867,
+     "onchain": 53222.27493969,
+     "difference": 355.27493969
+    },
+    "NVDAB": {
+     "disclosed": 1329139,
+     "onchain": 1328226.12610351,
+     "difference": -912.87389649
+    },
+    "SNDKB": {
+     "disclosed": 593918,
+     "onchain": 74734.46246032,
+     "difference": -519183.53753968
+    },
+    "SPCXB": {
+     "disclosed": 794871,
+     "onchain": 804356.55846993,
+     "difference": 9485.55846993
+    },
+    "TSLAB": {
+     "disclosed": 42736,
+     "onchain": 42829.24526421,
+     "difference": 93.24526421
+    },
+    "GOOGLB": {
+     "disclosed": 268024,
+     "onchain": 270865.24354155,
+     "difference": 2841.24354155
+    },
+    "QCOMB": {
+     "disclosed": 14955,
+     "onchain": 14858.61915955,
+     "difference": -96.38084045
+    },
+    "COINB": {
+     "disclosed": 114085,
+     "onchain": 114144.14782284,
+     "difference": 59.14782284
+    },
+    "SPYB": {
+     "disclosed": 36385,
+     "onchain": 36224.59269672,
+     "difference": -160.40730328
+    },
+    "WDCB": {
+     "disclosed": 5807,
+     "onchain": 5830.19031501,
+     "difference": 23.19031501
+    },
+    "GLWB": {
+     "disclosed": 12275,
+     "onchain": 12237.31299992,
+     "difference": -37.68700008
+    },
+    "NBISB": {
+     "disclosed": 377712,
+     "onchain": 378706.11711243,
+     "difference": 994.11711243
+    },
+    "SOXLB": {
+     "disclosed": 1130673,
+     "onchain": 1143741.47260724,
+     "difference": 13068.47260724
+    },
+    "DRAMB": {
+     "disclosed": 187724,
+     "onchain": 187834.28808678,
+     "difference": 110.28808678
+    },
+    "CBRSB": {
+     "disclosed": 29350,
+     "onchain": 29602.92672776,
+     "difference": 252.92672776
+    },
+    "DJTB": {
+     "disclosed": 230449,
+     "onchain": 230448.92390506,
+     "difference": -0.07609494
+    }
+   },
+   "note": "Certificates disclosed by the issuer vs tokens on BNB Chain at the same second. The shares held at the custodian are not checked: no periodic independent attestation of them is published."
   }
  ],
- "updated": "2026-12-20T05:21:13.372Z",
+ "updated": "2026-12-21T12:01:20.890Z",
  "flows": [
   {
    "date": "2026-10-20",
@@ -18394,6 +18656,147 @@
      "mints": 1,
      "burns": 0,
      "net": 1
+    }
+   },
+   "check": {
+    "method": "totalSupply at the last block minus totalSupply before the first block, against minted minus burned",
+    "matched": 21,
+    "of": 21,
+    "diffs": {}
+   }
+  },
+  {
+   "date": "2026-12-20",
+   "fromBlock": 140349256,
+   "toBlock": 140541173,
+   "node": "bsc-mainnet.nodereal.io",
+   "tokens": 21,
+   "rows": {
+    "AMDB": {
+     "minted": 0.11679062,
+     "burned": 1.62863307,
+     "mints": 1,
+     "burns": 1,
+     "net": -1.51184245
+    },
+    "CRCLB": {
+     "minted": 7850.74031901,
+     "burned": 11310.54092947,
+     "mints": 14,
+     "burns": 1,
+     "net": -3459.80061046
+    },
+    "EWYB": {
+     "minted": 0.07340636,
+     "burned": 0.08066523,
+     "mints": 2,
+     "burns": 1,
+     "net": -0.00725887
+    },
+    "INTCB": {
+     "minted": 9.8,
+     "burned": 4.355136,
+     "mints": 2,
+     "burns": 1,
+     "net": 5.444864
+    },
+    "MSTRB": {
+     "minted": 513.49412466,
+     "burned": 729.77297896,
+     "mints": 16,
+     "burns": 1,
+     "net": -216.2788543
+    },
+    "MUB": {
+     "minted": 20.32193655,
+     "burned": 779.86545559,
+     "mints": 10,
+     "burns": 1,
+     "net": -759.54351904
+    },
+    "NVDAB": {
+     "minted": 4572.42339611,
+     "burned": 5251.16774852,
+     "mints": 109,
+     "burns": 1,
+     "net": -678.74435241
+    },
+    "SNDKB": {
+     "minted": 5.08457169,
+     "burned": 10.73936458,
+     "mints": 7,
+     "burns": 1,
+     "net": -5.6547928899999995
+    },
+    "SPCXB": {
+     "minted": 56.99757084,
+     "burned": 36.47263309,
+     "mints": 39,
+     "burns": 1,
+     "net": 20.52493775
+    },
+    "TSLAB": {
+     "minted": 0.25596969,
+     "burned": 9.79119495,
+     "mints": 16,
+     "burns": 1,
+     "net": -9.53522526
+    },
+    "GOOGLB": {
+     "minted": 128.21838356,
+     "burned": 79.64142407,
+     "mints": 14,
+     "burns": 1,
+     "net": 48.57695949
+    },
+    "COINB": {
+     "minted": 1.04998492,
+     "burned": 1.0604479,
+     "mints": 1,
+     "burns": 1,
+     "net": -0.01046298
+    },
+    "SPYB": {
+     "minted": 6.63594615,
+     "burned": 1.39320876,
+     "mints": 2,
+     "burns": 1,
+     "net": 5.24273739
+    },
+    "GLWB": {
+     "minted": 0,
+     "burned": 0.02685432,
+     "mints": 0,
+     "burns": 1,
+     "net": -0.02685432
+    },
+    "SOXLB": {
+     "minted": 2.80031368,
+     "burned": 111.47529508,
+     "mints": 6,
+     "burns": 1,
+     "net": -108.6749814
+    },
+    "DRAMB": {
+     "minted": 28.35228956,
+     "burned": 0,
+     "mints": 1,
+     "burns": 0,
+     "net": 28.35228956
+    },
+    "CBRSB": {
+     "minted": 7.1176403,
+     "burned": 0.05851925,
+     "mints": 1,
+     "burns": 1,
+     "net": 7.05912105
+    },
+    "DJTB": {
+     "minted": 1.20026729,
+     "burned": 0,
+     "mints": 1,
+     "burns": 0,
+     "net": 1.20026729
     }
    },
    "check": {
