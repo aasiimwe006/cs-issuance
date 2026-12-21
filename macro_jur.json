@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-14T22:43:15Z",
+ "generated": "2026-12-21T13:00:38Z",
  "note": "Context, not cause. Never combined with the derived direction score.",
  "jurisdictions": {
   "us": {
@@ -26,7 +26,8 @@
      "source": "World Bank WDI FP.CPI.TOTL.ZG",
      "src": "https://data.worldbank.org/indicator/FP.CPI.TOTL.ZG?locations=USA",
      "label": "Inflation, consumer prices",
-     "read_at": "2026-12-14T22:43:15Z"
+     "read_at": "2026-12-14T22:43:15Z",
+     "stale": true
     },
     "reserves": {
      "value": 1385.45,
@@ -36,7 +37,7 @@
      "source": "World Bank WDI FI.RES.TOTL.CD",
      "src": "https://data.worldbank.org/indicator/FI.RES.TOTL.CD?locations=USA",
      "label": "Total reserves including gold",
-     "read_at": "2026-12-14T22:43:15Z"
+     "read_at": "2026-12-21T13:00:38Z"
     },
     "remittances": {
      "value": 0.03,
@@ -46,7 +47,7 @@
      "source": "World Bank WDI BX.TRF.PWKR.DT.GD.ZS",
      "src": "https://data.worldbank.org/indicator/BX.TRF.PWKR.DT.GD.ZS?locations=USA",
      "label": "Personal remittances received",
-     "read_at": "2026-12-14T22:43:15Z"
+     "read_at": "2026-12-21T13:00:38Z"
     },
     "debt": {
      "value": 124.4,
@@ -85,7 +86,8 @@
      "source": "World Bank WDI FP.CPI.TOTL.ZG",
      "src": "https://data.worldbank.org/indicator/FP.CPI.TOTL.ZG?locations=ARE",
      "label": "Inflation, consumer prices",
-     "read_at": "2026-12-14T22:43:15Z"
+     "read_at": "2026-12-14T22:43:15Z",
+     "stale": true
     },
     "reserves": {
      "value": 292.32,
@@ -95,7 +97,7 @@
      "source": "World Bank WDI FI.RES.TOTL.CD",
      "src": "https://data.worldbank.org/indicator/FI.RES.TOTL.CD?locations=ARE",
      "label": "Total reserves including gold",
-     "read_at": "2026-12-14T22:43:15Z"
+     "read_at": "2026-12-21T13:00:38Z"
     },
     "debt": {
      "value": 33.9,
@@ -122,17 +124,18 @@
      "source": "World Bank WDI FP.CPI.TOTL.ZG",
      "src": "https://data.worldbank.org/indicator/FP.CPI.TOTL.ZG?locations=EUU",
      "label": "Inflation, consumer prices",
-     "read_at": "2026-12-14T22:43:15Z"
+     "read_at": "2026-12-14T22:43:15Z",
+     "stale": true
     },
     "remittances": {
-     "value": 0.84,
+     "value": 0.85,
      "unit": "% of GDP",
      "period": "2025",
      "frequency": "annual",
      "source": "World Bank WDI BX.TRF.PWKR.DT.GD.ZS",
      "src": "https://data.worldbank.org/indicator/BX.TRF.PWKR.DT.GD.ZS?locations=EUU",
      "label": "Personal remittances received",
-     "read_at": "2026-12-14T22:43:15Z"
+     "read_at": "2026-12-21T13:00:38Z"
     }
    }
   },
@@ -147,7 +150,8 @@
      "source": "World Bank WDI FP.CPI.TOTL.ZG",
      "src": "https://data.worldbank.org/indicator/FP.CPI.TOTL.ZG?locations=GBR",
      "label": "Inflation, consumer prices",
-     "read_at": "2026-12-14T22:43:15Z"
+     "read_at": "2026-12-14T22:43:15Z",
+     "stale": true
     },
     "reserves": {
      "value": 214.36,
@@ -157,7 +161,7 @@
      "source": "World Bank WDI FI.RES.TOTL.CD",
      "src": "https://data.worldbank.org/indicator/FI.RES.TOTL.CD?locations=GBR",
      "label": "Total reserves including gold",
-     "read_at": "2026-12-14T22:43:15Z"
+     "read_at": "2026-12-21T13:00:38Z"
     },
     "remittances": {
      "value": 0.13,
@@ -167,7 +171,7 @@
      "source": "World Bank WDI BX.TRF.PWKR.DT.GD.ZS",
      "src": "https://data.worldbank.org/indicator/BX.TRF.PWKR.DT.GD.ZS?locations=GBR",
      "label": "Personal remittances received",
-     "read_at": "2026-12-14T22:43:15Z"
+     "read_at": "2026-12-21T13:00:38Z"
     },
     "debt": {
      "value": 102.1,
@@ -194,7 +198,8 @@
      "source": "World Bank WDI FP.CPI.TOTL.ZG",
      "src": "https://data.worldbank.org/indicator/FP.CPI.TOTL.ZG?locations=HKG",
      "label": "Inflation, consumer prices",
-     "read_at": "2026-12-14T22:43:15Z"
+     "read_at": "2026-12-14T22:43:15Z",
+     "stale": true
     },
     "reserves": {
      "value": 425.55,
@@ -204,7 +209,7 @@
      "source": "World Bank WDI FI.RES.TOTL.CD",
      "src": "https://data.worldbank.org/indicator/FI.RES.TOTL.CD?locations=HKG",
      "label": "Total reserves including gold",
-     "read_at": "2026-12-14T22:43:15Z"
+     "read_at": "2026-12-21T13:00:38Z"
     },
     "remittances": {
      "value": 0.11,
@@ -214,7 +219,7 @@
      "source": "World Bank WDI BX.TRF.PWKR.DT.GD.ZS",
      "src": "https://data.worldbank.org/indicator/BX.TRF.PWKR.DT.GD.ZS?locations=HKG",
      "label": "Personal remittances received",
-     "read_at": "2026-12-14T22:43:15Z"
+     "read_at": "2026-12-21T13:00:38Z"
     },
     "debt": {
      "value": 12.1,
@@ -241,7 +246,8 @@
      "source": "World Bank WDI FP.CPI.TOTL.ZG",
      "src": "https://data.worldbank.org/indicator/FP.CPI.TOTL.ZG?locations=JPN",
      "label": "Inflation, consumer prices",
-     "read_at": "2026-12-14T22:43:15Z"
+     "read_at": "2026-12-14T22:43:15Z",
+     "stale": true
     },
     "reserves": {
      "value": 1371.4,
@@ -251,7 +257,7 @@
      "source": "World Bank WDI FI.RES.TOTL.CD",
      "src": "https://data.worldbank.org/indicator/FI.RES.TOTL.CD?locations=JPN",
      "label": "Total reserves including gold",
-     "read_at": "2026-12-14T22:43:15Z"
+     "read_at": "2026-12-21T13:00:38Z"
     },
     "remittances": {
      "value": 0.11,
@@ -261,7 +267,7 @@
      "source": "World Bank WDI BX.TRF.PWKR.DT.GD.ZS",
      "src": "https://data.worldbank.org/indicator/BX.TRF.PWKR.DT.GD.ZS?locations=JPN",
      "label": "Personal remittances received",
-     "read_at": "2026-12-14T22:43:15Z"
+     "read_at": "2026-12-21T13:00:38Z"
     },
     "debt": {
      "value": 204.8,
@@ -288,7 +294,8 @@
      "source": "World Bank WDI FP.CPI.TOTL.ZG",
      "src": "https://data.worldbank.org/indicator/FP.CPI.TOTL.ZG?locations=RUS",
      "label": "Inflation, consumer prices",
-     "read_at": "2026-12-14T22:43:15Z"
+     "read_at": "2026-12-14T22:43:15Z",
+     "stale": true
     },
     "reserves": {
      "value": 608.36,
@@ -298,7 +305,7 @@
      "source": "World Bank WDI FI.RES.TOTL.CD",
      "src": "https://data.worldbank.org/indicator/FI.RES.TOTL.CD?locations=RUS",
      "label": "Total reserves including gold",
-     "read_at": "2026-12-14T22:43:15Z"
+     "read_at": "2026-12-21T13:00:38Z"
     },
     "remittances": {
      "value": 0.06,
@@ -308,7 +315,7 @@
      "source": "World Bank WDI BX.TRF.PWKR.DT.GD.ZS",
      "src": "https://data.worldbank.org/indicator/BX.TRF.PWKR.DT.GD.ZS?locations=RUS",
      "label": "Personal remittances received",
-     "read_at": "2026-12-14T22:43:15Z"
+     "read_at": "2026-12-21T13:00:38Z"
     },
     "debt": {
      "value": 16.6,
@@ -335,7 +342,8 @@
      "source": "World Bank WDI FP.CPI.TOTL.ZG",
      "src": "https://data.worldbank.org/indicator/FP.CPI.TOTL.ZG?locations=CHN",
      "label": "Inflation, consumer prices",
-     "read_at": "2026-12-14T22:43:15Z"
+     "read_at": "2026-12-14T22:43:15Z",
+     "stale": true
     },
     "reserves": {
      "value": 3748.74,
@@ -345,7 +353,7 @@
      "source": "World Bank WDI FI.RES.TOTL.CD",
      "src": "https://data.worldbank.org/indicator/FI.RES.TOTL.CD?locations=CHN",
      "label": "Total reserves including gold",
-     "read_at": "2026-12-14T22:43:15Z"
+     "read_at": "2026-12-21T13:00:38Z"
     },
     "remittances": {
      "value": 0.15,
@@ -355,7 +363,7 @@
      "source": "World Bank WDI BX.TRF.PWKR.DT.GD.ZS",
      "src": "https://data.worldbank.org/indicator/BX.TRF.PWKR.DT.GD.ZS?locations=CHN",
      "label": "Personal remittances received",
-     "read_at": "2026-12-14T22:43:15Z"
+     "read_at": "2026-12-21T13:00:38Z"
     },
     "debt": {
      "value": 98.6,
@@ -382,7 +390,8 @@
      "source": "World Bank WDI FP.CPI.TOTL.ZG",
      "src": "https://data.worldbank.org/indicator/FP.CPI.TOTL.ZG?locations=SGP",
      "label": "Inflation, consumer prices",
-     "read_at": "2026-12-14T22:43:15Z"
+     "read_at": "2026-12-14T22:43:15Z",
+     "stale": true
     },
     "reserves": {
      "value": 432.11,
@@ -392,7 +401,7 @@
      "source": "World Bank WDI FI.RES.TOTL.CD",
      "src": "https://data.worldbank.org/indicator/FI.RES.TOTL.CD?locations=SGP",
      "label": "Total reserves including gold",
-     "read_at": "2026-12-14T22:43:15Z"
+     "read_at": "2026-12-21T13:00:38Z"
     },
     "debt": {
      "value": 165.7,
@@ -419,7 +428,8 @@
      "source": "World Bank WDI FP.CPI.TOTL.ZG",
      "src": "https://data.worldbank.org/indicator/FP.CPI.TOTL.ZG?locations=BRA",
      "label": "Inflation, consumer prices",
-     "read_at": "2026-12-14T22:43:15Z"
+     "read_at": "2026-12-14T22:43:15Z",
+     "stale": true
     },
     "reserves": {
      "value": 358.51,
@@ -429,7 +439,7 @@
      "source": "World Bank WDI FI.RES.TOTL.CD",
      "src": "https://data.worldbank.org/indicator/FI.RES.TOTL.CD?locations=BRA",
      "label": "Total reserves including gold",
-     "read_at": "2026-12-14T22:43:15Z"
+     "read_at": "2026-12-21T13:00:38Z"
     },
     "remittances": {
      "value": 0.21,
@@ -439,7 +449,7 @@
      "source": "World Bank WDI BX.TRF.PWKR.DT.GD.ZS",
      "src": "https://data.worldbank.org/indicator/BX.TRF.PWKR.DT.GD.ZS?locations=BRA",
      "label": "Personal remittances received",
-     "read_at": "2026-12-14T22:43:15Z"
+     "read_at": "2026-12-21T13:00:38Z"
     },
     "debt": {
      "value": 93.3,
@@ -466,7 +476,8 @@
      "source": "World Bank WDI FP.CPI.TOTL.ZG",
      "src": "https://data.worldbank.org/indicator/FP.CPI.TOTL.ZG?locations=IND",
      "label": "Inflation, consumer prices",
-     "read_at": "2026-12-14T22:43:15Z"
+     "read_at": "2026-12-14T22:43:15Z",
+     "stale": true
     },
     "reserves": {
      "value": 700.07,
@@ -476,17 +487,17 @@
      "source": "World Bank WDI FI.RES.TOTL.CD",
      "src": "https://data.worldbank.org/indicator/FI.RES.TOTL.CD?locations=IND",
      "label": "Total reserves including gold",
-     "read_at": "2026-12-14T22:43:15Z"
+     "read_at": "2026-12-21T13:00:38Z"
     },
     "remittances": {
-     "value": 3.81,
+     "value": 3.86,
      "unit": "% of GDP",
      "period": "2025",
      "frequency": "annual",
      "source": "World Bank WDI BX.TRF.PWKR.DT.GD.ZS",
      "src": "https://data.worldbank.org/indicator/BX.TRF.PWKR.DT.GD.ZS?locations=IND",
      "label": "Personal remittances received",
-     "read_at": "2026-12-14T22:43:15Z"
+     "read_at": "2026-12-21T13:00:38Z"
     },
     "debt": {
      "value": 84.3,
@@ -525,7 +536,8 @@
      "source": "World Bank WDI FP.CPI.TOTL.ZG",
      "src": "https://data.worldbank.org/indicator/FP.CPI.TOTL.ZG?locations=UGA",
      "label": "Inflation, consumer prices",
-     "read_at": "2026-12-14T22:43:15Z"
+     "read_at": "2026-12-14T22:43:15Z",
+     "stale": true
     },
     "reserves": {
      "value": 3.48,
@@ -535,7 +547,7 @@
      "source": "World Bank WDI FI.RES.TOTL.CD",
      "src": "https://data.worldbank.org/indicator/FI.RES.TOTL.CD?locations=UGA",
      "label": "Total reserves including gold",
-     "read_at": "2026-12-14T22:43:15Z"
+     "read_at": "2026-12-21T13:00:38Z"
     },
     "remittances": {
      "value": 4.51,
@@ -545,7 +557,7 @@
      "source": "World Bank WDI BX.TRF.PWKR.DT.GD.ZS",
      "src": "https://data.worldbank.org/indicator/BX.TRF.PWKR.DT.GD.ZS?locations=UGA",
      "label": "Personal remittances received",
-     "read_at": "2026-12-14T22:43:15Z"
+     "read_at": "2026-12-21T13:00:38Z"
     },
     "debt": {
      "value": 53.2,
@@ -563,10 +575,10 @@
   }
  },
  "log": [
-  "inflation: 12 of 12 read",
+  "inflation: not read (api.worldbank.org HTTP 502); last values kept",
   "reserves: 11 of 12 read",
   "remittances: 10 of 12 read",
   "debt: not read (www.imf.org HTTP 403); last values kept",
-  "policy_rate us: not read (fetch failed); last value kept"
+  "policy_rate us: not read (fred.stlouisfed.org HTTP 403); last value kept"
  ]
 }
