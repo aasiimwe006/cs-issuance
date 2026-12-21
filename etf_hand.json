@@ -43,6 +43,12 @@
      "qty": 177597.5898,
      "read": "2026-12-14",
      "by": "weekly hand-read check in the founder’s browser, Fidelity page (Total bitcoin in fund, as of Dec-11-2026); approved by the founder 14 Dec 2026"
+    },
+    {
+     "date": "2026-12-18",
+     "qty": 168861.1254,
+     "read": "2026-12-21",
+     "by": "weekly hand-read check in the founder’s browser, Fidelity page (Total bitcoin in fund, as of Dec-18-2026); approved by the founder 21 Dec 2026"
     }
    ]
   },
@@ -81,6 +87,12 @@
      "qty": 471983.483,
      "read": "2026-12-14",
      "by": "weekly hand-read check in the founder’s browser, Fidelity page (Total ether in fund, as of Dec-11-2026); approved by the founder 14 Dec 2026"
+    },
+    {
+     "date": "2026-12-18",
+     "qty": 459370.6678,
+     "read": "2026-12-21",
+     "by": "weekly hand-read check in the founder’s browser, Fidelity page (Total ether in fund, as of Dec-18-2026); approved by the founder 21 Dec 2026"
     }
    ]
   },
@@ -113,6 +125,12 @@
      "qty": 5399.34,
      "read": "2026-12-14",
      "by": "weekly hand-read check in the founder’s browser, Franklin Templeton page (Bitcoin in Fund, as of 12/11/2026); approved by the founder 14 Dec 2026"
+    },
+    {
+     "date": "2026-12-18",
+     "qty": 5399.34,
+     "read": "2026-12-21",
+     "by": "weekly hand-read check in the founder’s browser, Franklin Templeton page (Bitcoin in Fund, as of 12/18/2026); approved by the founder 21 Dec 2026"
     }
    ]
   },
@@ -145,6 +163,12 @@
      "qty": 19689.61,
      "read": "2026-12-14",
      "by": "weekly hand-read check in the founder’s browser, Franklin Templeton page (Ether in Fund, as of 12/11/2026); approved by the founder 14 Dec 2026"
+    },
+    {
+     "date": "2026-12-18",
+     "qty": 19689.61,
+     "read": "2026-12-21",
+     "by": "weekly hand-read check in the founder’s browser, Franklin Templeton page (Ether in Fund, as of 12/18/2026); approved by the founder 21 Dec 2026"
     }
    ]
   },
@@ -177,6 +201,12 @@
      "qty": 5760.77,
      "read": "2026-12-14",
      "by": "weekly hand-read check in the founder’s browser, CoinShares page (BRRR Holdings, BITCOIN Shares, as of 12/11/2026); approved by the founder 14 Dec 2026"
+    },
+    {
+     "date": "2026-12-18",
+     "qty": 5760.49,
+     "read": "2026-12-21",
+     "by": "weekly hand-read check in the founder’s browser, CoinShares page (BRRR Holdings, BITCOIN Shares, as of 12/18/2026); approved by the founder 21 Dec 2026"
     }
    ]
   },
@@ -209,6 +239,12 @@
      "qty": 7946.87,
      "read": "2026-12-14",
      "by": "weekly hand-read check in the founder’s browser, 21Shares page (Underlying Assets, ETHEREUM Coin Entitlement, as of Dec 11, 2026); approved by the founder 14 Dec 2026"
+    },
+    {
+     "date": "2026-12-18",
+     "qty": 7698.89,
+     "read": "2026-12-21",
+     "by": "weekly hand-read check in the founder’s browser, 21Shares page (Underlying Assets, ETHEREUM Coin Entitlement, as of Dec 18, 2026); approved by the founder 21 Dec 2026"
     }
    ]
   },
@@ -241,6 +277,12 @@
      "qty": 14075,
      "read": "2026-12-14",
      "by": "weekly hand-read check in the founder’s browser, VanEck page (Holdings, Bitcoin Quantity, as of 12/10/2026); approved by the founder 14 Dec 2026"
+    },
+    {
+     "date": "2026-12-17",
+     "qty": 14026,
+     "read": "2026-12-21",
+     "by": "weekly hand-read check in the founder’s browser, VanEck page (Holdings, Bitcoin Quantity, as of 12/17/2026); approved by the founder 21 Dec 2026"
     }
    ]
   },
@@ -273,6 +315,12 @@
      "qty": 43446,
      "read": "2026-12-14",
      "by": "weekly hand-read check in the founder’s browser, VanEck page (Holdings, Ether Quantity, as of 12/10/2026); approved by the founder 14 Dec 2026"
+    },
+    {
+     "date": "2026-12-17",
+     "qty": 42716,
+     "read": "2026-12-21",
+     "by": "weekly hand-read check in the founder’s browser, VanEck page (Holdings, Ether Quantity, as of 12/17/2026); approved by the founder 21 Dec 2026"
     }
    ]
   },
@@ -305,6 +353,26 @@
      "qty": 2027,
      "read": "2026-12-14",
      "by": "weekly hand-read check in the founder’s browser, WisdomTree page (Current portfolio, BITCOIN Shares, as of 12/11/2026); approved by the founder 14 Dec 2026"
+    },
+    {
+     "date": "2026-12-18",
+     "qty": 2027,
+     "read": "2026-12-21",
+     "by": "weekly hand-read check in the founder’s browser, WisdomTree page (Current portfolio, BITCOIN Shares, as of 12/18/2026); approved by the founder 21 Dec 2026"
+    }
+   ]
+  },
+  "MSBT": {
+   "name": "Morgan Stanley Bitcoin Trust",
+   "issuer": "Morgan Stanley Investment Management",
+   "asset": "BTC",
+   "src": "https://www.morganstanley.com/im/en-us/individual-investor/product-and-performance/etfs/digital-assets/morgan-stanley-bitcoin-trust.html",
+   "rows": [
+    {
+     "date": "2026-12-18",
+     "qty": 11709.43716455,
+     "read": "2026-12-21",
+     "by": "weekly hand-read check in the founder’s browser, Morgan Stanley page (bitcoin held, as of 12/18/2026); approved by the founder 21 Dec 2026"
     }
    ]
   }
