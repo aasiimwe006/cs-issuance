@@ -23,6 +23,9 @@
   "dfsa": {
    "url": "https://www.dfsa.ae/public-register"
   },
+  "fma": {
+   "url": "https://www.fma.gv.at/en/search-company-database/"
+  },
   "cftc": {
    "url": "https://www.cftc.gov/IndustryOversight/IndustryFilings/ClearingOrganizations"
   },
@@ -748,6 +751,13 @@
      "register": "vara",
      "reference": "VL/26/12/003 · CMA-VASP-1000000-0083",
      "source": "https://www.vara.ae/en/licenses-and-register/public-register/",
+     "assets_handled": null
+    },
+    {
+     "entity": "Bitget EU GmbH",
+     "register": "fma",
+     "reference": "Commercial Register no. 656646g",
+     "source": "https://www.fma.gv.at/en/granting-of-authorisation-bitget-eu-gmbh/",
      "assets_handled": null
     }
    ]
