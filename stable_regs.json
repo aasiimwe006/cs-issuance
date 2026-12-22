@@ -2,9 +2,10 @@
  "lists": {
   "hkma": {
    "url": "https://www.hkma.gov.hk/eng/regulatory-resources/registers/register-of-licensed-stablecoin-issuers/",
-   "read": "2026-12-21",
-   "sha256": "c5554c2168b140cc6cd0d76cab0ce60ee0fc4c60f1147c6688e406a1387b8eac",
+   "read": "2026-12-22",
+   "sha256": "53b908f7ee0202e746a6258979c291465527875364bc2abf3897bad98f6dc8b0",
    "bytes": 82927,
+   "parser": "2026-12-21",
    "entries": [
     {
      "name": "Anchorpoint Financial Limited",
@@ -23,9 +24,10 @@
   },
   "cbuae": {
    "url": "https://centralbank.ae/media/ffco0wgo/cb-register-oct-2026.pdf",
-   "read": "2026-12-21",
+   "read": "2026-12-22",
    "sha256": "877cd8f4ffa449b882b2aeb60ee02c888a9de23967d6b15a7b2416713deb856a",
    "bytes": 623765,
+   "parser": "2026-12-21",
    "entries": [
     {
      "section": "Dirham Payment Token Issuance",
@@ -45,21 +47,22 @@
     {
      "section": "Payment Token Conversion",
      "licence": "09.01.01.004.2026.01",
-     "name": "AEDC Stable Coin N Network And C Distribution L.L.C"
+     "name": "AEDC Stable Coin Network And Distribution L.L.C"
     },
     {
      "section": "Payment Token Custody and Transfer",
      "licence": "09.01.01.004.2026.01",
-     "name": "T AEDC Stable Coin Na Network And Co Distribution L.L.C"
+     "name": "AEDC Stable Coin Network And Distribution L.L.C"
     }
    ],
    "as_of": "October 2026"
   },
   "nydfs": {
    "url": "https://www.dfs.ny.gov/virtual_currency_businesses",
-   "read": "2026-12-21",
-   "sha256": "2d12c4d2ace544c7c62acf90a86858435ab2aaf91c823e1372a472c7bb447af0",
+   "read": "2026-12-22",
+   "sha256": "92ad22a1d80a1e449b9d1b152eb2ed02cf7367c36ab8401649127a2886158cf1",
    "bytes": 89231,
+   "parser": "2026-12-21",
    "entries": [
     {
      "name": "Bitcoin",
@@ -97,5 +100,5 @@
  },
  "changes": [],
  "about": "Stablecoin issuer lists copied from the regulators’ own pages (HKMA, CBUAE, NYDFS). See tools/stable_regs.mjs.",
- "checked": "2026-12-21"
+ "checked": "2026-12-22"
 }
