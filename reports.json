@@ -7,7 +7,7 @@
     "pyusd-reserves"
    ],
    "url": "https://paxos.com/pyusd-transparency",
-   "read": "2026-12-22",
+   "read": "2026-12-23",
    "baseline": "2026-12-20",
    "links": [
     {
@@ -169,6 +169,10 @@
     {
      "u": "https://framerusercontent.com/assets/ckmdoP53rVMH50Ktrp4jPQevzzc.pdf",
      "first_seen": null
+    },
+    {
+     "u": "https://framerusercontent.com/assets/a6gPmqlTHzJPJwIGBUfLe5Nl9x0.pdf",
+     "first_seen": "2026-12-23"
     }
    ]
   },
@@ -178,7 +182,7 @@
     "paxg-supply"
    ],
    "url": "https://paxos.com/paxg-transparency",
-   "read": "2026-12-22",
+   "read": "2026-12-23",
    "baseline": "2026-12-20",
    "links": [
     {
@@ -524,6 +528,10 @@
     {
      "u": "https://framerusercontent.com/assets/Y6PDe42SZac9kxjd5THzXfUfI.pdf",
      "first_seen": null
+    },
+    {
+     "u": "https://framerusercontent.com/assets/l9DYLigrfO3kNBvpX7ECGtlYBXE.pdf",
+     "first_seen": "2026-12-23"
     }
    ]
   },
@@ -534,7 +542,7 @@
     "rlusd-reserves"
    ],
    "url": "https://ripple.com/products/stablecoin/transparency/",
-   "read": "2026-12-22",
+   "read": "2026-12-23",
    "baseline": "2026-12-20",
    "links": [
     {
@@ -638,7 +646,7 @@
     "usdc-reserves"
    ],
    "url": "https://www.circle.com/transparency",
-   "read": "2026-12-22",
+   "read": "2026-12-23",
    "baseline": "2026-12-20",
    "links": [
     {
@@ -1220,6 +1228,14 @@
     {
      "u": "https://6778953.fs1.hubspotusercontent-na1.net/hubfs/6778953/USDCAttestationReports/2022%20EUROC_Circle%20Examination%20Report%20December%202022.pdf",
      "first_seen": null
+    },
+    {
+     "u": "https://6778953.fs1.hubspotusercontent-na1.net/hubfs/6778953/USDCAttestationReports/2026/2026%20USDC_Examination%20Report%20November%2026.pdf",
+     "first_seen": "2026-12-23"
+    },
+    {
+     "u": "https://6778953.fs1.hubspotusercontent-na1.net/hubfs/6778953/EURC%20Attestations/2026%20EURC_Examination%20Report%20November%2026.pdf",
+     "first_seen": "2026-12-23"
     }
    ]
   },
@@ -1230,7 +1246,7 @@
     "xaut-supply"
    ],
    "url": "https://tether.io/feed/",
-   "read": "2026-12-22",
+   "read": "2026-12-23",
    "baseline": "2026-12-20",
    "links": []
   },
@@ -1240,7 +1256,7 @@
     "jltxx-aum"
    ],
    "url": "https://am.jpmorgan.com/us/en/asset-management/adv/products/jpmorgan-onchain-liquidity-token-money-market-fund-token-class-46655r119.md",
-   "read": "2026-12-22",
+   "read": "2026-12-23",
    "baseline": "2026-12-20",
    "links": [
     {
@@ -1251,7 +1267,51 @@
    ]
   }
  },
- "alerts": [],
+ "alerts": [
+  {
+   "page": "usdc",
+   "series": [
+    "usdc-circulation",
+    "usdc-reserves"
+   ],
+   "u": "https://6778953.fs1.hubspotusercontent-na1.net/hubfs/6778953/EURC%20Attestations/2026%20EURC_Examination%20Report%20November%2026.pdf",
+   "title": null,
+   "seen": "2026-12-23",
+   "issue": "https://github.com/aasiimwe006/cs-issuance/issues/23"
+  },
+  {
+   "page": "usdc",
+   "series": [
+    "usdc-circulation",
+    "usdc-reserves"
+   ],
+   "u": "https://6778953.fs1.hubspotusercontent-na1.net/hubfs/6778953/USDCAttestationReports/2026/2026%20USDC_Examination%20Report%20November%2026.pdf",
+   "title": null,
+   "seen": "2026-12-23",
+   "issue": "https://github.com/aasiimwe006/cs-issuance/issues/22"
+  },
+  {
+   "page": "paxg",
+   "series": [
+    "paxg-supply"
+   ],
+   "u": "https://framerusercontent.com/assets/l9DYLigrfO3kNBvpX7ECGtlYBXE.pdf",
+   "title": null,
+   "seen": "2026-12-23",
+   "issue": "https://github.com/aasiimwe006/cs-issuance/issues/21"
+  },
+  {
+   "page": "pyusd",
+   "series": [
+    "pyusd-circulation",
+    "pyusd-reserves"
+   ],
+   "u": "https://framerusercontent.com/assets/a6gPmqlTHzJPJwIGBUfLe5Nl9x0.pdf",
+   "title": null,
+   "seen": "2026-12-23",
+   "issue": "https://github.com/aasiimwe006/cs-issuance/issues/20"
+  }
+ ],
  "about": "Issuer report links seen on the issuers’ own pages; a new link is an alert, never a figure. See tools/reports.mjs.",
- "checked": "2026-12-22"
+ "checked": "2026-12-23"
 }
