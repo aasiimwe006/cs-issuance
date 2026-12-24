@@ -2,8 +2,8 @@
  "lists": {
   "hkma": {
    "url": "https://www.hkma.gov.hk/eng/regulatory-resources/registers/register-of-licensed-stablecoin-issuers/",
-   "read": "2026-12-23",
-   "sha256": "97293d8534888cbc01cad0fdf4d7b925dfa999becf8e569e95bd232adff11446",
+   "read": "2026-12-24",
+   "sha256": "fc0d2d6f54ccb852bd4f19cc56fae9e9ab39ba0811fe1593d2800dd91cfeb6e2",
    "bytes": 82927,
    "parser": "2026-12-21",
    "entries": [
@@ -23,10 +23,10 @@
    "revised": "23 April 2026"
   },
   "cbuae": {
-   "url": "https://centralbank.ae/media/ffco0wgo/cb-register-oct-2026.pdf",
-   "read": "2026-12-23",
-   "sha256": "877cd8f4ffa449b882b2aeb60ee02c888a9de23967d6b15a7b2416713deb856a",
-   "bytes": 623765,
+   "url": "https://centralbank.ae/media/jzwdqulb/cb-register-nov-2026.pdf",
+   "read": "2026-12-24",
+   "sha256": "88d62131b9aba34ba0ee3a776a92c5b7b439c655427a7b5f72415e5c8513c0c1",
+   "bytes": 625200,
    "parser": "2026-12-21",
    "entries": [
     {
@@ -55,12 +55,12 @@
      "name": "AEDC Stable Coin Network And Distribution L.L.C"
     }
    ],
-   "as_of": "October 2026"
+   "as_of": "November 2026"
   },
   "nydfs": {
    "url": "https://www.dfs.ny.gov/virtual_currency_businesses",
-   "read": "2026-12-23",
-   "sha256": "8ef1d8b127d8f1f0d3bec1ecc9edff6343ab662919cbc82762efd6b9ebeaac74",
+   "read": "2026-12-24",
+   "sha256": "76b27c6a376658796e000061dc7c5e3d2e9293d79fcb6d60c1acb76637c7f7d0",
    "bytes": 89231,
    "parser": "2026-12-21",
    "entries": [
@@ -100,5 +100,5 @@
  },
  "changes": [],
  "about": "Stablecoin issuer lists copied from the regulators’ own pages (HKMA, CBUAE, NYDFS). See tools/stable_regs.mjs.",
- "checked": "2026-12-23"
+ "checked": "2026-12-24"
 }
