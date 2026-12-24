@@ -11,7 +11,8 @@ import { readFileSync, writeFileSync, existsSync } from 'node:fs';
 const FILE = 'official_wire.json', URL_NEWS = 'https://cryptostatements.ai/api/news';
 const UA = 'CRYPTO-STATEMENTS-wire-archive/1.0 (+https://cryptostatements.ai)';
 const now = new Date().toISOString();
-const keyOf = l => String(l).replace(/[?#].*$/, '').replace(/\/$/, '').toLowerCase();
+// r517 · the part after "?" can name the document (the SFC's circulars), so it stays in the key; only tracking parameters are ignored
+const keyOf = l => { try { const u = new URL(l); [...u.searchParams.keys()].forEach(k => { if (/^(utm_|fbclid$|gclid$|mc_|ref$|source$|rss$)/i.test(k)) u.searchParams.delete(k); }); u.hash = ''; u.searchParams.sort(); return (u.origin + u.pathname.replace(/\/$/, '') + u.search).toLowerCase(); } catch (e) { return String(l).toLowerCase(); } };
 
 async function get() {
   for (let i = 0; i < 2; i++) {
