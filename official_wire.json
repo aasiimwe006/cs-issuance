@@ -1,8 +1,17 @@
 {
  "about": "Official wire archive: every official and issuer release the site’s /api/news showed, appended every three hours by tools/official_wire.mjs from https://cryptostatements.ai/api/news, never edited or removed. t is the publisher’s feed time (a feed time is never a clock); first_seen is when this archive first saw it. Official releases are kept only when the title names a digital-asset subject; issuer items are the companies’ own feeds and SEC filing feeds. A release is a primary source, not a record. runs lists the last 60 reads, with any feed that failed.",
- "updated": "2026-12-24T10:41:50.582Z",
- "count": 23,
+ "updated": "2026-12-24T18:57:46.513Z",
+ "count": 37,
  "runs": [
+  {
+   "at": "2026-12-24T18:57:46.513Z",
+   "ok": true,
+   "added": 14,
+   "asof": "2026-12-24T18:57:50.062Z",
+   "failed": [
+    "cbuae: HTTP 403"
+   ]
+  },
   {
    "at": "2026-12-24T10:41:50.582Z",
    "ok": true,
@@ -326,6 +335,25 @@
  ],
  "items": [
   {
+   "t": "2026-12-24T16:51:49.000Z",
+   "src": "tether",
+   "name": "Tether",
+   "kind": "issuer",
+   "title": "Tether Assists Singapore Police Force in Recovering $3.84 Million in Stolen Cryptocurrency Within Six Hours",
+   "link": "https://tether.io/news/tether-assists-singapore-police-force-in-recovering-3-84-million-in-stolen-cryptocurrency-within-six-hours/",
+   "first_seen": "2026-12-24T18:57:46.513Z"
+  },
+  {
+   "t": "2026-12-23T08:36:14.000Z",
+   "src": "sfc-cir",
+   "name": "SFC Hong Kong",
+   "kind": "official",
+   "title": "Circular on examination requirements for licensed individuals engaging in virtual asset-related activities",
+   "link": "https://apps.sfc.hk/edistributionWeb/gateway/EN/circular/doc?refNo=26EC76",
+   "kw": "virtual asset",
+   "first_seen": "2026-12-24T18:57:46.513Z"
+  },
+  {
    "t": "2026-12-22T13:02:34.000Z",
    "src": "crcl-8k",
    "name": "Circle",
@@ -346,6 +374,26 @@
    "first_seen": "2026-12-21T21:10:24.054Z"
   },
   {
+   "t": "2026-12-21T09:14:42.000Z",
+   "src": "sfc-cir",
+   "name": "SFC Hong Kong",
+   "kind": "official",
+   "title": "Circular to licensed virtual asset service providers, associated entities and licensed corporations providing virtual asset dealing services Safeguarding client assets from unauthorised virtual asset withdrawals",
+   "link": "https://apps.sfc.hk/edistributionWeb/gateway/EN/circular/intermediaries/supervision/doc?refNo=26EC88",
+   "kw": "virtual asset",
+   "first_seen": "2026-12-24T18:57:46.513Z"
+  },
+  {
+   "t": "2026-12-21T09:05:17.000Z",
+   "src": "sfc-cir",
+   "name": "SFC Hong Kong",
+   "kind": "official",
+   "title": "Circular to intermediaries, SFC-licensed virtual asset service providers and associated entities – Reporting and notification of cybersecurity incidents",
+   "link": "https://apps.sfc.hk/edistributionWeb/gateway/EN/circular/intermediaries/supervision/doc?refNo=26EC87",
+   "kw": "virtual asset",
+   "first_seen": "2026-12-24T18:57:46.513Z"
+  },
+  {
    "t": "2026-12-18T22:21:58.000Z",
    "src": "tether",
    "name": "Tether",
@@ -353,6 +401,16 @@
    "title": "Tether Announces Strategic Transition to Discontinue USD₮ Support on Tezos and Kava",
    "link": "https://tether.io/news/tether-announces-strategic-transition-to-discontinue-usdt-support-on-tezos-and-kava/",
    "first_seen": "2026-12-19T12:33:00.473Z"
+  },
+  {
+   "t": "2026-12-17T05:00:00.000Z",
+   "src": "fr-da",
+   "name": "Federal Register",
+   "kind": "official",
+   "title": "Broker-Dealer Financial Responsibility Rules as Applied to Tokenized Securities and Non-Security Crypto Assets",
+   "link": "https://www.federalregister.gov/documents/2026/12/17/2026-25711/broker-dealer-financial-responsibility-rules-as-applied-to-tokenized-securities-and-non-security",
+   "kw": "tokenized",
+   "first_seen": "2026-12-24T18:57:46.513Z"
   },
   {
    "t": "2026-12-17T00:00:00.000Z",
@@ -374,6 +432,16 @@
    "first_seen": "2026-12-16T17:25:22.193Z"
   },
   {
+   "t": "2026-12-15T09:30:00.000Z",
+   "src": "boe-pub",
+   "name": "Bank of England",
+   "kind": "official",
+   "title": "Final sterling-denominated systemic stablecoins policy statement and Code of Practice",
+   "link": "https://www.bankofengland.co.uk/paper/2026/ps/final-sterling-denominated-systemic-stablecoins-ps-and-code-of-practice",
+   "kw": "stablecoins",
+   "first_seen": "2026-12-24T18:57:46.513Z"
+  },
+  {
    "t": "2026-12-15T08:56:19.000Z",
    "src": "esma",
    "name": "ESMA",
@@ -382,6 +450,16 @@
    "link": "https://www.esma.europa.eu/press-news/esma-news/esma-calls-investors-check-status-their-crypto-providers",
    "kw": "crypto",
    "first_seen": "2026-12-15T12:05:41.389Z"
+  },
+  {
+   "t": "2026-12-15T07:50:52.000Z",
+   "src": "sfc-cir",
+   "name": "SFC Hong Kong",
+   "kind": "official",
+   "title": "Circular to licensed corporations, SFC-licensed virtual asset service providers and associated entities – Protection of client information and handling of data breaches",
+   "link": "https://apps.sfc.hk/edistributionWeb/gateway/EN/circular/intermediaries/supervision/doc?refNo=26EC86",
+   "kw": "virtual asset",
+   "first_seen": "2026-12-24T18:57:46.513Z"
   },
   {
    "t": "2026-12-15T00:00:00.000Z",
@@ -394,6 +472,36 @@
    "first_seen": "2026-12-15T12:05:41.389Z"
   },
   {
+   "t": "2026-12-14T17:00:04.000Z",
+   "src": "occ-bul",
+   "name": "OCC",
+   "kind": "official",
+   "title": "GENIUS Act: OCC Signals Readiness to Accept Applications and Waiver Requests",
+   "link": "https://www.occ.gov/news-issuances/bulletins/2026/bulletin-2026-65.html",
+   "kw": "genius act",
+   "first_seen": "2026-12-24T18:57:46.513Z"
+  },
+  {
+   "t": "2026-12-14T17:00:02.000Z",
+   "src": "occ-bul",
+   "name": "OCC",
+   "kind": "official",
+   "title": "GENIUS Act: Comptroller’s Licensing Manual on Payment Stablecoin Issuers",
+   "link": "https://www.occ.gov/news-issuances/bulletins/2026/bulletin-2026-64.html",
+   "kw": "genius act",
+   "first_seen": "2026-12-24T18:57:46.513Z"
+  },
+  {
+   "t": "2026-12-14T17:00:00.000Z",
+   "src": "occ",
+   "name": "OCC",
+   "kind": "official",
+   "title": "OCC Accepting Applications and Waiver Requests for Payment Stablecoin Issuers",
+   "link": "https://www.occ.gov/news-issuances/news-releases/2026/nr-occ-2026-115.html",
+   "kw": "stablecoin",
+   "first_seen": "2026-12-24T18:57:46.513Z"
+  },
+  {
    "t": "2026-12-14T13:00:18.000Z",
    "src": "mstr-8k",
    "name": "Strategy",
@@ -404,6 +512,26 @@
    "first_seen": "2026-12-14T14:59:29.485Z"
   },
   {
+   "t": "2026-12-14T05:00:00.000Z",
+   "src": "fr-da",
+   "name": "Federal Register",
+   "kind": "official",
+   "title": "Reporting Forms and Instructions Associated with Requirements and Standards for FDIC-Supervised Permitted Payment Stablecoin Issuers",
+   "link": "https://www.federalregister.gov/documents/2026/12/14/2026-25362/reporting-forms-and-instructions-associated-with-requirements-and-standards-for-fdic-supervised",
+   "kw": "stablecoin",
+   "first_seen": "2026-12-24T18:57:46.513Z"
+  },
+  {
+   "t": "2026-12-14T05:00:00.000Z",
+   "src": "fr-da",
+   "name": "Federal Register",
+   "kind": "official",
+   "title": "Approval Requirements for Issuance of Payment Stablecoins by Subsidiaries of FDIC-Supervised Insured Depository Institutions and GENIUS Act Requirements and Standards for FDIC-Supervised Permitted Payment Stablecoin Issuers and Insured Depository Institutions",
+   "link": "https://www.federalregister.gov/documents/2026/12/14/2026-25361/approval-requirements-for-issuance-of-payment-stablecoins-by-subsidiaries-of-fdic-supervised-insured",
+   "kw": "stablecoins",
+   "first_seen": "2026-12-24T18:57:46.513Z"
+  },
+  {
    "t": "2026-12-09T17:30:00.000Z",
    "src": "ecb",
    "name": "ECB",
@@ -412,6 +540,16 @@
    "link": "https://www.ecb.europa.eu//press/key/date/2026/html/ecb.sp261209~e64049f200.en.html",
    "kw": "cryptography",
    "first_seen": "2026-12-11T16:06:00.755Z"
+  },
+  {
+   "t": "2026-12-09T12:51:09.000Z",
+   "src": "fsb",
+   "name": "FSB",
+   "kind": "official",
+   "title": "Opening remarks on tokenisation at the Global Financial Regulators Summit",
+   "link": "https://www.fsb.org/2026/12/opening-remarks-on-tokenisation-at-the-global-financial-regulators-summit/",
+   "kw": "tokenisation",
+   "first_seen": "2026-12-24T18:57:46.513Z"
   },
   {
    "t": "2026-12-08T16:00:00.000Z",
@@ -461,6 +599,16 @@
    "link": "https://www.sec.gov/Archives/edgar/data/1050446/000119312526488929/0001193125-26-488929-index.htm",
    "filing": true,
    "first_seen": "2026-12-12T09:47:25.019Z"
+  },
+  {
+   "t": "2026-12-07T08:30:00.000Z",
+   "src": "boe",
+   "name": "Bank of England",
+   "kind": "official",
+   "title": "FCA and Bank of England set out path to transform UK wholesale markets through tokenisation",
+   "link": "https://www.bankofengland.co.uk/news/2026/december/fca-and-bank-of-england-set-out-path-to-tranform-uk-wholesale-markets-through-tokenisation",
+   "kw": "tokenisation",
+   "first_seen": "2026-12-24T18:57:46.513Z"
   },
   {
    "t": "2026-12-03T00:00:00.000Z",
