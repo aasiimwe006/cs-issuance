@@ -2,8 +2,8 @@
  "lists": {
   "hkma": {
    "url": "https://www.hkma.gov.hk/eng/regulatory-resources/registers/register-of-licensed-stablecoin-issuers/",
-   "read": "2026-12-24",
-   "sha256": "fc0d2d6f54ccb852bd4f19cc56fae9e9ab39ba0811fe1593d2800dd91cfeb6e2",
+   "read": "2026-12-25",
+   "sha256": "6c5fa91614eaaed8782a5d2a35aa7fd49632757aa1f4789ab1ff8661a4504a89",
    "bytes": 82927,
    "parser": "2026-12-21",
    "entries": [
@@ -24,7 +24,7 @@
   },
   "cbuae": {
    "url": "https://centralbank.ae/media/jzwdqulb/cb-register-nov-2026.pdf",
-   "read": "2026-12-24",
+   "read": "2026-12-25",
    "sha256": "88d62131b9aba34ba0ee3a776a92c5b7b439c655427a7b5f72415e5c8513c0c1",
    "bytes": 625200,
    "parser": "2026-12-21",
@@ -59,8 +59,8 @@
   },
   "nydfs": {
    "url": "https://www.dfs.ny.gov/virtual_currency_businesses",
-   "read": "2026-12-24",
-   "sha256": "76b27c6a376658796e000061dc7c5e3d2e9293d79fcb6d60c1acb76637c7f7d0",
+   "read": "2026-12-25",
+   "sha256": "08c65d55332043d5a7c278f6335aeefc2c2d46f77b9d66bb58e2b40e39936020",
    "bytes": 89231,
    "parser": "2026-12-21",
    "entries": [
@@ -100,5 +100,5 @@
  },
  "changes": [],
  "about": "Stablecoin issuer lists copied from the regulators’ own pages (HKMA, CBUAE, NYDFS). See tools/stable_regs.mjs.",
- "checked": "2026-12-24"
+ "checked": "2026-12-25"
 }
