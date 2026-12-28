@@ -1,8 +1,17 @@
 {
  "about": "Official wire archive: every official and issuer release the site’s /api/news showed, appended every three hours by tools/official_wire.mjs from https://cryptostatements.ai/api/news, never edited or removed. t is the publisher’s feed time (a feed time is never a clock); first_seen is when this archive first saw it. Official releases are kept only when the title names a digital-asset subject; issuer items are the companies’ own feeds and SEC filing feeds. A release is a primary source, not a record. runs lists the last 60 reads, with any feed that failed.",
- "updated": "2026-12-28T01:22:43.195Z",
- "count": 37,
+ "updated": "2026-12-28T11:55:05.212Z",
+ "count": 38,
  "runs": [
+  {
+   "at": "2026-12-28T11:55:05.212Z",
+   "ok": true,
+   "added": 1,
+   "asof": "2026-12-28T11:36:00.321Z",
+   "failed": [
+    "cbuae: HTTP 403"
+   ]
+  },
   {
    "at": "2026-12-28T01:22:43.195Z",
    "ok": true,
@@ -456,6 +465,16 @@
    "link": "https://apps.sfc.hk/edistributionWeb/gateway/EN/circular/doc?refNo=26EC76",
    "kw": "virtual asset",
    "first_seen": "2026-12-24T18:57:46.513Z"
+  },
+  {
+   "t": "2026-12-22T23:00:00.000Z",
+   "src": "occ-bul",
+   "name": "OCC",
+   "kind": "official",
+   "title": "GENIUS Act: Operational Backstop Requirement",
+   "link": "https://www.occ.gov/news-issuances/bulletins/2026/bulletin-2026-67.html",
+   "kw": "genius act",
+   "first_seen": "2026-12-28T11:55:05.212Z"
   },
   {
    "t": "2026-12-22T13:02:34.000Z",
