@@ -8561,9 +8561,109 @@
      "unpause": 0
     }
    }
+  },
+  {
+   "date": "2026-12-27",
+   "file": "2026-12-27.json",
+   "url": "https://github.com/aasiimwe006/cs-issuance/releases/download/issuance-2026-12/2026-12-27.json",
+   "from": 26717954,
+   "to": 26725105,
+   "events": 5544,
+   "totals": {
+    "USDC": {
+     "issue": {
+      "n": 3567,
+      "sum": 317429786.33741146
+     },
+     "redeem": {
+      "n": 1924,
+      "sum": 111599663.92993383
+     },
+     "freeze": 0,
+     "unfreeze": 0,
+     "wipe": 0,
+     "pause": 0,
+     "unpause": 0
+    },
+    "USDT": {
+     "issue": {
+      "n": 0,
+      "sum": 0
+     },
+     "redeem": {
+      "n": 0,
+      "sum": 0
+     },
+     "freeze": 0,
+     "unfreeze": 0,
+     "wipe": 0,
+     "pause": 0,
+     "unpause": 0
+    },
+    "PAXG": {
+     "issue": {
+      "n": 1,
+      "sum": 3.567936
+     },
+     "redeem": {
+      "n": 2,
+      "sum": 5.096999
+     },
+     "freeze": 0,
+     "unfreeze": 0,
+     "wipe": 0,
+     "pause": 0,
+     "unpause": 0
+    },
+    "EURC": {
+     "issue": {
+      "n": 9,
+      "sum": 1470888.259944
+     },
+     "redeem": {
+      "n": 9,
+      "sum": 2151360.7383169997
+     },
+     "freeze": 0,
+     "unfreeze": 0,
+     "wipe": 0,
+     "pause": 0,
+     "unpause": 0
+    },
+    "PYUSD": {
+     "issue": {
+      "n": 17,
+      "sum": 728519.0103160001
+     },
+     "redeem": {
+      "n": 15,
+      "sum": 1864941.8256889998
+     },
+     "freeze": 0,
+     "unfreeze": 0,
+     "wipe": 0,
+     "pause": 0,
+     "unpause": 0
+    },
+    "RLUSD": {
+     "issue": {
+      "n": 0,
+      "sum": 0
+     },
+     "redeem": {
+      "n": 0,
+      "sum": 0
+     },
+     "freeze": 0,
+     "unfreeze": 0,
+     "wipe": 0,
+     "pause": 0,
+     "unpause": 0
+    }
+   }
   }
  ],
- "updated": "2026-12-27T06:03:28.103Z",
+ "updated": "2026-12-28T07:00:07.929Z",
  "months": [
   {
    "month": "2026-09",
