@@ -7,7 +7,7 @@
     "pyusd-reserves"
    ],
    "url": "https://paxos.com/pyusd-transparency",
-   "read": "2026-12-28",
+   "read": "2026-12-29",
    "baseline": "2026-12-20",
    "links": [
     {
@@ -182,7 +182,7 @@
     "paxg-supply"
    ],
    "url": "https://paxos.com/paxg-transparency",
-   "read": "2026-12-28",
+   "read": "2026-12-29",
    "baseline": "2026-12-20",
    "links": [
     {
@@ -542,7 +542,7 @@
     "rlusd-reserves"
    ],
    "url": "https://ripple.com/products/stablecoin/transparency/",
-   "read": "2026-12-28",
+   "read": "2026-12-29",
    "baseline": "2026-12-20",
    "links": [
     {
@@ -636,6 +636,10 @@
     {
      "u": "https://cdn.sanity.io/files/ior4a5y3/production/cde668014d46ea16250f8eda81d4785b87f31105.pdf",
      "first_seen": null
+    },
+    {
+     "u": "https://cdn.sanity.io/files/ior4a5y3/production/d64cae000667fdbce0e5777528cd99f7fde08cb4.pdf",
+     "first_seen": "2026-12-29"
     }
    ]
   },
@@ -646,7 +650,7 @@
     "usdc-reserves"
    ],
    "url": "https://www.circle.com/transparency",
-   "read": "2026-12-28",
+   "read": "2026-12-29",
    "baseline": "2026-12-20",
    "links": [
     {
@@ -1246,7 +1250,7 @@
     "xaut-supply"
    ],
    "url": "https://tether.io/feed/",
-   "read": "2026-12-28",
+   "read": "2026-12-29",
    "baseline": "2026-12-20",
    "links": []
   },
@@ -1256,7 +1260,7 @@
     "jltxx-aum"
    ],
    "url": "https://am.jpmorgan.com/us/en/asset-management/adv/products/jpmorgan-onchain-liquidity-token-money-market-fund-token-class-46655r119.md",
-   "read": "2026-12-28",
+   "read": "2026-12-29",
    "baseline": "2026-12-20",
    "links": [
     {
@@ -1268,6 +1272,17 @@
   }
  },
  "alerts": [
+  {
+   "page": "rlusd",
+   "series": [
+    "rlusd-circulation",
+    "rlusd-reserves"
+   ],
+   "u": "https://cdn.sanity.io/files/ior4a5y3/production/d64cae000667fdbce0e5777528cd99f7fde08cb4.pdf",
+   "title": null,
+   "seen": "2026-12-29",
+   "issue": "https://github.com/aasiimwe006/cs-issuance/issues/26"
+  },
   {
    "page": "usdc",
    "series": [
@@ -1313,5 +1328,5 @@
   }
  ],
  "about": "Issuer report links seen on the issuers’ own pages; a new link is an alert, never a figure. See tools/reports.mjs.",
- "checked": "2026-12-28"
+ "checked": "2026-12-29"
 }
