@@ -1,8 +1,19 @@
 {
  "about": "Official wire archive: every official and issuer release the site’s /api/news showed, appended every three hours by tools/official_wire.mjs from https://cryptostatements.ai/api/news, never edited or removed. t is the publisher’s feed time (a feed time is never a clock); first_seen is when this archive first saw it. Official releases are kept only when the title names a digital-asset subject; issuer items are the companies’ own feeds and SEC filing feeds. A release is a primary source, not a record. runs lists the last 60 reads, with any feed that failed.",
- "updated": "2026-12-30T17:09:37.308Z",
- "count": 40,
+ "updated": "2026-12-30T23:48:23.375Z",
+ "count": 41,
  "runs": [
+  {
+   "at": "2026-12-30T23:48:23.375Z",
+   "ok": true,
+   "added": 1,
+   "asof": "2026-12-30T23:48:30.456Z",
+   "failed": [
+    "cbuae: HTTP 403",
+    "crcl-8k: timeout",
+    "blk-8k: timeout"
+   ]
+  },
   {
    "at": "2026-12-30T17:09:37.308Z",
    "ok": true,
@@ -506,6 +517,16 @@
   }
  ],
  "items": [
+  {
+   "t": "2026-12-30T21:59:00.000Z",
+   "src": "nsa",
+   "name": "NSA",
+   "kind": "official",
+   "title": "USG Follow-Up Joint Statement on Post-Quantum Cryptography",
+   "link": "https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4687735/usg-follow-up-joint-statement-on-post-quantum-cryptography/",
+   "kw": "post-quantum",
+   "first_seen": "2026-12-30T23:48:23.375Z"
+  },
   {
    "t": "2026-12-30T05:00:00.000Z",
    "src": "fr-da",
