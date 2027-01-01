@@ -7,7 +7,7 @@
     "pyusd-reserves"
    ],
    "url": "https://paxos.com/pyusd-transparency",
-   "read": "2026-12-31",
+   "read": "2027-01-01",
    "baseline": "2026-12-20",
    "links": [
     {
@@ -182,7 +182,7 @@
     "paxg-supply"
    ],
    "url": "https://paxos.com/paxg-transparency",
-   "read": "2026-12-31",
+   "read": "2027-01-01",
    "baseline": "2026-12-20",
    "links": [
     {
@@ -542,7 +542,7 @@
     "rlusd-reserves"
    ],
    "url": "https://ripple.com/products/stablecoin/transparency/",
-   "read": "2026-12-31",
+   "read": "2027-01-01",
    "baseline": "2026-12-20",
    "links": [
     {
@@ -650,7 +650,7 @@
     "usdc-reserves"
    ],
    "url": "https://www.circle.com/transparency",
-   "read": "2026-12-31",
+   "read": "2027-01-01",
    "baseline": "2026-12-20",
    "links": [
     {
@@ -1250,7 +1250,7 @@
     "xaut-supply"
    ],
    "url": "https://tether.io/feed/",
-   "read": "2026-12-31",
+   "read": "2027-01-01",
    "baseline": "2026-12-20",
    "links": []
   },
@@ -1260,18 +1260,33 @@
     "jltxx-aum"
    ],
    "url": "https://am.jpmorgan.com/us/en/asset-management/adv/products/jpmorgan-onchain-liquidity-token-money-market-fund-token-class-46655r119.md",
-   "read": "2026-12-31",
+   "read": "2027-01-01",
    "baseline": "2026-12-20",
    "links": [
     {
      "u": "https://am.jpmorgan.com/us/en/asset-management/adv/products/jpmorgan-onchain-liquidity-token-money-market-fund-token-class-46655r119.md#month-end-2026-11-30",
      "title": "Month-end Fund Assets as of 11/30/2026",
      "first_seen": null
+    },
+    {
+     "u": "https://am.jpmorgan.com/us/en/asset-management/adv/products/jpmorgan-onchain-liquidity-token-money-market-fund-token-class-46655r119.md#month-end-2026-12-31",
+     "title": "Month-end Fund Assets as of 12/31/2026",
+     "first_seen": "2027-01-01"
     }
    ]
   }
  },
  "alerts": [
+  {
+   "page": "jltxx",
+   "series": [
+    "jltxx-aum"
+   ],
+   "u": "https://am.jpmorgan.com/us/en/asset-management/adv/products/jpmorgan-onchain-liquidity-token-money-market-fund-token-class-46655r119.md#month-end-2026-12-31",
+   "title": "Month-end Fund Assets as of 12/31/2026",
+   "seen": "2027-01-01",
+   "issue": "https://github.com/aasiimwe006/cs-issuance/issues/27"
+  },
   {
    "page": "rlusd",
    "series": [
@@ -1328,5 +1343,5 @@
   }
  ],
  "about": "Issuer report links seen on the issuers’ own pages; a new link is an alert, never a figure. See tools/reports.mjs.",
- "checked": "2026-12-31"
+ "checked": "2027-01-01"
 }
