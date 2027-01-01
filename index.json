@@ -9063,7 +9063,7 @@
    }
   }
  ],
- "updated": "2027-01-01T07:18:14.954Z",
+ "updated": "2027-01-01T09:45:07.607Z",
  "months": [
   {
    "month": "2026-09",
@@ -9091,6 +9091,15 @@
    "complete": true,
    "events": 242644,
    "bytes": 12232180
+  },
+  {
+   "month": "2026-12",
+   "file": "issuance-2026-12.json.gz",
+   "url": "https://github.com/aasiimwe006/cs-issuance/releases/download/issuance-2026-12/issuance-2026-12.json.gz",
+   "days": 30,
+   "complete": false,
+   "events": 227426,
+   "bytes": 12155186
   }
  ]
 }
